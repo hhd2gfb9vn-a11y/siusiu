@@ -24,16 +24,22 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
   const tram = h('span', { class: 'tram', html: TRAM });
   const rail = h('div', { class: 'rail', role: 'progressbar', 'aria-label': 'Avancée de la leçon', 'aria-valuemin': 0, 'aria-valuemax': 100 }, tram);
   const etiquette = h('span', { class: 'langue' });
-  const corps = h('div', { class: 'question' });
+  // Deux zones : l'une sous l'autre sur l'iPhone, côte à côte sur grand écran.
+  const enonce = h('div', { class: 'enonce' });
+  const reponses = h('div', { class: 'reponses' });
+  const corps = h('div', { class: 'question' }, enonce, reponses);
+  const A_DROITE = '.liste, .paires, .zone, .reserve, .message, .apres';
+  const aide = h('p', { class: 'aide', 'aria-hidden': 'true' });
   const retour = h('div', { class: 'reponse', role: 'status' });
   const principal = h('button', { class: 'principal' }, 'Vérifier');
   const dialogue = h('dialog', {}, h('h2', {}, 'Quitter ?'), h('p', {}, avis),
     h('div', { class: 'deux' }, h('button', { class: 'contour', onclick: () => { partir(); quitter(); } }, 'Quitter'),
       h('button', { class: 'principal', onclick: () => dialogue.close() }, 'Continuer')));
-  racine.replaceChildren(h('div', { class: 'ecran lecon' },
+  const ecran = h('div', { class: 'ecran lecon' },
     h('header', { class: 'barre' },
       h('button', { class: 'fermer', 'aria-label': 'Quitter la leçon', onclick: () => dialogue.showModal() }, '✕'), rail, etiquette),
-    corps, h('footer', { class: 'action' }, retour, principal), dialogue));
+    corps, h('footer', { class: 'action' }, retour, principal), aide, dialogue);
+  racine.replaceChildren(ecran);
 
   let reponse = null;
   let repondu = false;
@@ -71,6 +77,15 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
 
   const motSeul = (id) => h('div', { class: 'vedette' }, aff.mot(id, { pron: pronVisible(id) }), boutonSon(id));
 
+  /** Les touches utiles, écrites en bas à gauche sur grand écran. */
+  const aideDe = (q) => {
+    if (q.type === 'mot') return 'Entrée : continuer · Espace : écouter';
+    if (q.type === 'paires') return 'Clique sur un mot, puis sur celui qui va avec.';
+    const choisir = q.tuiles ? `1 à ${q.tuiles.length} : poser un mot` : q.type === 'ton' ? 'Le numéro du ton : choisir' : `1 à ${q.choix?.length} : choisir`;
+    return `${choisir} · Entrée : valider${q.son ? ' · Espace : réécouter' : ''}`;
+  };
+  const autreApres = (id) => { const a = aff.autre(id); a?.classList.add('apres'); return a; };
+
   const dessins = {
     mot(q) {
       const u = aff.u(q.mot);
@@ -79,9 +94,9 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
       return [
         h('h1', { class: 'consigne', tabindex: -1 }, 'Nouveau mot'),
         h('div', { class: `mur ${u.ligne}` }, h('span', { class: 'pron' }, aff.mot(q.mot).firstChild.textContent), aff.car(u, 'car'), boutonSon(q.mot)),
-        h('p', { class: 'sens' }, u.fr), aff.autre(q.mot),
-        u.note && h('p', { class: 'note' }, aff.riche(u.note)),
-        h('div', { class: 'exemple' }, boutonSon(sonPhrase(q.mot), 'Écouter la phrase'),
+        h('p', { class: 'sens apres' }, u.fr), autreApres(q.mot),
+        u.note && h('p', { class: 'note apres' }, aff.riche(u.note)),
+        h('div', { class: 'exemple apres' }, boutonSon(sonPhrase(q.mot), 'Écouter la phrase'),
           h('div', {}, aff.phraseEntiere(q.mot), h('p', {}, p.fr), p.aRelire && h('p', { class: 'relire' }, 'Phrase à faire relire'))),
       ];
     },
@@ -90,7 +105,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
       const cote = (id) => h('div', { class: `mur ${aff.u(id).ligne}` }, h('span', { class: 'nom-langue' }, LANGUES[aff.u(id).ligne]),
         h('span', { class: 'pron' }, aff.mot(id).firstChild.textContent), aff.car(aff.u(id), 'car'), boutonSon(id, `Écouter en ${LANGUES[aff.u(id).ligne]}`));
       return [h('h1', { class: 'consigne', tabindex: -1 }, `« ${q.fr} »`), h('div', { class: 'cote-a-cote' }, cote(q.hsk), cote(q.hk)),
-        h('p', { class: 'note' }, aff.riche(q.note))];
+        h('p', { class: 'note apres' }, aff.riche(q.note))];
     },
     ecouter(q) {
       if (q.forme === 'langue') {
@@ -125,7 +140,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
       const ratees = new Set();
       let choisi = null;
       let restantes = q.paires.length;
-      const message = h('p', { class: 'note', role: 'status' });
+      const message = h('p', { class: 'note message', role: 'status' });
       const juste = new Map(q.paires);
       const colonne = (ids, cote) => h('div', {}, ids.map((id) => h('button', {
         class: 'choix', 'aria-pressed': 'false', 'data-id': id, 'data-cote': cote, onclick: (e) => toucher(e.currentTarget, id, cote),
@@ -198,10 +213,14 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
     const lecture = q.type === 'mot' || q.type === 'idee';
     if (!lecture) etiqueter(aff.u(q.bonne && contenu.unites.has(q.bonne) ? q.bonne : q.mot ?? q.gauche[0]).ligne);
     if (q.type === 'paires' && q.cote === 'mot') etiqueter('corr');
-    corps.replaceChildren(...dessins[q.type](q).flat().filter(Boolean));
-    if (q.retour) corps.prepend(h('p', { class: 'revient' }, 'On la revoit'));
-    if (annonce) corps.prepend(h('p', { class: 'avis', role: 'status' }, annonce));
-    corps.scrollTop = 0;
+    const elements = dessins[q.type](q).flat().filter(Boolean);
+    enonce.replaceChildren(...elements.filter((e) => !e.matches(A_DROITE)));
+    reponses.replaceChildren(...elements.filter((e) => e.matches(A_DROITE)));
+    ecran.dataset.type = q.type;
+    aide.textContent = aideDe(q);
+    if (q.retour) enonce.prepend(h('p', { class: 'revient' }, 'On la revoit'));
+    if (annonce) enonce.prepend(h('p', { class: 'avis', role: 'status' }, annonce));
+    for (const z of [corps, enonce, reponses]) z.scrollTop = 0;
     retour.replaceChildren();
     retour.className = 'reponse';
     principal.textContent = lecture ? 'Continuer' : 'Vérifier';
@@ -254,6 +273,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
   });
 
   document.onkeydown = (e) => {
+    if (e.key === 'Escape' && !dialogue.open) { e.preventDefault(); dialogue.showModal(); return; }
     if (dialogue.open || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
     if (/^[1-9]$/.test(e.key)) (corps.querySelector(`.choix[data-touche="${e.key}"]`) ?? corps.querySelectorAll('.reserve .tuile')[e.key - 1])?.click();
     else if (e.key === 'Enter' && !principal.hidden && !principal.disabled && !document.activeElement.closest('.fermer, .ecoute, .lent')) { e.preventDefault(); principal.click(); }

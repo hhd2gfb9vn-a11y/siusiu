@@ -4,7 +4,10 @@ import { h, TRAM, LANGUES, quand } from './dom.js';
 import { estMot } from './contenu.js';
 import { cleLecon } from './sauvegarde.js';
 import { aReviser, jour } from './revision.js';
-import { serie, semaine, minutes } from './habitude.js';
+import { serie, minutes } from './habitude.js';
+import { motsDifficiles } from './difficultes.js';
+import { lesTickets, texteSerie } from './cadre.js';
+import { creerRue } from './rue.js';
 
 export const leconsFaites = (etat, arret) => arret.lecons.filter((_, i) => etat.lecons[cleLecon(arret.id, i)]).length;
 
@@ -19,6 +22,9 @@ export function etages(contenu) {
   }
   return sortie;
 }
+
+/** Mots d'une leçon ; ceux d'une correspondance vont par deux. */
+export const motsDe = (arret, n) => (arret.idees ? arret.idees.flatMap((x) => [x.hsk, x.hk]) : arret.lecons[n]);
 
 /** Première leçon pas encore faite, dans l'ordre du plan. Un arrêt commencé passe d'abord. */
 export function prochaine(contenu, etat) {
@@ -63,7 +69,7 @@ function placesDesTrams(contenu, etat, rangees) {
   return places;
 }
 
-export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, tons }) {
+export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, tons, large, aff, exercer }) {
   const aujourdhui = jour();
   const suite = prochaine(contenu, etat);
   const lignes = contenu.plan.lignes.map((l) => {
@@ -106,18 +112,17 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
 
   const faites = minutes(etat, aujourdhui);
   const { objectif } = etat.reglages;
-  const n = serie(etat, aujourdhui);
-  const tickets = semaine(etat, aujourdhui);
   const habitude = Object.keys(etat.jours).length > 0 && h('section', { class: 'habitude', 'aria-label': 'Tes tickets' },
-    h('ol', { class: 'tickets', 'aria-label': `${tickets.filter((t) => t.ticket).length} tickets en sept jours` }, tickets.map((t) => h('li', { class: t.ticket ? 'pris' : '' }))),
-    h('p', {}, n ? (n > 1 ? `${n} tickets d'affilée` : 'Premier ticket') : 'Un ticket par jour où tu pratiques',
+    lesTickets(etat, aujourdhui), h('p', {}, texteSerie(serie(etat, aujourdhui)),
       h('small', {}, faites >= objectif ? `Objectif atteint : ${faites} min` : `${faites} min sur ${objectif} aujourd'hui`)));
+
+  if (large) return accueil();
 
   return h('div', { class: 'ecran plan' },
     h('header', { class: 'girouette' },
       h('div', { class: 'enseigne' }, h('h1', {}, 'Siu Siu'), h('span', { lang: 'yue-Hant-HK' }, '少少')),
       h('button', { class: 'reglages', onclick: reglages }, 'Réglages'),
-      h('p', { class: 'defile' }, h('span', { class: 'etiquette' }, suite ? 'Prochain arrêt' : 'Terminus'),
+      h('p', { class: 'defile cible' }, h('span', { class: 'etiquette' }, suite ? 'Prochain arrêt' : 'Terminus'),
         h('span', { class: 'destination' }, suite ? suite.arret.nom : 'Tout est fait'))),
     avis,
     habitude,
@@ -130,4 +135,42 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
     lignes.some((l) => l.appris.length) && h('div', { class: 'revisions' }, lignes.map(revision),
       h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: tons }, 'Tons'))),
     h('footer', { class: 'action' }, action()));
+
+  /** Grand écran : la rue sur toute la largeur, puis trois colonnes. */
+  function accueil() {
+    const avancee = Object.fromEntries(contenu.plan.lignes.map((l, cote) => {
+      let a = null;
+      rangees.forEach((e, rang) => {
+        const id = e.arrets?.[cote];
+        const n = id ? leconsFaites(etat, contenu.arrets.get(id)) : 0;
+        if (n && (!a || a.part === 1)) a = { rang, part: n / contenu.arrets.get(id).lecons.length };
+      });
+      return [l.id, a];
+    }));
+    const cible = garde ? contenu.arrets.get(garde.arret) : due ? null : suite?.arret;
+    const arret = (id, classe) => {
+      const b = arretBouton(id, `${classe} ${id === cible?.id ? 'prochain' : ''}`);
+      const a = contenu.arrets.get(id);
+      // Au survol : les mots de l'arrêt.
+      b.append(h('span', { class: 'apercu', 'aria-hidden': 'true' }, (a.idees ? a.idees.flatMap((x) => [x.hsk, x.hk]) : a.lecons.flat()).map((m) => aff.car(aff.u(m), `car ${aff.u(m).ligne}`))));
+      return b;
+    };
+    const [etiquette, titre, liste] = garde ? ['Leçon interrompue', cible.nom, motsDe(cible, garde.numero)]
+      : due ? ["C'est le moment de réviser", `${due.dus.length} mot${due.dus.length > 1 ? 's' : ''} de ${due.langue}`, due.dus]
+        : suite ? ['Prochaine leçon', suite.arret.nom, motsDe(suite.arret, suite.n)] : ['Terminus', 'Tout est fait', []];
+    const durs = contenu.plan.lignes.flatMap((l) => motsDifficiles(etat, contenu, l.id).map((d) => ({ ...d, ligne: l.id }))).sort((a, b) => b.poids - a.poids);
+    return h('div', { class: 'ecran plan accueil' },
+      h('header', { class: 'tete-accueil' }, h('h1', {}, 'Où veux-tu aller ?'), h('p', {}, 'Choisis un arrêt dans la rue, ou suis la prochaine étape.')),
+      avis,
+      creerRue({ contenu, etages: rangees, arret, avancee }),
+      h('div', { class: 'colonnes' },
+        h('section', { class: 'cible etape' }, h('p', { class: 'etiquette' }, etiquette), h('h2', { class: 'destination' }, titre),
+          liste.length > 0 && h('p', { class: 'apercu-mots' }, liste.slice(0, 5).map((id) => aff.mot(id))),
+          h('footer', { class: 'action' }, action(), (garde || due) && suite && suite.arret !== cible && h('button', { class: 'contour', onclick: () => lancer(suite.arret, suite.n) }, 'Leçon suivante'))),
+        h('section', {}, h('h2', {}, 'À réviser'), lignes.some((l) => l.appris.length) ? lignes.map(revision) : h('p', { class: 'note' }, 'Les mots de tes leçons reviendront ici : demain, puis de moins en moins souvent.')),
+        h('section', { class: 'difficultes' }, h('h2', {}, 'Mes difficultés'),
+          durs.length ? [h('ul', {}, durs.slice(0, 3).map((d) => h('li', {}, aff.mot(d.mot, { classe: 'en-ligne' }), ...(d.avec.length ? [' confondu avec ', aff.mot(d.avec[0], { classe: 'en-ligne' })] : [' à revoir'])))),
+            h('button', { class: 'contour', onclick: () => exercer(durs[0].ligne) }, `S'exercer en ${LANGUES[durs[0].ligne]}`)]
+            : h('p', { class: 'note' }, "Rien pour le moment. Les mots que tu confonds viendront ici."))));
+  }
 }

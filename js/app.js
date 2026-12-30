@@ -2,7 +2,8 @@
 
 import { assembler, sonPhrase, sonsAttendus } from './contenu.js';
 import { creerAffichage, h, HAUT_PARLEUR, LANGUES, quand } from './dom.js';
-import { afficherPlan, leconsFaites, motsDeLigne, prochaine } from './plan.js';
+import { creerMenu, grand } from './cadre.js';
+import { afficherPlan, leconsFaites, motsDe, motsDeLigne, prochaine } from './plan.js';
 import { afficherLecon } from './vue-lecon.js';
 import { afficherMots, afficherTons } from './vue-mots.js';
 import { afficherReglages } from './vue-reglages.js';
@@ -49,7 +50,12 @@ function geste() {
 
 // ---- Écrans simples
 
-function ecran(titre, contenuEcran, redessiner = null) {
+const majMenu = creerMenu(document.getElementById('menu'), { accueil: () => plan(), mots: () => mots(), tons: () => tons(), reglages: () => reglages() });
+grand.addEventListener('change', () => affiche?.());
+
+function ecran(titre, contenuEcran, redessiner = null, entree = '') {
+  document.body.classList.remove('en-lecon');
+  majMenu(etat, entree);
   sons.arreter();
   document.onkeydown = null;
   affiche = redessiner;
@@ -70,8 +76,8 @@ function leconGardee() {
 function plan() {
   const avis = stockageRefuse && h('p', { class: 'avis' }, 'Ce navigateur refuse de garder ta progression. Exporte-la dans les réglages avant de fermer.');
   ecran('', afficherPlan({
-    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, tons,
-  }), plan);
+    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, tons, large: grand.matches, aff: affichage(), exercer: difficultes,
+  }), plan, 'accueil');
 }
 
 /** Dit quoi faire quand les sons manquent, selon l'appareil. */
@@ -83,20 +89,22 @@ function avisSons() {
   return h('div', { class: 'avis' }, h('p', {}, "Il manque les sons : les exercices d'écoute sont masqués."), h('button', { class: 'contour', onclick: () => reglages() }, 'Ajouter les sons'));
 }
 
+const ecouter = (id, texte = 'Écouter') => sons.disponibles().has(id) && h('button', { class: 'ecoute', 'aria-label': texte, onclick: () => sons.dire(id), html: HAUT_PARLEUR });
+
 function motLigne(id, { rate = false, detail = '' } = {}) {
   const aff = affichage();
-  const son = sons.disponibles().has(id) && h('button', { class: 'ecoute', 'aria-label': `Écouter ${aff.u(id).trad}`, onclick: () => sons.dire(id), html: HAUT_PARLEUR });
+  const son = ecouter(id, `Écouter ${aff.u(id).trad}`);
   return h('li', {}, aff.mot(id), h('span', { class: 'fr' }, aff.u(id).fr, rate && h('small', { class: 'a-revoir' }, 'À revoir'), detail && h('small', {}, detail)), son);
 }
 
 function mots(ligne = 'hsk') {
   if (typeof ligne !== 'string') ligne = motsDeLigne(contenu, 'hsk').some((i) => etat.mots[i]) ? 'hsk' : 'hk';
-  ecran('Mes mots', afficherMots({ contenu, etat, aff: affichage(), ligne, changer: mots, entete: entete('Mes mots'), motLigne, exercer: () => difficultes(ligne) }), () => mots(ligne));
+  ecran('Mes mots', afficherMots({ contenu, etat, aff: affichage(), ligne, changer: mots, entete: entete('Mes mots'), motLigne, exercer: () => difficultes(ligne), large: grand.matches, ecouter }), () => mots(ligne), 'mots');
 }
 
 function tons(ligne = 'hsk') {
   if (typeof ligne !== 'string') ligne = 'hsk';
-  ecran('Tons', afficherTons({ contenu, etat, ligne, changer: tons, entete: entete('Tons'), sonsPresents: sons.disponibles(), exercer: () => exercerTons(ligne) }), () => tons(ligne));
+  ecran('Tons', afficherTons({ contenu, etat, ligne, changer: tons, entete: entete('Tons'), sonsPresents: sons.disponibles(), exercer: () => exercerTons(ligne) }), () => tons(ligne), 'tons');
 }
 
 function reglages(message = '') {
@@ -122,7 +130,7 @@ function reglages(message = '') {
       if (surMac || !navigator.canShare?.({ files: [fichier] })) telecharger();
       else navigator.share({ files: [fichier] }).catch((e) => { if (e.name !== 'AbortError') telecharger(); });
     },
-  }), reglages);
+  }), reglages, 'reglages');
 }
 
 function ouvrirArret(arret) {
@@ -131,7 +139,7 @@ function ouvrirArret(arret) {
   const finis = (a) => leconsFaites(etat, contenu.arrets.get(a)) === contenu.arrets.get(a).lecons.length;
   const ligne = contenu.plan.lignes.find((l) => l.id === arret.ligne)?.arrets ?? [];
   const avant = correspondance ? arret.apres : ligne.slice(0, ligne.indexOf(arret.id));
-  ecran(arret.nom, h('div', { class: 'ecran detail' },
+  ecran(arret.nom, h('div', { class: `ecran detail page-arret ${correspondance ? 'seule' : ''}` },
     entete(arret.nom, arret.ligne),
     h('p', { class: 'chapeau' }, correspondance ? 'Mandarin et cantonais, côte à côte.' : `Arrêt de ${LANGUES[arret.ligne]}, ${arret.lecons.flat().length} mots.`),
     !avant.every(finis) && h('p', { class: 'avis' }, `Plus facile après ${avant.length > 1 ? 'les arrêts précédents' : "l'arrêt précédent"}, mais tu peux essayer maintenant.`),
@@ -141,11 +149,9 @@ function ouvrirArret(arret) {
       return h('section', {},
         h('div', { class: 'ligne-titre' }, h('h2', {}, nom),
           h('button', { class: i === aFaire ? 'principal' : 'contour', 'aria-label': `${faite ? 'Refaire' : 'Commencer'} : ${nom}`, onclick: () => lancer(arret, i) }, faite ? 'Refaire' : 'Commencer')),
-        h('ul', { class: 'mots' }, motsDeLecon(arret, i).map((id) => motLigne(id))));
-    })), () => ouvrirArret(arret));
+        h('ul', { class: 'mots' }, motsDe(arret, i).map((id) => motLigne(id))));
+    })), () => ouvrirArret(arret), 'accueil');
 }
-
-const motsDeLecon = (arret, i) => (arret.idees ? arret.idees.flatMap((x) => [x.hsk, x.hk]) : arret.lecons[i]);
 
 // ---- Leçons et exercices
 
@@ -160,6 +166,7 @@ function jouer({ session, titre, avis, depart = plan, avantEtape, apresReponse, 
   sons.charger(sonsDe(session.etapes));
   dernierGeste = Date.now();
   affiche = null;
+  document.body.classList.add('en-lecon');
   afficherLecon({
     racine, contenu, aff: affichage(), etat, session, hasard, titre, avis, avantEtape, surGeste: geste,
     quitter() { garder(); depart(); },
@@ -184,7 +191,7 @@ function lancerSession(arret, numero, session) {
       sauvegarde.garderLecon(stockage, null);
       sauvegarde.finirLecon(etat, arret.id, numero, arret.lecons[numero], session.rates);
       garder();
-      arrivee({ etiquette: 'Arrivée', nom: arret.nom, arret, session, ticket, mots: motsDeLecon(arret, numero), suite: true });
+      arrivee({ etiquette: 'Arrivée', nom: arret.nom, arret, session, ticket, mots: motsDe(arret, numero), suite: true });
     },
   });
 }
@@ -268,6 +275,7 @@ async function copieDuMac() {
   if (!surMac) return null;
   const r = await fetch('/progression').catch(() => null);
   copiePossible = r?.status === 200 || r?.status === 204;
+  if (r?.status === 204) setTimeout(copierSurMac, 0); // progression commencée avant les copies : on la copie dès l'ouverture
   if (r?.status !== 200) return null;
   try { return sauvegarde.lire(await r.text()); } catch { return null; }
 }
@@ -312,6 +320,7 @@ try {
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) { if (attente) copierSurMac(); sons.arreter(); } else if (affiche && jourAffiche !== jour()) affiche();
   });
+  addEventListener('pagehide', () => { if (attente) copierSurMac(); });
   navigator.storage?.persist?.().catch(() => {}); // demande à Safari de ne pas effacer la progression
   // Le petit serveur du Mac s'arrête seul quand la page est fermée depuis un moment.
   if (surMac) setInterval(() => fetch('/present').catch(() => {}), 5 * 60 * 1000);

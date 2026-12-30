@@ -1,7 +1,7 @@
 // Garde l'app dans l'appareil, pour le mode avion. Les sons et la progression sont rangés ailleurs.
 // Les deux lignes suivantes sont écrites par outils/publier.py.
-const VERSION = '6db5bf5d7540';
-const FICHIERS = ["contenu/corr-01.json", "contenu/hk-01.json", "contenu/hk-02.json", "contenu/hsk-01.json", "contenu/hsk-02.json", "contenu/index.json", "contenu/tons.json", "icone.svg", "icones/180.png", "icones/192.png", "icones/512.png", "index.html", "js/app.js", "js/contenu.js", "js/difficultes.js", "js/dom.js", "js/exercices.js", "js/habitude.js", "js/lecon.js", "js/plan.js", "js/revision.js", "js/sauvegarde.js", "js/sons.js", "js/vue-lecon.js", "js/vue-mots.js", "js/vue-reglages.js", "manifest.webmanifest", "style.css"];
+const VERSION = '7076c9bab7aa';
+const FICHIERS = ["contenu/corr-01.json", "contenu/hk-01.json", "contenu/hk-02.json", "contenu/hsk-01.json", "contenu/hsk-02.json", "contenu/index.json", "contenu/tons.json", "icone.svg", "icones/180.png", "icones/192.png", "icones/512.png", "index.html", "js/app.js", "js/cadre.js", "js/contenu.js", "js/difficultes.js", "js/dom.js", "js/exercices.js", "js/habitude.js", "js/lecon.js", "js/plan.js", "js/revision.js", "js/rue.js", "js/sauvegarde.js", "js/sons.js", "js/vue-lecon.js", "js/vue-mots.js", "js/vue-reglages.js", "manifest.webmanifest", "style.css"];
 
 const PREFIXE = 'siusiu-app-';
 const CACHE = PREFIXE + VERSION;

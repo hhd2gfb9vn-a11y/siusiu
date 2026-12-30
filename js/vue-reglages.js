@@ -27,7 +27,7 @@ export function afficherReglages({ etat, nombreSons, manquants, surMac, horsConn
   const fichierSons = champ('import-sons', importerSons);
   const etatSons = !nombreSons ? "Les sons manquent : les exercices d'écoute sont masqués."
     : `${nombreSons} sons, voix du Mac : Tingting en mandarin, Sinji en cantonais.${manquants ? ` Il en manque ${manquants} : refais le fichier sur le Mac.` : ''}`;
-  return h('div', { class: 'ecran detail' }, entete, avis,
+  return h('div', { class: 'ecran detail page-reglages' }, entete, avis,
     h('section', {}, h('h2', {}, 'Écriture du mandarin'),
       h('fieldset', {}, h('legend', { class: 'hors-ecran' }, 'Écriture du mandarin'),
         choix('ecriture', 'trad', etat.reglages.ecriture, 'Traditionnelle, celle de Hong Kong', () => changer('ecriture', 'trad')),
@@ -38,7 +38,7 @@ export function afficherReglages({ etat, nombreSons, manquants, surMac, horsConn
         OBJECTIFS.map((n) => choix('objectif', n, etat.reglages.objectif, `${n} min`, () => changer('objectif', n)))),
       h('p', { class: 'note' }, 'Seul le temps actif compte. Un jour manqué ne casse pas ta série de tickets, deux de suite oui.')),
     h('section', {}, h('h2', {}, 'Progression'), h('p', { class: 'note' }, surMac
-      ? 'Elle est gardée dans ce navigateur, avec une copie dans le dossier du projet sur ton Mac. Importer remplace la progression actuelle.'
+      ? 'Elle est gardée dans cette app, avec une copie dans le dossier du projet sur ton Mac. Importer remplace la progression actuelle.'
       : 'Elle est gardée dans cet appareil seulement. Exporte-la de temps en temps. Importer remplace la progression actuelle.'),
       h('div', { class: 'deux' }, h('button', { class: 'contour', onclick: exporter }, 'Exporter'), h('button', { class: 'contour', onclick: () => fichier.click() }, 'Importer')), fichier),
     h('section', {}, h('h2', {}, 'Sons'), h('p', { class: 'note' }, etatSons),
