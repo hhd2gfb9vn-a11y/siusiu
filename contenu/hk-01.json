@@ -43,7 +43,7 @@
     {
       "id": "hk-hai", "trad": "係", "simp": "系", "pron": ["hai6"], "fr": "être ; oui",
       "note": "Tout seul, il sert à répondre « oui, c'est ça ».",
-      "phrases": [{"suite": ["hk-hai", "，", "hk-mgoi", "！"], "fr": "Oui, s'il vous plaît !", "aRelire": true, "regle": "La réponse d'abord, la politesse ensuite."}]
+      "phrases": [{"suite": ["hk-hai", "，", "hk-mgoi", "！"], "fr": "Oui, s'il vous plaît !", "eviter": ["hk-jiu"], "aRelire": true, "regle": "La réponse d'abord, la politesse ensuite."}]
     },
     {
       "id": "hk-ngo", "trad": "我", "simp": "我", "pron": ["ngo5"], "fr": "je, moi",

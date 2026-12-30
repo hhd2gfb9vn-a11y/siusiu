@@ -1,0 +1,63 @@
+{
+  "id": "hsk-03",
+  "ligne": "hsk",
+  "nom": "Compter jusqu'à dix",
+  "lecons": [
+    ["hsk-yi", "hsk-er", "hsk-san", "hsk-si", "hsk-wu"],
+    ["hsk-liu", "hsk-qi", "hsk-ba", "hsk-jiu", "hsk-dix"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-yi", "trad": "一", "simp": "一", "pron": ["yī"], "fr": "un",
+      "note": "Haut et plat quand on compte. Devant un autre mot, son ton change souvent.",
+      "phrases": [{"suite": ["hsk-yi", "。"], "fr": "Un."}]
+    },
+    {
+      "id": "hsk-er", "trad": "二", "simp": "二", "pron": ["èr"], "fr": "deux",
+      "note": "Pour compter. Devant un compteur, on dit un autre mot, 兩 (liǎng), que tu verras plus tard.",
+      "phrases": [{"suite": ["hsk-yi", "、", "hsk-er", "。"], "fr": "Un, deux.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-san", "trad": "三", "simp": "三", "pron": ["sān"], "fr": "trois",
+      "note": "Un, deux, trois : un, deux, trois traits. À partir de quatre, l'écriture change.",
+      "phrases": [{"suite": ["hsk-yi", "、", "hsk-er", "、", "hsk-san", "！"], "fr": "Un, deux, trois !", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-si", "trad": "四", "simp": "四", "pron": ["sì"], "fr": "quatre",
+      "note": "Ressemble à 死 (sǐ), « mourir », à un ton près : beaucoup de gens évitent ce chiffre.",
+      "phrases": [{"suite": ["hsk-er", "、", "hsk-san", "、", "hsk-si", "。"], "fr": "Deux, trois, quatre.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-wu", "trad": "五", "simp": "五", "pron": ["wǔ"], "fr": "cinq",
+      "phrases": [{"suite": ["hsk-san", "、", "hsk-si", "、", "hsk-wu", "。"], "fr": "Trois, quatre, cinq.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-liu", "trad": "六", "simp": "六", "pron": ["liù"], "fr": "six",
+      "phrases": [{"suite": ["hsk-si", "、", "hsk-wu", "、", "hsk-liu", "。"], "fr": "Quatre, cinq, six.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-qi", "trad": "七", "simp": "七", "pron": ["qī"], "fr": "sept",
+      "note": "Le q du pinyin se dit un peu comme « tch », la langue vers l'avant, avec un souffle.",
+      "phrases": [{"suite": ["hsk-wu", "、", "hsk-liu", "、", "hsk-qi", "。"], "fr": "Cinq, six, sept.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-ba", "trad": "八", "simp": "八", "pron": ["bā"], "fr": "huit",
+      "note": "Le chiffre qui porte bonheur : il rappelle 發 (fā), « s'enrichir ».",
+      "phrases": [{"suite": ["hsk-liu", "、", "hsk-qi", "、", "hsk-ba", "。"], "fr": "Six, sept, huit.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-jiu", "trad": "九", "simp": "九", "pron": ["jiǔ"], "fr": "neuf",
+      "note": "Même son que 久 (jiǔ), « longtemps ».",
+      "phrases": [{"suite": ["hsk-qi", "、", "hsk-ba", "、", "hsk-jiu", "。"], "fr": "Sept, huit, neuf.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-dix", "trad": "十", "simp": "十", "pron": ["shí"], "fr": "dix",
+      "note": "Avec ces dix mots, tu peux compter jusqu'à 99. Ne pas confondre avec [[hsk-si]], qui descend d'un coup.",
+      "phrases": [
+        {"suite": ["hsk-er", "hsk-dix", "。"], "fr": "Vingt.", "regle": "Le chiffre devant [[hsk-dix]] multiplie : deux fois dix."},
+        {"suite": ["hsk-dix", "hsk-er", "。"], "fr": "Douze.", "regle": "Le chiffre après [[hsk-dix]] s'ajoute : dix plus deux."},
+        {"suite": ["hsk-wu", "hsk-dix", "hsk-liu", "。"], "fr": "Cinquante-six.", "regle": "Cinq fois dix, plus six. Tous les nombres jusqu'à 99 se font ainsi."}
+      ]
+    }
+  ]
+}

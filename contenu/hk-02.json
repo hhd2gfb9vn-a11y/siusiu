@@ -9,7 +9,7 @@
   "mots": [
     {
       "id": "hk-caa", "trad": "茶", "simp": "茶", "pron": ["caa4"], "fr": "thé",
-      "phrases": [{"suite": ["hk-caa", "，", "hk-mgoi", "！"], "fr": "Un thé, s'il vous plaît !", "aRelire": true, "regle": "Ce qu'on veut d'abord, la politesse ensuite."}]
+      "phrases": [{"suite": ["hk-caa", "，", "hk-mgoi", "！"], "fr": "Un thé, s'il vous plaît !", "eviter": ["hk-jiu"], "aRelire": true, "regle": "Ce qu'on veut d'abord, la politesse ensuite."}]
     },
     {
       "id": "hk-jiu", "trad": "要", "simp": "要", "pron": ["jiu3"], "fr": "vouloir",
@@ -54,7 +54,7 @@
     {
       "id": "hk-maaidaan", "trad": "埋單", "simp": "埋单", "pron": ["maai4", "daan1"], "fr": "l'addition",
       "note": "Se dit au restaurant pour demander à payer.",
-      "phrases": [{"suite": ["hk-maaidaan", "，", "hk-mgoi", "！"], "fr": "L'addition, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-maaidaan"]], "regle": "[[hk-mgoi]] peut venir avant ou après."}]
+      "phrases": [{"suite": ["hk-maaidaan", "，", "hk-mgoi", "！"], "fr": "L'addition, s'il vous plaît !", "eviter": ["hk-jiu"], "aRelire": true, "aussi": [["hk-mgoi", "hk-maaidaan"]], "regle": "[[hk-mgoi]] peut venir avant ou après."}]
     }
   ]
 }

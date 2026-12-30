@@ -1,0 +1,65 @@
+{
+  "id": "hsk-04",
+  "ligne": "hsk",
+  "nom": "Ma famille",
+  "lecons": [
+    ["hsk-you", "hsk-meiyou", "hsk-ge", "hsk-jia", "hsk-baba"],
+    ["hsk-mama", "hsk-gege", "hsk-jiejie", "hsk-didi", "hsk-meimei"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-you", "trad": "有", "simp": "有", "pron": ["yǒu"], "fr": "avoir",
+      "note": "Le verbe garde la même forme avec je, tu ou il.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "J'ai des amis chinois.", "eviter": ["hsk-de"], "regle": "Même ordre qu'en français. Pas de mot pour « des »."}]
+    },
+    {
+      "id": "hsk-meiyou", "trad": "沒有", "simp": "没有", "pron": ["méi", "yǒu"], "fr": "ne pas avoir",
+      "note": "Le contraire de [[hsk-you]]. On ne met jamais [[hsk-bu]] devant [[hsk-you]].",
+      "phrases": [{"suite": ["hsk-elle", "hsk-meiyou", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "Elle n'a pas d'ami chinois.", "eviter": ["hsk-de"], "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}]
+    },
+    {
+      "id": "hsk-ge", "trad": "個", "simp": "个", "pron": ["gè"], "fr": "(compteur courant)",
+      "note": "Entre un nombre et ce qu'on compte, il faut un compteur. [[hsk-ge]] est le plus courant. Après [[hsk-yi]], on entend yí ge.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-yi", "hsk-ge", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "J'ai un ami chinois.", "eviter": ["hsk-de"], "regle": "Le nombre, puis [[hsk-ge]], puis la personne ou la chose."}]
+    },
+    {
+      "id": "hsk-jia", "trad": "家", "simp": "家", "pron": ["jiā"], "fr": "famille, maison",
+      "phrases": [{"suite": ["hsk-wo", "hsk-jia", "hsk-you", "hsk-wu", "hsk-ge", "hsk-ren", "。"], "fr": "Nous sommes cinq dans ma famille.", "eviter": ["hsk-de"], "regle": "Mot à mot : « ma famille a cinq personnes ». Pas besoin de [[hsk-de]] après [[hsk-wo]]."}]
+    },
+    {
+      "id": "hsk-baba", "trad": "爸爸", "simp": "爸爸", "pron": ["bà", "ba"], "fr": "papa",
+      "note": "Se dit à tout âge, pour « papa » et pour « mon père ». La seconde syllabe est légère.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-baba", "hsk-shi", "hsk-laoshi", "。"], "fr": "Mon père est professeur.", "eviter": ["hsk-de"], "regle": "Pour la famille, on dit [[hsk-wo]] puis la personne, sans [[hsk-de]]."}]
+    },
+    {
+      "id": "hsk-mama", "trad": "媽媽", "simp": "妈妈", "pron": ["mā", "ma"], "fr": "maman",
+      "note": "La première syllabe est haute et plate, la seconde légère.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-mama", "hsk-ye", "hsk-shi", "hsk-laoshi", "。"], "fr": "Ma mère aussi est professeure.", "eviter": ["hsk-de"], "regle": "[[hsk-ye]] se place après la personne et avant le verbe."}]
+    },
+    {
+      "id": "hsk-gege", "trad": "哥哥", "simp": "哥哥", "pron": ["gē", "ge"], "fr": "grand frère",
+      "note": "On précise toujours s'il est plus âgé ou plus jeune que soi.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-yi", "hsk-ge", "hsk-gege", "。"], "fr": "J'ai un grand frère.", "regle": "Le nombre, puis [[hsk-ge]], puis la personne."}]
+    },
+    {
+      "id": "hsk-jiejie", "trad": "姐姐", "simp": "姐姐", "pron": ["jiě", "jie"], "fr": "grande sœur",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-you", "hsk-jiejie", "hsk-ma", "？"], "fr": "Tu as une grande sœur ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."},
+        {"suite": ["hsk-wo", "hsk-you", "hsk-san", "hsk-ge", "hsk-jiejie", "。"], "fr": "J'ai trois grandes sœurs.", "regle": "Le nombre, puis [[hsk-ge]], puis la personne. Rien ne marque le pluriel."}
+      ]
+    },
+    {
+      "id": "hsk-didi", "trad": "弟弟", "simp": "弟弟", "pron": ["dì", "di"], "fr": "petit frère",
+      "note": "Plus jeune que soi. Plus âgé, c'est [[hsk-gege]].",
+      "phrases": [{"suite": ["hsk-wo", "hsk-meiyou", "hsk-didi", "。"], "fr": "Je n'ai pas de petit frère.", "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}]
+    },
+    {
+      "id": "hsk-meimei", "trad": "妹妹", "simp": "妹妹", "pron": ["mèi", "mei"], "fr": "petite sœur",
+      "note": "Plus jeune que soi. Plus âgée, c'est [[hsk-jiejie]].",
+      "phrases": [
+        {"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-meimei", "。"], "fr": "C'est ma petite sœur.", "eviter": ["hsk-de", "hsk-zhe", "hsk-na"], "regle": "Pour la famille, on dit [[hsk-wo]] puis la personne, sans [[hsk-de]]."},
+        {"suite": ["hsk-ni", "hsk-meimei", "hsk-jiao", "hsk-shenme", "hsk-mingzi", "？"], "fr": "Comment s'appelle ta petite sœur ?", "eviter": ["hsk-de"], "regle": "La question garde l'ordre de la réponse. Mot à mot : « ta petite sœur s'appelle quel nom »."}
+      ]
+    }
+  ]
+}

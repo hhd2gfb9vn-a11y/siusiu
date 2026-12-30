@@ -1,0 +1,59 @@
+{
+  "id": "hsk-06",
+  "ligne": "hsk",
+  "nom": "J'ai faim",
+  "lecons": [
+    ["hsk-chi", "hsk-boire", "hsk-cha", "hsk-shui", "hsk-niunai"],
+    ["hsk-mifan", "hsk-mianbao", "hsk-pingguo", "hsk-shuiguo", "hsk-xiang"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-chi", "trad": "吃", "simp": "吃", "pron": ["chī"], "fr": "manger",
+      "phrases": [{"suite": ["hsk-ni", "hsk-chi", "hsk-shenme", "？"], "fr": "Tu manges quoi ?", "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-boire", "trad": "喝", "simp": "喝", "pron": ["hē"], "fr": "boire",
+      "phrases": [{"suite": ["hsk-nimen", "hsk-boire", "hsk-shenme", "？"], "fr": "Vous buvez quoi ?", "eviter": ["hsk-men"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-cha", "trad": "茶", "simp": "茶", "pron": ["chá"], "fr": "thé",
+      "phrases": [{"suite": ["hsk-wo", "hsk-boire", "hsk-cha", "。"], "fr": "Je bois du thé.", "regle": "Même ordre qu'en français. Pas de mot pour « du »."}]
+    },
+    {
+      "id": "hsk-shui", "trad": "水", "simp": "水", "pron": ["shuǐ"], "fr": "eau",
+      "phrases": [{"suite": ["hsk-wo", "hsk-boire", "hsk-shui", "，", "hsk-ni", "hsk-ne", "？"], "fr": "Je bois de l'eau, et toi ?", "regle": "La phrase entière, puis la personne et [[hsk-ne]]."}]
+    },
+    {
+      "id": "hsk-niunai", "trad": "牛奶", "simp": "牛奶", "pron": ["niú", "nǎi"], "fr": "lait",
+      "note": "Mot à mot : « lait de vache ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-meimei", "hsk-bu", "hsk-boire", "hsk-niunai", "。"], "fr": "Ma petite sœur ne boit pas de lait.", "eviter": ["hsk-de"], "regle": "[[hsk-bu]] se place devant le verbe."}]
+    },
+    {
+      "id": "hsk-mifan", "trad": "米飯", "simp": "米饭", "pron": ["mǐ", "fàn"], "fr": "riz cuit",
+      "note": "Le riz blanc qu'on sert dans un bol.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-chi", "hsk-mifan", "hsk-ma", "？"], "fr": "Tu manges du riz ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-mianbao", "trad": "麪包", "simp": "面包", "pron": ["miàn", "bāo"], "fr": "pain",
+      "note": "En traditionnel, on voit aussi 麵包.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-didi", "hsk-chi", "hsk-mianbao", "。"], "fr": "Mon petit frère mange du pain.", "eviter": ["hsk-de"], "regle": "Pour la famille, on dit [[hsk-wo]] puis la personne, sans [[hsk-de]]."}]
+    },
+    {
+      "id": "hsk-pingguo", "trad": "蘋果", "simp": "苹果", "pron": ["píng", "guǒ"], "fr": "pomme",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-wu", "hsk-ge", "hsk-pingguo", "。"], "fr": "J'ai cinq pommes.", "regle": "Le nombre, puis [[hsk-ge]], puis la chose. Rien ne marque le pluriel."}]
+    },
+    {
+      "id": "hsk-shuiguo", "trad": "水果", "simp": "水果", "pron": ["shuǐ", "guǒ"], "fr": "fruit",
+      "note": "Commence par le caractère de [[hsk-shui]], « eau ». À l'oreille, on entend shuí guǒ : quand deux 3es tons se suivent, le premier monte.",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-shuiguo", "？"], "fr": "C'est quel fruit ?", "eviter": ["hsk-na"], "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."}]
+    },
+    {
+      "id": "hsk-xiang", "trad": "想", "simp": "想", "pron": ["xiǎng"], "fr": "vouloir, penser",
+      "note": "Devant un verbe : avoir envie de le faire.",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-xiang", "hsk-chi", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu veux manger ?", "regle": "[[hsk-xiang]] se place devant l'autre verbe."},
+        {"suite": ["hsk-wo", "hsk-xiang", "hsk-boire", "hsk-cha", "。"], "fr": "J'aimerais boire du thé.", "regle": "[[hsk-xiang]] se place devant l'autre verbe."}
+      ]
+    }
+  ]
+}

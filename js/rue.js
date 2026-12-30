@@ -90,10 +90,10 @@ export function creerRue({ contenu, etages, arret, avancee }) {
   const n = etages.length;
   const x = (i) => `calc(var(--depart) + ${i} * (100% - var(--depart) - 12px) / ${n})`;
   const { loin, pres } = morceau(ENSEIGNES.map((id) => contenu.unites.get(id).trad));
-  const calque = (nom, dessin) => h('div', { class: `calque ${nom}`, 'aria-hidden': 'true', html: serie(3, () => `<svg viewBox="0 -262 ${LARGEUR} 262">${dessin}</svg>`) });
+  const calque = (nom, dessin) => h('div', { class: `calque ${nom}`, 'aria-hidden': 'true', html: serie(Math.max(3, Math.ceil(n / 2)), () => `<svg viewBox="0 -262 ${LARGEUR} 262">${dessin}</svg>`) });
   const trams = contenu.plan.lignes.map((l) => {
     const a = avancee[l.id];
-    const place = a ? `calc(${x(a.rang)} - ${a.part < 1 ? 'var(--quai) - 34px' : 'var(--quai)'})` : '12px';
+    const place = a ? `max(12px, ${x(a.rang)} - ${a.part < 1 ? 'var(--quai) - 34px' : 'var(--quai)'})` : '12px';
     const t = h('span', { class: `tram ${l.id}`, style: `left:${dernieres[l.id] ?? place}`, html: TRAM_COTE });
     dernieres[l.id] = place;
     requestAnimationFrame(() => requestAnimationFrame(() => { t.style.left = place; }));
@@ -106,7 +106,18 @@ export function creerRue({ contenu, etages, arret, avancee }) {
       return e.arrets ? e.arrets.map((id, k) => id && place(arret(id, contenu.plan.lignes[k].id))) : place(arret(e.correspondance, 'correspondance'));
     }).flat());
   const rue = h('div', { class: 'rue' }, scene);
-  // Quand la rue est plus longue que la fenêtre, on arrive devant le prochain arrêt.
-  requestAnimationFrame(() => { const b = scene.querySelector('.prochain'); if (b) rue.scrollLeft = b.offsetLeft - rue.clientWidth / 2; });
-  return rue;
+  // Rue plus longue que la fenêtre : deux flèches, montrées seulement s'il reste quelque chose de ce côté.
+  const calme = matchMedia('(prefers-reduced-motion: reduce)');
+  const fleche = (classe, signe, nom, sens) => h('button', { class: `glisser ${classe}`, 'aria-label': nom, hidden: true,
+    onclick: () => rue.scrollBy({ left: sens * rue.clientWidth * 0.7, behavior: calme.matches ? 'auto' : 'smooth' }) }, signe);
+  const [avant, apres] = [fleche('avant', '←', 'Voir les arrêts précédents', -1), fleche('apres', '→', 'Voir les arrêts suivants', 1)];
+  const majFleches = () => {
+    avant.hidden = rue.scrollLeft < 8;
+    apres.hidden = rue.scrollLeft + rue.clientWidth > rue.scrollWidth - 8;
+  };
+  rue.addEventListener('scroll', majFleches, { passive: true });
+  new ResizeObserver(majFleches).observe(rue);
+  // On arrive devant le prochain arrêt.
+  requestAnimationFrame(() => { const b = scene.querySelector('.prochain'); if (b) rue.scrollLeft = b.offsetLeft - rue.clientWidth / 2; majFleches(); });
+  return h('div', { class: 'cadre-rue' }, rue, avant, apres);
 }

@@ -1,0 +1,61 @@
+{
+  "id": "hsk-05",
+  "ligne": "hsk",
+  "nom": "Qui est-ce ?",
+  "lecons": [
+    ["hsk-shei", "hsk-zhe", "hsk-na", "hsk-men", "hsk-women"],
+    ["hsk-nimen", "hsk-tamen", "hsk-elles", "hsk-ne", "hsk-he"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-shei", "trad": "誰", "simp": "谁", "pron": ["shéi"], "fr": "qui",
+      "note": "La voix dit shuí, l'autre prononciation. Les deux sont justes ; shéi est plus courant à l'oral.",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-shei", "？"], "fr": "Qui est-elle ?", "regle": "Le mot de question prend la place de la réponse. Mot à mot : « elle est qui »."}]
+    },
+    {
+      "id": "hsk-zhe", "trad": "這", "simp": "这", "pron": ["zhè"], "fr": "ce, ceci",
+      "note": "Pour ce qui est près de soi. Sert à présenter quelqu'un.",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-wo", "hsk-mama", "。"], "fr": "Voici ma mère.", "eviter": ["hsk-de", "hsk-na", "hsk-elle"], "regle": "[[hsk-zhe]], puis [[hsk-shi]], puis la personne ou la chose."}]
+    },
+    {
+      "id": "hsk-na", "trad": "那", "simp": "那", "pron": ["nà"], "fr": "ce, cela",
+      "note": "Pour ce qui est loin de soi. Plus près, c'est [[hsk-zhe]].",
+      "phrases": [{"suite": ["hsk-na", "hsk-shi", "hsk-wo", "hsk-de", "hsk-laoshi", "。"], "fr": "Là-bas, c'est mon professeur.", "eviter": ["hsk-zhe", "hsk-elle"], "regle": "[[hsk-na]], puis [[hsk-shi]], puis la personne ou la chose."}]
+    },
+    {
+      "id": "hsk-men", "trad": "們", "simp": "们", "pron": ["men"], "fr": "(pluriel des personnes)",
+      "note": "Syllabe légère, sans ton. Seulement pour des personnes, et jamais avec un nombre.",
+      "phrases": [{"suite": ["hsk-pengyou", "hsk-men", "，", "hsk-zaijian", "！"], "fr": "Au revoir, les amis !", "aussi": [["hsk-zaijian", "hsk-pengyou", "hsk-men"]], "regle": "[[hsk-men]] se place juste après la personne."}]
+    },
+    {
+      "id": "hsk-women", "trad": "我們", "simp": "我们", "pron": ["wǒ", "men"], "fr": "nous",
+      "note": "[[hsk-wo]] et [[hsk-men]] : « je » au pluriel.",
+      "phrases": [{"suite": ["hsk-women", "hsk-shi", "hsk-xuesheng", "。"], "fr": "Nous sommes étudiants.", "eviter": ["hsk-men"], "regle": "[[hsk-women]] dit déjà qu'on est plusieurs : [[hsk-xuesheng]] ne change pas."}]
+    },
+    {
+      "id": "hsk-nimen", "trad": "你們", "simp": "你们", "pron": ["nǐ", "men"], "fr": "vous",
+      "note": "Pour plusieurs personnes. À une seule personne, on dit [[hsk-ni]].",
+      "phrases": [{"suite": ["hsk-nimen", "hsk-shi", "hsk-zhongguo", "hsk-ren", "hsk-ma", "？"], "fr": "Vous êtes chinois ?", "eviter": ["hsk-men"], "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-tamen", "trad": "他們", "simp": "他们", "pron": ["tā", "men"], "fr": "ils, eux",
+      "note": "Pour des hommes, ou un groupe d'hommes et de femmes.",
+      "phrases": [{"suite": ["hsk-tamen", "hsk-shi", "hsk-wo", "hsk-de", "hsk-pengyou", "。"], "fr": "Ce sont mes amis.", "eviter": ["hsk-men", "hsk-zhe", "hsk-na"], "regle": "La personne, puis [[hsk-de]], puis l'ami. Rien d'autre ne marque le pluriel."}]
+    },
+    {
+      "id": "hsk-elles", "trad": "她們", "simp": "她们", "pron": ["tā", "men"], "fr": "elles",
+      "note": "Même son que [[hsk-tamen]]. Seule l'écriture change, comme pour « il » et « elle ».",
+      "phrases": [{"suite": ["hsk-elles", "hsk-ye", "hsk-shi", "hsk-xuesheng", "。"], "fr": "Elles aussi sont étudiantes.", "eviter": ["hsk-men"], "regle": "[[hsk-ye]] se place après la personne et avant le verbe."}]
+    },
+    {
+      "id": "hsk-ne", "trad": "呢", "simp": "呢", "pron": ["ne"], "fr": "et… ?",
+      "note": "Syllabe légère, sans ton. Renvoie la question.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-shi", "hsk-xuesheng", "，", "hsk-ni", "hsk-ne", "？"], "fr": "Je suis étudiant, et toi ?", "regle": "La personne, puis [[hsk-ne]] : la même question, sans la répéter."}]
+    },
+    {
+      "id": "hsk-he", "trad": "和", "simp": "和", "pron": ["hé"], "fr": "et, avec",
+      "note": "Relie deux personnes ou deux choses, pas deux phrases.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-he", "hsk-elle", "hsk-shi", "hsk-pengyou", "。"], "fr": "Elle et moi, nous sommes amis.", "aussi": [["hsk-elle", "hsk-he", "hsk-wo", "hsk-shi", "hsk-pengyou"]], "regle": "[[hsk-he]] se place entre les deux personnes."}]
+    }
+  ]
+}

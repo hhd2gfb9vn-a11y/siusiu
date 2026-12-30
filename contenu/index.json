@@ -1,7 +1,7 @@
 {
   "lignes": [
-    {"id": "hsk", "nom": "HSK", "langue": "mandarin", "arrets": ["hsk-01", "hsk-02"]},
-    {"id": "hk", "nom": "Hong Kong", "langue": "cantonais", "arrets": ["hk-01", "hk-02"]}
+    {"id": "hsk", "nom": "HSK", "langue": "mandarin", "arrets": ["hsk-01", "hsk-02", "hsk-03", "hsk-04", "hsk-05", "hsk-06"]},
+    {"id": "hk", "nom": "Hong Kong", "langue": "cantonais", "arrets": ["hk-01", "hk-02", "hk-03", "hk-04"]}
   ],
   "correspondances": ["corr-01"],
   "noms": [

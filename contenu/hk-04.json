@@ -1,0 +1,70 @@
+{
+  "id": "hk-04",
+  "ligne": "hk",
+  "nom": "Payer",
+  "lecons": [
+    ["hk-go", "hk-loeng", "hk-baak", "hk-man", "hk-maai"],
+    ["hk-gwai", "hk-peng", "hk-jingam", "hk-baatdaattung", "hk-geido"]
+  ],
+  "mots": [
+    {
+      "id": "hk-go", "trad": "個", "simp": "个", "pron": ["go3"], "fr": "(compteur courant)",
+      "note": "Entre un nombre et ce qu'on compte, il faut un compteur. [[hk-go]] est le plus courant ; tu l'as déjà vu dans [[hk-nigo]].",
+      "phrases": [{"suite": ["hk-jat", "hk-go", "，", "hk-mgoi", "！"], "fr": "Un, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-jat", "hk-go"]], "eviter": ["hk-jiu"], "regle": "Le nombre, puis [[hk-go]], puis la politesse."}]
+    },
+    {
+      "id": "hk-loeng", "trad": "兩", "simp": "两", "pron": ["loeng5"], "fr": "deux (devant un compteur)",
+      "note": "Pour compter un, deux, trois, on dit [[hk-ji]].",
+      "proche": ["hk-ji"],
+      "phrases": [{"suite": ["hk-loeng", "hk-go", "，", "hk-mgoi", "！"], "fr": "Deux, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-loeng", "hk-go"]], "eviter": ["hk-jiu"], "regle": "Devant [[hk-go]], « deux » se dit [[hk-loeng]]."}]
+    },
+    {
+      "id": "hk-baak", "trad": "百", "simp": "百", "pron": ["baak3"], "fr": "cent",
+      "phrases": [
+        {"suite": ["hk-jat", "hk-baak", "。"], "fr": "Cent.", "aRelire": true, "regle": "On dit le « un » : mot à mot, « un cent »."},
+        {"suite": ["hk-ng", "hk-baak", "。"], "fr": "Cinq cents.", "aRelire": true, "regle": "Le chiffre se place devant [[hk-baak]]."}
+      ]
+    },
+    {
+      "id": "hk-man", "trad": "蚊", "simp": "蚊", "pron": ["man1"], "fr": "dollar (à l'oral)",
+      "note": "Le mot de tous les jours pour le dollar de Hong Kong. Sur les étiquettes, tu liras $ ou 元.",
+      "phrases": [
+        {"suite": ["hk-nigo", "hk-ng", "hk-sap", "hk-man", "。"], "fr": "Celui-ci coûte cinquante dollars.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La chose, puis le prix, sans verbe « coûter »."},
+        {"suite": ["hk-loeng", "hk-baak", "hk-man", "。"], "fr": "Deux cents dollars.", "aRelire": true, "regle": "Le nombre, puis [[hk-man]]."}
+      ]
+    },
+    {
+      "id": "hk-maai", "trad": "買", "simp": "买", "pron": ["maai5"], "fr": "acheter",
+      "note": "Attention au ton : 賣 (maai6), plus bas, veut dire « vendre ».",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-maai", "hk-seoi", "。"], "fr": "Je veux acheter de l'eau.", "aRelire": true, "regle": "[[hk-jiu]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hk-gwai", "trad": "貴", "simp": "贵", "pron": ["gwai3"], "fr": "cher",
+      "phrases": [{"suite": ["hk-nigo", "hk-m", "hk-gwai", "。"], "fr": "Celui-ci n'est pas cher.", "aRelire": true, "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-gwai]]."}]
+    },
+    {
+      "id": "hk-peng", "trad": "平", "simp": "平", "pron": ["peng4"], "fr": "bon marché",
+      "note": "Le contraire de [[hk-gwai]]. Dans d'autres mots, ce caractère se lit ping4.",
+      "phrases": [{"suite": ["hk-nigo", "hk-m", "hk-peng", "。"], "fr": "Celui-ci n'est pas bon marché.", "aRelire": true, "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-peng]]."}]
+    },
+    {
+      "id": "hk-jingam", "trad": "現金", "simp": "现金", "pron": ["jin6", "gam1"], "fr": "argent liquide",
+      "note": "Utile à avoir : certains petits restaurants ne prennent que ça.",
+      "phrases": [{"suite": ["hk-ngo", "hk-mou", "hk-jingam", "。"], "fr": "Je n'ai pas d'argent liquide.", "aRelire": true, "regle": "[[hk-mou]] prend la place de [[hk-jau]]."}]
+    },
+    {
+      "id": "hk-baatdaattung", "trad": "八達通", "simp": "八达通", "pron": ["baat3", "daat6", "tung1"], "fr": "carte Octopus",
+      "note": "La carte à poser sur la borne, dans les transports et dans beaucoup de magasins.",
+      "phrases": [
+        {"suite": ["hk-baatdaattung", "，", "hk-mgoi", "！"], "fr": "Par carte Octopus, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-baatdaattung"]], "eviter": ["hk-jiu"], "regle": "La façon de payer, puis la politesse."},
+        {"suite": ["hk-ngo", "hk-jau", "hk-baatdaattung", "。"], "fr": "J'ai une carte Octopus.", "aRelire": true, "regle": "Même ordre qu'en français. Pas de mot pour « une »."}
+      ]
+    },
+    {
+      "id": "hk-geido", "trad": "幾多", "simp": "几多", "pron": ["gei2", "do1"], "fr": "combien",
+      "note": "Pour un prix, on dit [[hk-geidocin]].",
+      "proche": ["hk-geidocin"],
+      "phrases": [{"suite": ["hk-nei", "hk-jiu", "hk-geido", "hk-go", "？"], "fr": "Tu en veux combien ?", "aRelire": true, "regle": "Le mot de question prend la place du nombre, devant [[hk-go]]."}]
+    }
+  ]
+}

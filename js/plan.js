@@ -118,6 +118,15 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
 
   if (large) return accueil();
 
+  // Le plan s'ouvre devant le prochain arrêt, sauf s'il y a un avis à lire en haut.
+  const devant = garde ? garde.arret : suite?.arret.id;
+  requestAnimationFrame(() => {
+    const [b, bas] = [document.querySelector('.carte .vise'), document.querySelector('.plan .action')];
+    if (!b || !bas || document.querySelector('.plan > .avis')) return;
+    const trop = b.getBoundingClientRect().bottom + 24 - bas.getBoundingClientRect().top;
+    if (trop > 0) scrollBy(0, trop);
+  });
+
   return h('div', { class: 'ecran plan' },
     h('header', { class: 'girouette' },
       h('div', { class: 'enseigne' }, h('h1', {}, 'Siu Siu'), h('span', { lang: 'yue-Hant-HK' }, '少少')),
@@ -129,8 +138,8 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
     h('div', { class: 'carte' },
       h('div', { class: 'tete' }, contenu.plan.lignes.map((l) => h('p', { class: `terminus ${l.id}` }, h('strong', {}, l.nom), h('span', {}, l.langue)))),
       rangees.map((r) => (r.arrets
-        ? h('div', { class: 'rangee' }, r.arrets.map((id, i) => arretBouton(id, contenu.plan.lignes[i].id)))
-        : h('div', { class: 'rangee' }, arretBouton(r.correspondance, 'correspondance')))),
+        ? h('div', { class: 'rangee' }, r.arrets.map((id, i) => arretBouton(id, `${contenu.plan.lignes[i].id} ${id && id === devant ? 'vise' : ''}`)))
+        : h('div', { class: 'rangee' }, arretBouton(r.correspondance, `correspondance ${r.correspondance === devant ? 'vise' : ''}`)))),
       trams, h('p', { class: 'suite' }, 'Arrêts suivants en construction')),
     lignes.some((l) => l.appris.length) && h('div', { class: 'revisions' }, lignes.map(revision),
       h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: tons }, 'Tons'))),

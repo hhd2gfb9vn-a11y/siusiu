@@ -35,17 +35,17 @@
     {
       "id": "hsk-de", "trad": "的", "simp": "的", "pron": ["de"], "fr": "de (possession)",
       "note": "Syllabe légère, sans ton. Avec [[hsk-wo]], il donne « mon, ma, mes ».",
-      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-laoshi", "。"], "fr": "C'est ma professeure.", "regle": "La personne, puis [[hsk-de]], puis ce qui est à elle. Mot à mot : « elle est moi-de professeure »."}]
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-laoshi", "。"], "fr": "C'est ma professeure.", "eviter": ["hsk-zhe", "hsk-na"], "regle": "La personne, puis [[hsk-de]], puis ce qui est à elle. Mot à mot : « elle est moi-de professeure »."}]
     },
     {
       "id": "hsk-pengyou", "trad": "朋友", "simp": "朋友", "pron": ["péng", "you"], "fr": "ami",
       "note": "La seconde syllabe est légère : elle n'a pas de ton.",
-      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-pengyou", "。"], "fr": "C'est mon amie.", "regle": "La personne, puis [[hsk-de]], puis l'ami."}]
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-pengyou", "。"], "fr": "C'est mon amie.", "eviter": ["hsk-zhe", "hsk-na"], "regle": "La personne, puis [[hsk-de]], puis l'ami."}]
     },
     {
       "id": "hsk-zhongguo", "trad": "中國", "simp": "中国", "pron": ["Zhōng", "guó"], "fr": "Chine",
       "note": "Mot à mot : « pays du milieu ».",
-      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "C'est mon amie chinoise.", "regle": "Le mot qui précise vient devant : [[hsk-zhongguo]], puis [[hsk-pengyou]]."}]
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "C'est mon amie chinoise.", "eviter": ["hsk-zhe", "hsk-na"], "regle": "Le mot qui précise vient devant : [[hsk-zhongguo]], puis [[hsk-pengyou]]."}]
     },
     {
       "id": "hsk-ren", "trad": "人", "simp": "人", "pron": ["rén"], "fr": "personne",

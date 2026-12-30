@@ -1,0 +1,64 @@
+{
+  "id": "hk-03",
+  "ligne": "hk",
+  "nom": "Compter jusqu'à dix",
+  "lecons": [
+    ["hk-jat", "hk-ji", "hk-saam", "hk-sei", "hk-ng"],
+    ["hk-luk", "hk-cat", "hk-baat", "hk-gau", "hk-sap"]
+  ],
+  "mots": [
+    {
+      "id": "hk-jat", "trad": "一", "simp": "一", "pron": ["jat1"], "fr": "un",
+      "note": "Le t final ne s'entend presque pas : la langue se place, puis le son s'arrête net.",
+      "phrases": [{"suite": ["hk-jat", "。"], "fr": "Un.", "aRelire": true}]
+    },
+    {
+      "id": "hk-ji", "trad": "二", "simp": "二", "pron": ["ji6"], "fr": "deux",
+      "note": "Pour compter. Devant un compteur, on dit [[hk-loeng]].",
+      "proche": ["hk-loeng"],
+      "phrases": [{"suite": ["hk-jat", "、", "hk-ji", "。"], "fr": "Un, deux.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-saam", "trad": "三", "simp": "三", "pron": ["saam1"], "fr": "trois",
+      "phrases": [{"suite": ["hk-jat", "、", "hk-ji", "、", "hk-saam", "！"], "fr": "Un, deux, trois !", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-sei", "trad": "四", "simp": "四", "pron": ["sei3"], "fr": "quatre",
+      "note": "Ressemble à 死 (sei2), « mourir », à un ton près. Des immeubles n'ont pas de 4e étage.",
+      "phrases": [{"suite": ["hk-ji", "、", "hk-saam", "、", "hk-sei", "。"], "fr": "Deux, trois, quatre.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-ng", "trad": "五", "simp": "五", "pron": ["ng5"], "fr": "cinq",
+      "note": "Pas de voyelle : seulement le son « ng ». On entend souvent m5, bouche fermée.",
+      "phrases": [{"suite": ["hk-saam", "、", "hk-sei", "、", "hk-ng", "。"], "fr": "Trois, quatre, cinq.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-luk", "trad": "六", "simp": "六", "pron": ["luk6"], "fr": "six",
+      "note": "Le k final ne s'entend presque pas : le son s'arrête net.",
+      "phrases": [{"suite": ["hk-sei", "、", "hk-ng", "、", "hk-luk", "。"], "fr": "Quatre, cinq, six.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-cat", "trad": "七", "simp": "七", "pron": ["cat1"], "fr": "sept",
+      "note": "Rime avec [[hk-jat]]. Le c du jyutping se dit « ts », avec un souffle.",
+      "phrases": [{"suite": ["hk-ng", "、", "hk-luk", "、", "hk-cat", "。"], "fr": "Cinq, six, sept.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-baat", "trad": "八", "simp": "八", "pron": ["baat3"], "fr": "huit",
+      "note": "Le chiffre qui porte bonheur : il rime avec 發 (faat3), « s'enrichir ».",
+      "phrases": [{"suite": ["hk-luk", "、", "hk-cat", "、", "hk-baat", "。"], "fr": "Six, sept, huit.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-gau", "trad": "九", "simp": "九", "pron": ["gau2"], "fr": "neuf",
+      "phrases": [{"suite": ["hk-cat", "、", "hk-baat", "、", "hk-gau", "。"], "fr": "Sept, huit, neuf.", "aRelire": true, "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hk-sap", "trad": "十", "simp": "十", "pron": ["sap6"], "fr": "dix",
+      "note": "Finit lèvres fermées, sans laisser sortir le p. Pour vingt, on entend aussi 廿 (jaa6).",
+      "phrases": [
+        {"suite": ["hk-ji", "hk-sap", "。"], "fr": "Vingt.", "aRelire": true, "regle": "Le chiffre devant [[hk-sap]] multiplie : deux fois dix."},
+        {"suite": ["hk-sap", "hk-ji", "。"], "fr": "Douze.", "aRelire": true, "regle": "Le chiffre après [[hk-sap]] s'ajoute : dix plus deux."},
+        {"suite": ["hk-ng", "hk-sap", "hk-luk", "。"], "fr": "Cinquante-six.", "aRelire": true, "regle": "Cinq fois dix, plus six."}
+      ]
+    }
+  ]
+}

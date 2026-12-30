@@ -320,8 +320,12 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   .difficultes ul { margin: 8px 0 14px; }
 
   /* La rue */
-  .rue { flex: 1 0 clamp(330px, 48vh, 620px); display: flex; border: 1.5px solid var(--encre); border-radius: 12px; overflow: auto hidden; background: var(--ciel); }
-  .scene { --chaussee: clamp(224px, 28.5vh, 420px); --tram: clamp(64px, min(10vh, 6.9vw), 170px); --nom: clamp(15px, 1.65vh, 20px); --largeur: max(100vw - 292px, var(--n) * 240px); --quai: calc(var(--tram) + 12px); --depart: calc(var(--tram) + 26px); --voie1: calc(var(--chaussee) * .64); --voie2: calc(var(--chaussee) * .17); position: relative; min-width: max(100%, calc(var(--n) * 240px)); overflow: hidden; }
+  .cadre-rue { position: relative; flex: 1 0 clamp(330px, 48vh, 620px); display: flex; min-width: 0; }
+  .glisser { position: absolute; z-index: 7; top: 14px; width: 48px; height: 48px; border: 1.5px solid var(--encre); border-radius: 6px; background: var(--fond); font-size: 22px; line-height: 1; }
+  .glisser:hover { background: var(--selection); }
+  .glisser.avant { left: 14px; } .glisser.apres { right: 14px; }
+  .rue { flex: 1; min-width: 0; display: flex; border: 1.5px solid var(--encre); border-radius: 12px; overflow: auto hidden; background: var(--ciel); }
+  .scene { --chaussee: clamp(224px, 28.5vh, 420px); --tram: clamp(64px, min(10vh, 6.9vw), 170px); --nom: clamp(15px, 1.65vh, 20px); --pas: calc(var(--tram) + 98px + var(--nom) * 8); --largeur: max(100vw - 292px, var(--n) * var(--pas)); --quai: calc(var(--tram) + 12px); --depart: calc(var(--tram) + 26px); --voie1: calc(var(--chaussee) * .64); --voie2: calc(var(--chaussee) * .17); position: relative; min-width: max(100%, calc(var(--n) * var(--pas))); overflow: hidden; }
   .calque { position: absolute; left: 0; top: 0; bottom: var(--chaussee); display: flex; pointer-events: none; }
   .calque svg { flex: none; display: block; height: 100%; margin-right: -1px; overflow: visible; }
   .calque svg * { vector-effect: non-scaling-stroke; stroke: var(--encre); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -347,7 +351,7 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   .scene .tram .vitre { fill: var(--ciel); }
   .scene .arret { position: absolute; bottom: calc(var(--base) - 10px); max-width: none; min-height: 72px; gap: 8px; align-items: flex-end; flex-direction: row; text-align: left; }
   .scene .rond { width: 26px; height: 26px; }
-  .scene .plaque { width: max-content; max-width: calc((var(--largeur) - var(--tram) - 38px) / var(--n) - var(--tram) - 34px); min-width: 76px; padding: 6px 10px 7px; margin-bottom: 12px; line-height: 1.22; border: 1px solid var(--contour); border-radius: 6px; background: var(--plaque); }
+  .scene .plaque { width: max-content; max-width: calc((var(--largeur) - var(--tram) - 38px) / var(--n) - var(--tram) - 84px); min-width: 76px; padding: 6px 10px 7px; margin-bottom: 12px; line-height: 1.22; border: 1px solid var(--contour); border-radius: 6px; background: var(--plaque); }
   .scene .plaque strong { hyphens: manual; font-size: var(--nom); text-wrap: wrap; }
   .scene .arret:hover .plaque { border-color: var(--encre); }
   .scene .prochain .plaque { border-color: var(--accent); box-shadow: 0 0 0 1.5px var(--accent); }
@@ -498,7 +502,7 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
 @media (min-width: 1800px) and (min-height: 950px) {
   body { font-size: 18px; grid-template-columns: 256px minmax(0, 1fr); }
   .ecran:not(.lecon) { padding-inline: 48px; }
-  .scene { --largeur: max(100vw - 356px, var(--n) * 240px); }
+  .scene { --largeur: max(100vw - 356px, var(--n) * var(--pas)); }
   .tete-accueil h1, .barre.titre h1 { font-size: 42px; }
   .jour small, .scene .plaque span, .nom-voie, .aide { font-size: 16px; }
   .lecon .barre { padding-block: 18px; }
