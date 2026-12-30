@@ -1,0 +1,16 @@
+{
+  "name": "Siu Siu",
+  "short_name": "Siu Siu",
+  "description": "Apprendre un petit peu de chinois avant Hong Kong",
+  "lang": "fr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EAF0ED",
+  "theme_color": "#10312B",
+  "icons": [
+    {"src": "icones/192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

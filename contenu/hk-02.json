@@ -1,0 +1,60 @@
+{
+  "id": "hk-02",
+  "ligne": "hk",
+  "nom": "Un thé, s'il vous plaît",
+  "lecons": [
+    ["hk-caa", "hk-jiu", "hk-naaicaa", "hk-seoi", "hk-nigo"],
+    ["hk-geidocin", "hk-jau", "hk-mou", "hk-mhoujisi", "hk-maaidaan"]
+  ],
+  "mots": [
+    {
+      "id": "hk-caa", "trad": "茶", "simp": "茶", "pron": ["caa4"], "fr": "thé",
+      "phrases": [{"suite": ["hk-caa", "，", "hk-mgoi", "！"], "fr": "Un thé, s'il vous plaît !", "aRelire": true, "regle": "Ce qu'on veut d'abord, la politesse ensuite."}]
+    },
+    {
+      "id": "hk-jiu", "trad": "要", "simp": "要", "pron": ["jiu3"], "fr": "vouloir",
+      "note": "Avec [[hk-mgoi]] à la fin, la demande est polie.",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-caa", "。"], "fr": "Je veux un thé.", "aRelire": true, "regle": "Même ordre qu'en français : la personne, [[hk-jiu]], puis la chose."}]
+    },
+    {
+      "id": "hk-naaicaa", "trad": "奶茶", "simp": "奶茶", "pron": ["naai5", "caa4"], "fr": "thé au lait",
+      "note": "Une spécialité des cafés de Hong Kong : thé noir fort et lait concentré.",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-naaicaa", "，", "hk-mgoi", "！"], "fr": "Je voudrais un thé au lait, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-ngo", "hk-jiu", "hk-naaicaa"]], "regle": "La demande entière, puis [[hk-mgoi]]. On peut aussi commencer par [[hk-mgoi]]."}]
+    },
+    {
+      "id": "hk-seoi", "trad": "水", "simp": "水", "pron": ["seoi2"], "fr": "eau",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-jiu", "hk-seoi", "。"], "fr": "Je ne veux pas d'eau.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-nigo", "trad": "呢個", "simp": "呢个", "pron": ["ni1", "go3"], "fr": "celui-ci",
+      "note": "Pratique en montrant la carte du doigt. On entend souvent li1 go3.",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-nigo", "，", "hk-mgoi", "！"], "fr": "Je voudrais celui-ci, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-ngo", "hk-jiu", "hk-nigo"]], "regle": "La demande entière, puis [[hk-mgoi]]. On peut aussi commencer par [[hk-mgoi]]."}]
+    },
+    {
+      "id": "hk-geidocin", "trad": "幾多錢", "simp": "几多钱", "pron": ["gei2", "do1", "cin2"], "fr": "combien (pour un prix)",
+      "note": "Mot à mot : « combien d'argent ». Pas besoin de verbe.",
+      "phrases": [{"suite": ["hk-nigo", "hk-geidocin", "？"], "fr": "Combien coûte celui-ci ?", "aRelire": true, "regle": "La chose d'abord, puis [[hk-geidocin]], sans verbe « coûter »."}]
+    },
+    {
+      "id": "hk-jau", "trad": "有", "simp": "有", "pron": ["jau5"], "fr": "avoir, il y a",
+      "note": "Le même mot sert pour « avoir » et pour « il y a ».",
+      "phrases": [{"suite": ["hk-jau", "hk-naaicaa", "。"], "fr": "Il y a du thé au lait.", "aRelire": true, "regle": "[[hk-jau]] vient en premier, puis la chose."}]
+    },
+    {
+      "id": "hk-mou", "trad": "冇", "simp": "冇", "pron": ["mou5"], "fr": "ne pas avoir, il n'y a pas",
+      "note": "Le contraire de [[hk-jau]], en un seul mot. On ne met pas [[hk-m]] devant [[hk-jau]].",
+      "phrases": [{"suite": ["hk-mou", "hk-naaicaa", "。"], "fr": "Il n'y a pas de thé au lait.", "aRelire": true, "regle": "[[hk-mou]] vient en premier, puis la chose."}]
+    },
+    {
+      "id": "hk-mhoujisi", "trad": "唔好意思", "simp": "唔好意思", "pron": ["m4", "hou2", "ji3", "si1"], "fr": "pardon, excusez-moi",
+      "note": "Pour s'excuser, ou pour aborder quelqu'un.",
+      "proche": ["hk-mgoi"],
+      "phrases": [{"suite": ["hk-mhoujisi", "，", "hk-nigo", "hk-geidocin", "？"], "fr": "Excusez-moi, combien coûte celui-ci ?", "aRelire": true, "regle": "[[hk-mhoujisi]] vient en premier, puis la question."}]
+    },
+    {
+      "id": "hk-maaidaan", "trad": "埋單", "simp": "埋单", "pron": ["maai4", "daan1"], "fr": "l'addition",
+      "note": "Se dit au restaurant pour demander à payer.",
+      "phrases": [{"suite": ["hk-maaidaan", "，", "hk-mgoi", "！"], "fr": "L'addition, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-maaidaan"]], "regle": "[[hk-mgoi]] peut venir avant ou après."}]
+    }
+  ]
+}

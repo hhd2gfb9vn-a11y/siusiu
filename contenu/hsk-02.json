@@ -1,0 +1,61 @@
+{
+  "id": "hsk-02",
+  "ligne": "hsk",
+  "nom": "Tu es étudiant ?",
+  "lecons": [
+    ["hsk-ma", "hsk-xuesheng", "hsk-laoshi", "hsk-ye", "hsk-elle"],
+    ["hsk-de", "hsk-pengyou", "hsk-zhongguo", "hsk-ren", "hsk-qingwen"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-ma", "trad": "嗎", "simp": "吗", "pron": ["ma"], "fr": "est-ce que (en fin de phrase)",
+      "note": "Syllabe légère, sans ton. Se met à la fin d'une question à laquelle on répond oui ou non.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-shi", "hsk-nom-xiaoming", "hsk-ma", "？"], "fr": "Tu es Xiaoming ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-xuesheng", "trad": "學生", "simp": "学生", "pron": ["xué", "sheng"], "fr": "étudiant, élève",
+      "note": "La voix dit shēng, haut et plat. On entend aussi sheng, léger, sans ton.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-shi", "hsk-xuesheng", "。"], "fr": "Je suis étudiant.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-laoshi", "trad": "老師", "simp": "老师", "pron": ["lǎo", "shī"], "fr": "professeur",
+      "note": "S'emploie aussi pour s'adresser à son professeur.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-shi", "hsk-laoshi", "hsk-ma", "？"], "fr": "Tu es professeur ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-ye", "trad": "也", "simp": "也", "pron": ["yě"], "fr": "aussi",
+      "note": "Après [[hsk-wo]], on entend wó yě : quand deux 3es tons se suivent, le premier monte.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-ye", "hsk-shi", "hsk-xuesheng", "。"], "fr": "Moi aussi, je suis étudiant.", "regle": "[[hsk-ye]] se place après la personne et avant le verbe, jamais à la fin."}]
+    },
+    {
+      "id": "hsk-elle", "trad": "她", "simp": "她", "pron": ["tā"], "fr": "elle",
+      "note": "Même son que 他, « il ». Seule l'écriture change : à gauche, 女 veut dire « femme ».",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-laoshi", "。"], "fr": "Elle est professeure.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-de", "trad": "的", "simp": "的", "pron": ["de"], "fr": "de (possession)",
+      "note": "Syllabe légère, sans ton. Avec [[hsk-wo]], il donne « mon, ma, mes ».",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-laoshi", "。"], "fr": "C'est ma professeure.", "regle": "La personne, puis [[hsk-de]], puis ce qui est à elle. Mot à mot : « elle est moi-de professeure »."}]
+    },
+    {
+      "id": "hsk-pengyou", "trad": "朋友", "simp": "朋友", "pron": ["péng", "you"], "fr": "ami",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-pengyou", "。"], "fr": "C'est mon amie.", "regle": "La personne, puis [[hsk-de]], puis l'ami."}]
+    },
+    {
+      "id": "hsk-zhongguo", "trad": "中國", "simp": "中国", "pron": ["Zhōng", "guó"], "fr": "Chine",
+      "note": "Mot à mot : « pays du milieu ».",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-wo", "hsk-de", "hsk-zhongguo", "hsk-pengyou", "。"], "fr": "C'est mon amie chinoise.", "regle": "Le mot qui précise vient devant : [[hsk-zhongguo]], puis [[hsk-pengyou]]."}]
+    },
+    {
+      "id": "hsk-ren", "trad": "人", "simp": "人", "pron": ["rén"], "fr": "personne",
+      "note": "Le pays suivi de [[hsk-ren]] donne la nationalité.",
+      "phrases": [{"suite": ["hsk-elle", "hsk-shi", "hsk-zhongguo", "hsk-ren", "。"], "fr": "Elle est chinoise.", "regle": "Le pays, puis [[hsk-ren]]. Mot à mot : « personne de Chine »."}]
+    },
+    {
+      "id": "hsk-qingwen", "trad": "請問", "simp": "请问", "pron": ["qǐng", "wèn"], "fr": "excusez-moi (avant une question)",
+      "note": "Sert à aborder quelqu'un pour lui demander quelque chose, pas à demander pardon.",
+      "phrases": [{"suite": ["hsk-qingwen", "，", "hsk-ni", "hsk-shi", "hsk-laoshi", "hsk-ma", "？"], "fr": "Excuse-moi, tu es professeur ?", "regle": "[[hsk-qingwen]] vient en premier, puis la question entière."}]
+    }
+  ]
+}

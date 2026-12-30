@@ -1,0 +1,31 @@
+{
+  "id": "corr-01",
+  "ligne": "corr",
+  "nom": "Même idée, autre mot",
+  "apres": ["hsk-01", "hk-01"],
+  "idees": [
+    {"fr": "être", "hsk": "hsk-shi", "hk": "hk-hai", "note": "Deux mots différents. À Hong Kong, on lit [[hsk-shi]] dans les textes et on dit [[hk-hai]]."},
+    {"fr": "ne… pas", "hsk": "hsk-bu", "hk": "hk-m", "note": "Même place dans la phrase : devant le verbe."},
+    {"fr": "il, lui", "hsk": "hsk-ta", "hk": "hk-keoi", "note": "Deux nouveaux mots. [[hk-keoi]] sert pour « il » et pour « elle »."},
+    {"fr": "au revoir", "hsk": "hsk-zaijian", "hk": "hk-baaibaai", "note": "Entre amis, le mandarin emprunte aussi « bye-bye », avec une autre prononciation."},
+    {"fr": "merci", "hsk": "hsk-xiexie", "hk": "hk-doze", "note": "Le cantonais en a deux : [[hk-doze]] pour un cadeau, [[hk-mgoi]] pour un service."},
+    {"fr": "je, moi", "hsk": "hsk-wo", "hk": "hk-ngo", "note": "Même caractère, autre son. C'est le cas de beaucoup de mots."}
+  ],
+  "lecons": [["hsk-ta", "hk-keoi"]],
+  "mots": [
+    {
+      "id": "hsk-ta", "ligne": "hsk", "trad": "他", "simp": "他", "pron": ["tā"], "fr": "il, lui",
+      "phrases": [
+        {"suite": ["hsk-ta", "hsk-shi", "hsk-nom-xiaoming", "。"], "fr": "Il est Xiaoming.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."},
+        {"suite": ["hsk-ta", "hsk-bu", "hsk-shi", "hsk-nom-xiaoming", "。"], "fr": "Il n'est pas Xiaoming.", "regle": "En mandarin, « ne pas être » : [[hsk-bu]] puis [[hsk-shi]]."}
+      ]
+    },
+    {
+      "id": "hk-keoi", "ligne": "hk", "trad": "佢", "simp": "佢", "pron": ["keoi5"], "fr": "il, elle",
+      "phrases": [
+        {"suite": ["hk-keoi", "hk-hai", "hk-nom-aaming", "。"], "fr": "Il est Ah Ming.", "aRelire": true, "regle": "[[hk-hai]] se place entre la personne et ce qu'elle est."},
+        {"suite": ["hk-keoi", "hk-m", "hk-hai", "hk-nom-aaming", "。"], "fr": "Il n'est pas Ah Ming.", "aRelire": true, "regle": "En cantonais, « ne pas être » : [[hk-m]] puis [[hk-hai]]."}
+      ]
+    }
+  ]
+}

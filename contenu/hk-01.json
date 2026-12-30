@@ -1,0 +1,64 @@
+{
+  "id": "hk-01",
+  "ligne": "hk",
+  "nom": "Bonjour, merci",
+  "lecons": [
+    ["hk-neihou", "hk-zousan", "hk-mgoi", "hk-doze", "hk-baaibaai"],
+    ["hk-nei", "hk-hai", "hk-ngo", "hk-m", "hk-giu"]
+  ],
+  "mots": [
+    {
+      "id": "hk-neihou", "trad": "你好", "simp": "你好", "pron": ["nei5", "hou2"], "fr": "bonjour",
+      "proche": ["hk-zousan"],
+      "phrases": [{"suite": ["hk-neihou", "！"], "fr": "Bonjour !", "aRelire": true}]
+    },
+    {
+      "id": "hk-zousan", "trad": "早晨", "simp": "早晨", "pron": ["zou2", "san4"], "fr": "bonjour (le matin)",
+      "note": "Se dit le matin seulement.",
+      "proche": ["hk-neihou"],
+      "phrases": [{"suite": ["hk-nom-aaming", "，", "hk-zousan", "！"], "fr": "Bonjour, Ah Ming ! (le matin)", "aRelire": true, "aussi": [["hk-zousan", "hk-nom-aaming"]], "regle": "Le prénom peut venir avant ou après la salutation."}]
+    },
+    {
+      "id": "hk-mgoi", "trad": "唔該", "simp": "唔该", "pron": ["m4", "goi1"], "fr": "merci (pour un service), s'il vous plaît",
+      "note": "Pour un service : on te tient la porte, on te sert un thé. Sert aussi à demander poliment.",
+      "proche": ["hk-doze"],
+      "phrases": [{"suite": ["hk-mgoi", "！"], "fr": "Merci ! (pour un service)", "aRelire": true}]
+    },
+    {
+      "id": "hk-doze", "trad": "多謝", "simp": "多谢", "pron": ["do1", "ze6"], "fr": "merci (pour un cadeau)",
+      "note": "Pour un cadeau ou une invitation. Pour un petit service, on dit [[hk-mgoi]].",
+      "proche": ["hk-mgoi"],
+      "phrases": [{"suite": ["hk-doze", "！"], "fr": "Merci ! (pour un cadeau)", "aRelire": true}]
+    },
+    {
+      "id": "hk-baaibaai", "trad": "拜拜", "simp": "拜拜", "pron": ["baai1", "baai3"], "fr": "au revoir",
+      "note": "Vient de l'anglais « bye-bye ». Le même caractère a deux tons ici : 1, puis 3.",
+      "phrases": [{"suite": ["hk-nom-aaming", "，", "hk-baaibaai", "！"], "fr": "Au revoir, Ah Ming !", "aRelire": true, "aussi": [["hk-baaibaai", "hk-nom-aaming"]], "regle": "Le prénom peut venir avant ou après la salutation."}]
+    },
+    {
+      "id": "hk-nei", "trad": "你", "simp": "你", "pron": ["nei5"], "fr": "tu, toi",
+      "note": "À Hong Kong, on entend souvent lei5 : beaucoup de gens disent l à la place de n.",
+      "phrases": [{"suite": ["hk-doze", "hk-nei", "！"], "fr": "Merci à toi ! (pour un cadeau)", "aRelire": true, "regle": "La personne remerciée se place après [[hk-doze]]."}]
+    },
+    {
+      "id": "hk-hai", "trad": "係", "simp": "系", "pron": ["hai6"], "fr": "être ; oui",
+      "note": "Tout seul, il sert à répondre « oui, c'est ça ».",
+      "phrases": [{"suite": ["hk-hai", "，", "hk-mgoi", "！"], "fr": "Oui, s'il vous plaît !", "aRelire": true, "regle": "La réponse d'abord, la politesse ensuite."}]
+    },
+    {
+      "id": "hk-ngo", "trad": "我", "simp": "我", "pron": ["ngo5"], "fr": "je, moi",
+      "note": "On entend souvent o5, sans le ng du début.",
+      "phrases": [{"suite": ["hk-ngo", "hk-hai", "hk-nom-aaming", "。"], "fr": "Je suis Ah Ming.", "aRelire": true, "regle": "[[hk-hai]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hk-m", "trad": "唔", "simp": "唔", "pron": ["m4"], "fr": "ne… pas",
+      "note": "Se dit bouche fermée, sans voyelle.",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-hai", "hk-nom-aaming", "。"], "fr": "Je ne suis pas Ah Ming.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-giu", "trad": "叫", "simp": "叫", "pron": ["giu3"], "fr": "s'appeler",
+      "note": "Le verbe garde la même forme avec je, tu ou il.",
+      "phrases": [{"suite": ["hk-ngo", "hk-giu", "hk-nom-aaming", "。"], "fr": "Je m'appelle Ah Ming.", "aRelire": true, "regle": "Même ordre qu'en français : la personne, [[hk-giu]], puis le nom."}]
+    }
+  ]
+}

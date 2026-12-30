@@ -1,0 +1,11 @@
+{
+  "lignes": [
+    {"id": "hsk", "nom": "HSK", "langue": "mandarin", "arrets": ["hsk-01", "hsk-02"]},
+    {"id": "hk", "nom": "Hong Kong", "langue": "cantonais", "arrets": ["hk-01", "hk-02"]}
+  ],
+  "correspondances": ["corr-01"],
+  "noms": [
+    {"id": "hsk-nom-xiaoming", "ligne": "hsk", "trad": "小明", "simp": "小明", "pron": ["Xiǎo", "míng"], "fr": "Xiaoming, un prénom"},
+    {"id": "hk-nom-aaming", "ligne": "hk", "trad": "阿明", "simp": "阿明", "pron": ["aa3", "ming4"], "fr": "Ah Ming, un prénom"}
+  ]
+}

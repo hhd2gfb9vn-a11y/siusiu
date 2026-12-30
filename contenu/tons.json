@@ -1,0 +1,29 @@
+{
+  "ligne": "hsk",
+  "syllabes": [
+    {"id": "hsk-ton-ba", "trad": "八", "simp": "八", "pron": ["bā"], "fr": "huit"},
+    {"id": "hsk-ton-san", "trad": "三", "simp": "三", "pron": ["sān"], "fr": "trois"},
+    {"id": "hsk-ton-shu", "trad": "書", "simp": "书", "pron": ["shū"], "fr": "livre"},
+    {"id": "hsk-ton-tian", "trad": "天", "simp": "天", "pron": ["tiān"], "fr": "jour, ciel"},
+    {"id": "hsk-ton-he", "trad": "喝", "simp": "喝", "pron": ["hē"], "fr": "boire"},
+    {"id": "hsk-ton-mao", "trad": "貓", "simp": "猫", "pron": ["māo"], "fr": "chat"},
+    {"id": "hsk-ton-cha", "trad": "茶", "simp": "茶", "pron": ["chá"], "fr": "thé"},
+    {"id": "hsk-ton-lai", "trad": "來", "simp": "来", "pron": ["lái"], "fr": "venir"},
+    {"id": "hsk-ton-mang", "trad": "忙", "simp": "忙", "pron": ["máng"], "fr": "occupé"},
+    {"id": "hsk-ton-qian2", "trad": "錢", "simp": "钱", "pron": ["qián"], "fr": "argent"},
+    {"id": "hsk-ton-shi2", "trad": "十", "simp": "十", "pron": ["shí"], "fr": "dix"},
+    {"id": "hsk-ton-nan", "trad": "男", "simp": "男", "pron": ["nán"], "fr": "homme"},
+    {"id": "hsk-ton-wu", "trad": "五", "simp": "五", "pron": ["wǔ"], "fr": "cinq"},
+    {"id": "hsk-ton-jiu", "trad": "九", "simp": "九", "pron": ["jiǔ"], "fr": "neuf"},
+    {"id": "hsk-ton-shui", "trad": "水", "simp": "水", "pron": ["shuǐ"], "fr": "eau"},
+    {"id": "hsk-ton-xiao", "trad": "小", "simp": "小", "pron": ["xiǎo"], "fr": "petit"},
+    {"id": "hsk-ton-mai", "trad": "買", "simp": "买", "pron": ["mǎi"], "fr": "acheter"},
+    {"id": "hsk-ton-gou", "trad": "狗", "simp": "狗", "pron": ["gǒu"], "fr": "chien"},
+    {"id": "hsk-ton-da", "trad": "大", "simp": "大", "pron": ["dà"], "fr": "grand"},
+    {"id": "hsk-ton-er", "trad": "二", "simp": "二", "pron": ["èr"], "fr": "deux"},
+    {"id": "hsk-ton-si", "trad": "四", "simp": "四", "pron": ["sì"], "fr": "quatre"},
+    {"id": "hsk-ton-qu", "trad": "去", "simp": "去", "pron": ["qù"], "fr": "aller"},
+    {"id": "hsk-ton-kan", "trad": "看", "simp": "看", "pron": ["kàn"], "fr": "regarder"},
+    {"id": "hsk-ton-re", "trad": "熱", "simp": "热", "pron": ["rè"], "fr": "chaud"}
+  ]
+}

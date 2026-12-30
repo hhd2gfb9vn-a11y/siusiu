@@ -1,0 +1,60 @@
+{
+  "id": "hsk-01",
+  "ligne": "hsk",
+  "nom": "Dis-moi ton nom",
+  "lecons": [
+    ["hsk-nihao", "hsk-xiexie", "hsk-ni", "hsk-shenme", "hsk-jiao"],
+    ["hsk-mingzi", "hsk-wo", "hsk-shi", "hsk-bu", "hsk-zaijian"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-nihao", "trad": "你好", "simp": "你好", "pron": ["nǐ", "hǎo"], "espace": true, "fr": "bonjour",
+      "note": "À l'oreille, on entend ní hǎo : quand deux 3es tons se suivent, le premier monte.",
+      "sansTon": true,
+      "phrases": [{"suite": ["hsk-nihao", "！"], "fr": "Bonjour !"}]
+    },
+    {
+      "id": "hsk-xiexie", "trad": "謝謝", "simp": "谢谢", "pron": ["xiè", "xie"], "fr": "merci",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "phrases": [{"suite": ["hsk-xiexie", "！"], "fr": "Merci !"}]
+    },
+    {
+      "id": "hsk-ni", "trad": "你", "simp": "你", "pron": ["nǐ"], "fr": "tu, toi",
+      "phrases": [{"suite": ["hsk-xiexie", "hsk-ni", "！"], "fr": "Merci à toi !", "regle": "La personne remerciée se place après [[hsk-xiexie]]."}]
+    },
+    {
+      "id": "hsk-shenme", "trad": "什麼", "simp": "什么", "pron": ["shén", "me"], "fr": "quoi, quel",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "phrases": [{"suite": ["hsk-shenme", "？"], "fr": "Quoi ?"}]
+    },
+    {
+      "id": "hsk-jiao", "trad": "叫", "simp": "叫", "pron": ["jiào"], "fr": "s'appeler",
+      "note": "Le verbe garde la même forme avec je, tu ou il.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-jiao", "hsk-shenme", "？"], "fr": "Tu t'appelles comment ?", "eviter": ["hsk-mingzi"], "regle": "Le mot de question prend la place de la réponse. Mot à mot : « tu t'appelles quoi »."}]
+    },
+    {
+      "id": "hsk-mingzi", "trad": "名字", "simp": "名字", "pron": ["míng", "zi"], "fr": "nom, prénom",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-jiao", "hsk-shenme", "hsk-mingzi", "？"], "fr": "Quel est ton nom ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise. Mot à mot : « tu t'appelles quel nom »."}]
+    },
+    {
+      "id": "hsk-wo", "trad": "我", "simp": "我", "pron": ["wǒ"], "fr": "je, moi",
+      "phrases": [{"suite": ["hsk-wo", "hsk-jiao", "hsk-nom-xiaoming", "。"], "fr": "Je m'appelle Xiaoming.", "regle": "Même ordre qu'en français : la personne, [[hsk-jiao]], puis le nom."}]
+    },
+    {
+      "id": "hsk-shi", "trad": "是", "simp": "是", "pron": ["shì"], "fr": "être",
+      "note": "Le verbe garde la même forme avec je, tu ou il.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-shi", "hsk-nom-xiaoming", "。"], "fr": "Je suis Xiaoming.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-bu", "trad": "不", "simp": "不", "pron": ["bù"], "fr": "ne… pas, non",
+      "note": "Devant un 4e ton, on entend bú : bù shì se dit bú shì. L'écriture garde bù.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-bu", "hsk-shi", "hsk-nom-xiaoming", "。"], "fr": "Je ne suis pas Xiaoming.", "regle": "[[hsk-bu]] se place devant le verbe."}]
+    },
+    {
+      "id": "hsk-zaijian", "trad": "再見", "simp": "再见", "pron": ["zài", "jiàn"], "fr": "au revoir",
+      "note": "Mot à mot : « se voir de nouveau ».",
+      "phrases": [{"suite": ["hsk-nom-xiaoming", "，", "hsk-zaijian", "！"], "fr": "Au revoir, Xiaoming !", "aussi": [["hsk-zaijian", "hsk-nom-xiaoming"]], "regle": "Le prénom peut venir avant ou après [[hsk-zaijian]]."}]
+    }
+  ]
+}
