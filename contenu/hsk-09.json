@@ -1,0 +1,73 @@
+{
+  "id": "hsk-09",
+  "ligne": "hsk",
+  "nom": "Compter les choses",
+  "lecons": [
+    ["hsk-ji", "hsk-liang", "hsk-ling", "hsk-bai", "hsk-qian1000"],
+    ["hsk-ben", "hsk-jian", "hsk-kou", "hsk-sui", "hsk-di"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-ji", "trad": "幾", "simp": "几", "pron": ["jǐ"], "fr": "combien (peu)",
+      "note": "Pour un petit nombre, jusqu'à dix environ. Au-delà, ou pour un prix : [[hsk-duoshao]].",
+      "proche": ["hsk-duoshao"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-yao", "hsk-ji", "hsk-ge", "？"], "fr": "Tu en veux combien ?", "regle": "Le mot de question prend la place du nombre, devant [[hsk-ge]]."}]
+    },
+    {
+      "id": "hsk-liang", "trad": "兩", "simp": "两", "pron": ["liǎng"], "fr": "deux (devant un compteur)",
+      "note": "Pour compter un, deux, trois, on dit [[hsk-er]].",
+      "proche": ["hsk-er"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-yao", "hsk-liang", "hsk-ge", "hsk-mianbao", "。"], "fr": "Je veux deux pains.", "regle": "Devant [[hsk-ge]], « deux » se dit [[hsk-liang]]."}]
+    },
+    {
+      "id": "hsk-ling", "trad": "零", "simp": "零", "pron": ["líng"], "fr": "zéro",
+      "note": "S'écrit aussi 〇, surtout dans les années.",
+      "phrases": [{"suite": ["hsk-ling", "、", "hsk-yi", "、", "hsk-er", "。"], "fr": "Zéro, un, deux.", "regle": "On compte dans le même ordre qu'en français, un mot par nombre."}]
+    },
+    {
+      "id": "hsk-bai", "trad": "百", "simp": "百", "pron": ["bǎi"], "fr": "cent",
+      "phrases": [{"suite": ["hsk-yi", "hsk-bai", "hsk-kuai", "。"], "fr": "Cent yuans.", "eviter": ["hsk-qian"], "regle": "On dit le « un » : mot à mot, « un cent yuans »."}]
+    },
+    {
+      "id": "hsk-qian1000", "trad": "千", "simp": "千", "pron": ["qiān"], "fr": "mille",
+      "note": "Haut et plat. [[hsk-qian]], « argent », monte.",
+      "phrases": [{"suite": ["hsk-liang", "hsk-qian1000", "hsk-kuai", "。"], "fr": "Deux mille yuans.", "eviter": ["hsk-qian"], "regle": "Le chiffre se place devant [[hsk-qian1000]]."}]
+    },
+    {
+      "id": "hsk-ben", "trad": "本", "simp": "本", "pron": ["běn"], "fr": "(compteur des livres)",
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-you", "hsk-san", "hsk-ben", "。"], "fr": "J'en ai trois. (des livres)", "eviter": ["hsk-ge", "hsk-jian", "hsk-kou"], "regle": "Le nombre, puis [[hsk-ben]]. Si on sait de quoi on parle, on ne redit pas la chose."},
+        {"suite": ["hsk-wo", "hsk-yao", "hsk-mai", "hsk-zhe", "hsk-ben", "。"], "fr": "Je veux acheter celui-ci. (un livre)", "eviter": ["hsk-ge", "hsk-jian", "hsk-na"], "regle": "[[hsk-zhe]], puis [[hsk-ben]] : le compteur dit déjà qu'il s'agit d'un livre."}
+      ]
+    },
+    {
+      "id": "hsk-jian", "trad": "件", "simp": "件", "pron": ["jiàn"], "fr": "(compteur des vêtements)",
+      "note": "Pour ce qui se porte en haut : chemise, manteau. Aussi pour une affaire à régler.",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-jian", "hsk-hen", "hsk-gui", "。"], "fr": "Celui-ci est très cher. (un vêtement)", "eviter": ["hsk-ge", "hsk-ben", "hsk-na"], "regle": "[[hsk-zhe]], puis [[hsk-jian]] : pas besoin de redire la chose."}]
+    },
+    {
+      "id": "hsk-kou", "trad": "口", "simp": "口", "pron": ["kǒu"], "fr": "bouche, (compteur de la famille)",
+      "note": "Le dessin d'une bouche. Pour compter les personnes d'une famille : autant de bouches à nourrir.",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-jia", "hsk-you", "hsk-ji", "hsk-kou", "hsk-ren", "？"], "fr": "Vous êtes combien dans ta famille ?", "eviter": ["hsk-ge"], "regle": "[[hsk-ji]] prend la place du nombre, devant [[hsk-kou]]."},
+        {"suite": ["hsk-wo", "hsk-jia", "hsk-you", "hsk-si", "hsk-kou", "hsk-ren", "。"], "fr": "Nous sommes quatre dans ma famille.", "eviter": ["hsk-ge"], "regle": "Mot à mot : « ma famille a quatre bouches »."}
+      ]
+    },
+    {
+      "id": "hsk-sui", "trad": "歲", "simp": "岁", "pron": ["suì"], "fr": "an (âge)",
+      "note": "Avec [[hsk-ji]], la question est pour un enfant.",
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-er", "hsk-dix", "hsk-sui", "。"], "fr": "J'ai vingt ans.", "eviter": ["hsk-shi", "hsk-you", "hsk-nian"], "regle": "La personne, puis l'âge. Pas besoin de verbe « être » pour une date, un jour ou un âge."},
+        {"suite": ["hsk-ni", "hsk-didi", "hsk-ji", "hsk-sui", "？"], "fr": "Quel âge a ton petit frère ?", "eviter": ["hsk-shi", "hsk-you", "hsk-nian"], "regle": "Le mot de question prend la place du nombre. Pas besoin de verbe « être » pour une date, un jour ou un âge."}
+      ]
+    },
+    {
+      "id": "hsk-di", "trad": "第", "simp": "第", "pron": ["dì"], "fr": "(rang : premier, deuxième)",
+      "note": "Change un nombre en rang. À lui seul, il ne veut rien dire.",
+      "phrases": [
+        {"suite": ["hsk-ta", "hsk-shi", "hsk-di", "hsk-yi", "hsk-ge", "。"], "fr": "Il est le premier.", "regle": "[[hsk-di]], puis le nombre, puis le compteur."},
+        {"suite": ["hsk-di", "hsk-er", "hsk-ge", "。"], "fr": "Le deuxième.", "regle": "Après [[hsk-di]], on garde [[hsk-er]], même devant un compteur."}
+      ]
+    }
+  ]
+}

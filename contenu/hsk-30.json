@@ -1,0 +1,55 @@
+{
+  "id": "hsk-30",
+  "ligne": "hsk",
+  "nom": "L'année prochaine",
+  "lecons": [
+    ["hsk-jinnian", "hsk-mingnian", "hsk-qunian", "hsk-guo", "hsk-bian"],
+    ["hsk-youde", "hsk-youxie", "hsk-ta3", "hsk-tamen3"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-jinnian", "trad": "今年", "simp": "今年", "pron": ["jīn", "nián"], "fr": "cette année",
+      "phrases": [{"suite": ["hsk-ni", "hsk-jinnian", "hsk-ji", "hsk-sui", "？"], "fr": "Quel âge as-tu cette année ?", "aussi": [["hsk-jinnian", "hsk-ni", "hsk-ji", "hsk-sui"]], "eviter": ["hsk-shi", "hsk-you"], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-mingnian", "trad": "明年", "simp": "明年", "pron": ["míng", "nián"], "fr": "l'année prochaine",
+      "phrases": [{"suite": ["hsk-wo", "hsk-mingnian", "hsk-qu", "hsk-zhongguo", "。"], "fr": "Je vais en Chine l'année prochaine.", "aussi": [["hsk-mingnian", "hsk-wo", "hsk-qu", "hsk-zhongguo"]], "eviter": ["hsk-dao", "hsk-lai"], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-qunian", "trad": "去年", "simp": "去年", "pron": ["qù", "nián"], "fr": "l'année dernière",
+      "note": "Mot à mot : « l'année partie ».",
+      "phrases": [{"suite": ["hsk-qunian", "hsk-wo", "hsk-zai", "hsk-zhongguo", "hsk-xuexi", "。"], "fr": "L'année dernière, j'étudiais en Chine.", "aussi": [["hsk-wo", "hsk-qunian", "hsk-zai", "hsk-zhongguo", "hsk-xuexi"]], "regle": "Le moment, puis le lieu, puis le verbe."}]
+    },
+    {
+      "id": "hsk-guo", "trad": "國", "simp": "国", "pron": ["guó"], "fr": "pays",
+      "note": "Déjà vu dans [[hsk-zhongguo]], « pays du milieu ».",
+      "phrases": [{"suite": ["hsk-ni", "hsk-shi", "hsk-quel", "hsk-guo", "hsk-ren", "？"], "fr": "De quel pays es-tu ?", "eviter": ["hsk-zhongguo"], "regle": "[[hsk-quel]], puis [[hsk-guo]], puis [[hsk-ren]] : « personne de quel pays »."}]
+    },
+    {
+      "id": "hsk-bian", "trad": "邊", "simp": "边", "pron": ["biān"], "fr": "côté",
+      "note": "Rarement seul. Déjà vu dans [[hsk-waibian]], [[hsk-zhebian]] et [[hsk-nabian]].",
+      "phrases": [{"suite": ["hsk-ta", "hsk-zai", "hsk-li", "hsk-bian", "。"], "fr": "Il est à l'intérieur.", "eviter": ["hsk-shi", "hsk-waibian"], "regle": "[[hsk-li]], puis [[hsk-bian]] : « côté intérieur »."}]
+    },
+    {
+      "id": "hsk-youde", "trad": "有的", "simp": "有的", "pron": ["yǒu", "de"], "fr": "certains",
+      "note": "Mot à mot : « il y en a qui ».",
+      "proche": ["hsk-youxie", "hsk-yixie", "hsk-xie"],
+      "phrases": [{"suite": ["hsk-youde", "hsk-ren", "hsk-xihuan", "hsk-mao", "。"], "fr": "Certaines personnes aiment les chats.", "regle": "[[hsk-youde]] se place devant la personne ou la chose, au début."}]
+    },
+    {
+      "id": "hsk-youxie", "trad": "有些", "simp": "有些", "pron": ["yǒu", "xiē"], "fr": "certains, quelques",
+      "proche": ["hsk-youde", "hsk-yixie", "hsk-xie"],
+      "phrases": [{"suite": ["hsk-youxie", "hsk-cai", "hsk-tai", "hsk-gui", "hsk-le", "。"], "fr": "Certains plats sont trop chers.", "regle": "[[hsk-youxie]] se place devant la chose, au début."}]
+    },
+    {
+      "id": "hsk-ta3", "trad": "它", "simp": "它", "pron": ["tā"], "fr": "il, elle (animal, chose)",
+      "note": "Même son que [[hsk-ta]] et [[hsk-elle]]. Seule l'écriture change.",
+      "phrases": [{"suite": ["hsk-ta3", "hsk-jiao", "hsk-shenme", "？"], "fr": "Comment s'appelle-t-il ? (un animal)", "eviter": ["hsk-mingzi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-tamen3", "trad": "它們", "simp": "它们", "pron": ["tā", "men"], "fr": "ils, elles (animaux, choses)",
+      "note": "Même son que [[hsk-tamen]] et [[hsk-elles]].",
+      "phrases": [{"suite": ["hsk-tamen3", "hsk-shi", "hsk-wo", "hsk-de", "hsk-gou", "。"], "fr": "Ce sont mes chiens.", "eviter": ["hsk-zhexie", "hsk-naxie", "hsk-zhege", "hsk-nage"], "regle": "[[hsk-tamen3]], puis [[hsk-shi]], puis l'animal. Rien d'autre ne marque le pluriel."}]
+    }
+  ]
+}

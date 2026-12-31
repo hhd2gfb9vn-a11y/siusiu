@@ -1,0 +1,54 @@
+{
+  "id": "hk-10",
+  "ligne": "hk",
+  "nom": "À l'université",
+  "lecons": [
+    ["hk-daaihok", "hk-hoksaang", "hk-tunghok", "hk-lousi", "hk-soengtong"],
+    ["hk-tousyugun", "hk-gungfo", "hk-haausi", "hk-sik1", "hk-gong"]
+  ],
+  "mots": [
+    {
+      "id": "hk-daaihok", "trad": "大學", "simp": "大学", "pron": ["daai6", "hok6"], "fr": "université",
+      "phrases": [{"suite": ["hk-ngo", "hk-heoi", "hk-daaihok", "。"], "fr": "Je vais à l'université.", "aRelire": true, "regle": "[[hk-heoi]], puis le lieu, sans mot pour « à »."}]
+    },
+    {
+      "id": "hk-hoksaang", "trad": "學生", "simp": "学生", "pron": ["hok6", "saang1"], "fr": "étudiant",
+      "phrases": [{"suite": ["hk-ngo", "hk-hai", "hk-hoksaang", "。"], "fr": "Je suis étudiant.", "aRelire": true, "eviter": ["hk-hai2"], "regle": "[[hk-hai]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hk-tunghok", "trad": "同學", "simp": "同学", "pron": ["tung4", "hok6"], "fr": "camarade de classe",
+      "phrases": [{"suite": ["hk-keoi", "hk-hai", "hk-ngo", "hk-tunghok", "。"], "fr": "C'est mon camarade de classe.", "aRelire": true, "eviter": ["hk-hai2"], "regle": "[[hk-ngo]] puis la personne, sans mot pour « de »."}]
+    },
+    {
+      "id": "hk-lousi", "trad": "老師", "simp": "老师", "pron": ["lou5", "si1"], "fr": "professeur",
+      "note": "À l'université, on dit souvent « professor » ou le nom, en anglais.",
+      "phrases": [{"suite": ["hk-lousi", "，", "hk-zousan", "！"], "fr": "Bonjour, professeur ! (le matin)", "aRelire": true, "aussi": [["hk-zousan", "hk-lousi"]], "eviter": ["hk-neihou"], "regle": "On salue son professeur par son titre."}]
+    },
+    {
+      "id": "hk-soengtong", "trad": "上堂", "simp": "上堂", "pron": ["soeng5", "tong4"], "fr": "aller en cours",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-heoi", "hk-soengtong", "。"], "fr": "Je dois aller en cours.", "aRelire": true, "regle": "[[hk-jiu]] veut dire « vouloir », mais aussi « devoir »."}]
+    },
+    {
+      "id": "hk-tousyugun", "trad": "圖書館", "simp": "图书馆", "pron": ["tou4", "syu1", "gun2"], "fr": "bibliothèque",
+      "phrases": [{"suite": ["hk-ngo", "hk-hai2", "hk-tousyugun", "。"], "fr": "Je suis à la bibliothèque.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La personne, puis [[hk-hai2]], puis le lieu."}]
+    },
+    {
+      "id": "hk-gungfo", "trad": "功課", "simp": "功课", "pron": ["gung1", "fo3"], "fr": "devoirs",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-gungfo", "？"], "fr": "Il y a des devoirs ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question."}]
+    },
+    {
+      "id": "hk-haausi", "trad": "考試", "simp": "考试", "pron": ["haau2", "si5"], "fr": "examen",
+      "note": "On entend aussi haau2 si3.",
+      "phrases": [{"suite": ["hk-haausi", "hk-hai2", "hk-bindou", "？"], "fr": "Où a lieu l'examen ?", "aRelire": true, "eviter": ["hk-hai", "hk-heoi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hk-sik1", "trad": "識", "simp": "识", "pron": ["sik1"], "fr": "savoir, connaître",
+      "note": "Pour une personne, une langue ou un savoir-faire. Plus haut que [[hk-sik]], « manger ».",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-sik1", "hk-keoi", "。"], "fr": "Je ne le connais pas.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-gong", "trad": "講", "simp": "讲", "pron": ["gong2"], "fr": "parler, dire",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-sik1", "hk-gong", "。"], "fr": "Je ne sais pas le dire.", "aRelire": true, "regle": "[[hk-sik1]] se place devant l'autre verbe."}]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "hk-05",
+  "ligne": "hk",
+  "nom": "Les dim sum",
+  "lecons": [
+    ["hk-sik", "hk-jam", "hk-jamcaa", "hk-dimsam", "hk-housik"],
+    ["hk-haagaau", "hk-siumaai", "hk-caasiubaau", "hk-coengfan", "hk-baau"]
+  ],
+  "mots": [
+    {
+      "id": "hk-sik", "trad": "食", "simp": "食", "pron": ["sik6"], "fr": "manger",
+      "note": "Le k final ne s'entend presque pas : le son s'arrête net.",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-sik", "hk-nigo", "。"], "fr": "Je ne mange pas ça.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-jam", "trad": "飲", "simp": "饮", "pron": ["jam2"], "fr": "boire",
+      "phrases": [{"suite": ["hk-ngo", "hk-jam", "hk-naaicaa", "。"], "fr": "Je bois du thé au lait.", "aRelire": true, "regle": "Même ordre qu'en français. Pas de mot pour « du »."}]
+    },
+    {
+      "id": "hk-jamcaa", "trad": "飲茶", "simp": "饮茶", "pron": ["jam2", "caa4"], "fr": "aller manger des dim sum",
+      "note": "Mot à mot : « boire du thé ». C'est le repas de dim sum, avec le thé.",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-jamcaa", "。"], "fr": "Je veux aller manger des dim sum.", "aRelire": true, "eviter": ["hk-jam", "hk-caa"], "regle": "[[hk-jiu]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hk-dimsam", "trad": "點心", "simp": "点心", "pron": ["dim2", "sam1"], "fr": "dim sum",
+      "note": "Les petits plats qu'on partage avec le thé. « Dim sum » vient de là.",
+      "phrases": [{"suite": ["hk-nigo", "hk-dimsam", "hk-geidocin", "？"], "fr": "Combien coûte ce dim sum ?", "aRelire": true, "regle": "[[hk-nigo]], puis la chose, puis [[hk-geidocin]]."}]
+    },
+    {
+      "id": "hk-housik", "trad": "好食", "simp": "好食", "pron": ["hou2", "sik6"], "fr": "bon à manger",
+      "note": "[[hk-sik]], « manger », avec 好 (hou2), « bon ».",
+      "phrases": [{"suite": ["hk-nigo", "hk-housik", "，", "hk-ngo", "hk-jiu", "hk-loeng", "hk-go", "。"], "fr": "Celui-ci est bon, j'en veux deux.", "aRelire": true, "regle": "Pas de verbe « être » devant une qualité."}]
+    },
+    {
+      "id": "hk-haagaau", "trad": "蝦餃", "simp": "虾饺", "pron": ["haa1", "gaau2"], "fr": "ravioli aux crevettes",
+      "note": "Le plus célèbre des dim sum : une pâte claire, presque transparente.",
+      "phrases": [{"suite": ["hk-haagaau", "，", "hk-mgoi", "！"], "fr": "Des raviolis aux crevettes, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-haagaau"]], "eviter": ["hk-jiu"], "regle": "Ce qu'on veut, puis [[hk-mgoi]], ou l'inverse."}]
+    },
+    {
+      "id": "hk-siumaai", "trad": "燒賣", "simp": "烧卖", "pron": ["siu1", "maai2"], "fr": "siu mai",
+      "note": "Petit panier de pâte ouvert, au porc et souvent aux crevettes.",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-siumaai", "？"], "fr": "Il y a des siu mai ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question : « y a, y a pas »."}]
+    },
+    {
+      "id": "hk-caasiubaau", "trad": "叉燒包", "simp": "叉烧包", "pron": ["caa1", "siu1", "baau1"], "fr": "brioche au porc laqué",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-loeng", "hk-go", "hk-caasiubaau", "。"], "fr": "Je veux deux brioches au porc laqué.", "aRelire": true, "regle": "[[hk-loeng]], puis [[hk-go]], puis la chose."}]
+    },
+    {
+      "id": "hk-coengfan", "trad": "腸粉", "simp": "肠粉", "pron": ["coeng2", "fan2"], "fr": "rouleau de riz",
+      "note": "Une feuille de riz très fine, roulée autour de la garniture.",
+      "phrases": [{"suite": ["hk-mhoujisi", "，", "hk-mou", "hk-coengfan", "。"], "fr": "Désolé, il n'y a pas de rouleaux de riz.", "aRelire": true, "regle": "[[hk-mou]] vient en premier, puis la chose."}]
+    },
+    {
+      "id": "hk-baau", "trad": "飽", "simp": "饱", "pron": ["baau2"], "fr": "rassasié",
+      "note": "Pour refuser à table, on dit souvent 飽喇 (baau2 laa3), avec un petit mot à la fin.",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-baau", "。"], "fr": "Je n'ai pas assez mangé.", "aRelire": true, "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-baau]]."}]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "hsk-27",
+  "ligne": "hsk",
+  "nom": "Les proches",
+  "lecons": [
+    ["hsk-nan", "hsk-nu", "hsk-nanpengyou", "hsk-nupengyou", "hsk-erzi"],
+    ["hsk-nuer", "hsk-haizi", "hsk-xiaopengyou", "hsk-jiaren", "hsk-dajia"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-nan", "trad": "男", "simp": "男", "pron": ["nán"], "fr": "homme, masculin",
+      "note": "Précise un autre mot : [[hsk-nan]] [[hsk-ren]], « homme ».",
+      "phrases": [{"suite": ["hsk-nage", "hsk-nan", "hsk-ren", "hsk-shi", "hsk-shei", "？"], "fr": "Qui est cet homme ?", "eviter": ["hsk-ge"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-nu", "trad": "女", "simp": "女", "pron": ["nǚ"], "fr": "femme, féminin",
+      "note": "Précise un autre mot : [[hsk-nu]] [[hsk-ren]], « femme ».",
+      "phrases": [{"suite": ["hsk-nage", "hsk-nu", "hsk-ren", "hsk-shi", "hsk-wo", "hsk-laoshi", "。"], "fr": "Cette femme est ma professeure.", "eviter": ["hsk-ge"], "regle": "[[hsk-nu]] se place devant le mot qu'il précise."}]
+    },
+    {
+      "id": "hsk-nanpengyou", "trad": "男朋友", "simp": "男朋友", "pron": ["nán", "péng", "you"], "fr": "petit ami",
+      "note": "Seulement en amour. Un ami garçon : [[hsk-pengyou]].",
+      "phrases": [{"suite": ["hsk-ni", "hsk-you", "hsk-nanpengyou", "hsk-ma", "？"], "fr": "Tu as un petit ami ?", "eviter": ["hsk-nan", "hsk-pengyou"], "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-nupengyou", "trad": "女朋友", "simp": "女朋友", "pron": ["nǚ", "péng", "you"], "fr": "petite amie",
+      "phrases": [{"suite": ["hsk-ta", "hsk-meiyou", "hsk-nupengyou", "。"], "fr": "Il n'a pas de petite amie.", "eviter": ["hsk-nu", "hsk-pengyou"], "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}]
+    },
+    {
+      "id": "hsk-erzi", "trad": "兒子", "simp": "儿子", "pron": ["ér", "zi"], "fr": "fils",
+      "phrases": [{"suite": ["hsk-ta", "hsk-erzi", "hsk-wu", "hsk-sui", "。"], "fr": "Son fils a cinq ans.", "eviter": ["hsk-shi", "hsk-you", "hsk-nian"], "regle": "La personne, puis l'âge. Pas besoin de verbe « avoir »."}]
+    },
+    {
+      "id": "hsk-nuer", "trad": "女兒", "simp": "女儿", "pron": ["nǚ", "ér"], "fr": "fille",
+      "note": "Par rapport à ses parents : « ma fille ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-nuer", "hsk-xihuan", "hsk-chang", "hsk-ge2", "。"], "fr": "Ma fille aime chanter.", "regle": "Pour la famille, on dit [[hsk-wo]] puis la personne, sans [[hsk-de]]."}]
+    },
+    {
+      "id": "hsk-haizi", "trad": "孩子", "simp": "孩子", "pron": ["hái", "zi"], "fr": "enfant",
+      "proche": ["hsk-xiaopengyou"],
+      "phrases": [{"suite": ["hsk-nimen", "hsk-you", "hsk-haizi", "hsk-ma", "？"], "fr": "Vous avez des enfants ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-xiaopengyou", "trad": "小朋友", "simp": "小朋友", "pron": ["xiǎo", "péng", "yǒu"], "fr": "enfant (mot affectueux)",
+      "note": "Pour parler gentiment à un enfant. Mot à mot : « petit ami ».",
+      "proche": ["hsk-haizi"],
+      "phrases": [{"suite": ["hsk-xiaopengyou", "，", "hsk-ni", "hsk-ji", "hsk-sui", "？"], "fr": "Dis-moi, petit, quel âge as-tu ?", "eviter": ["hsk-shi", "hsk-you", "hsk-nian", "hsk-haizi"], "regle": "On appelle d'abord, puis la question."}]
+    },
+    {
+      "id": "hsk-jiaren", "trad": "家人", "simp": "家人", "pron": ["jiā", "rén"], "fr": "membre de la famille",
+      "proche": ["hsk-jia"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-jiaren", "hsk-dou", "hsk-hao", "hsk-ma", "？"], "fr": "Toute ta famille va bien ?", "eviter": ["hsk-jia", "hsk-ren"], "regle": "[[hsk-dou]] se place après les personnes."}]
+    },
+    {
+      "id": "hsk-dajia", "trad": "大家", "simp": "大家", "pron": ["dà", "jiā"], "fr": "tout le monde",
+      "note": "Mot à mot : « grande famille ».",
+      "phrases": [{"suite": ["hsk-dajia", "hsk-hao", "！"], "fr": "Bonjour tout le monde !", "eviter": ["hsk-nihao", "hsk-da", "hsk-jia"], "regle": "Les personnes, puis [[hsk-hao]]."}]
+    }
+  ]
+}

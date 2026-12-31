@@ -1,0 +1,71 @@
+{
+  "id": "hsk-10",
+  "ligne": "hsk",
+  "nom": "Quel jour ?",
+  "lecons": [
+    ["hsk-jintian", "hsk-mingtian", "hsk-zuotian", "hsk-xingqi", "hsk-xingqiri"],
+    ["hsk-xingqitian", "hsk-yue", "hsk-ri", "hsk-hao2", "hsk-nian"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-jintian", "trad": "今天", "simp": "今天", "pron": ["jīn", "tiān"], "fr": "aujourd'hui",
+      "phrases": [{"suite": ["hsk-jintian", "hsk-wo", "hsk-xiang", "hsk-chi", "hsk-mifan", "。"], "fr": "Aujourd'hui, j'ai envie de riz.", "aussi": [["hsk-wo", "hsk-jintian", "hsk-xiang", "hsk-chi", "hsk-mifan"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-mingtian", "trad": "明天", "simp": "明天", "pron": ["míng", "tiān"], "fr": "demain",
+      "note": "Le verbe ne change pas : c'est [[hsk-mingtian]] qui parle du futur.",
+      "phrases": [{"suite": ["hsk-mingtian", "hsk-wo", "hsk-mai", "hsk-shuiguo", "。"], "fr": "Demain, j'achète des fruits.", "aussi": [["hsk-wo", "hsk-mingtian", "hsk-mai", "hsk-shuiguo"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-zuotian", "trad": "昨天", "simp": "昨天", "pron": ["zuó", "tiān"], "fr": "hier",
+      "phrases": [{"suite": ["hsk-zuotian", "hsk-wo", "hsk-mai", "hsk-le", "hsk-mianbao", "。"], "fr": "Hier, j'ai acheté du pain.", "aussi": [["hsk-wo", "hsk-zuotian", "hsk-mai", "hsk-le", "hsk-mianbao"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne. [[hsk-le]] suit le verbe."}]
+    },
+    {
+      "id": "hsk-xingqi", "trad": "星期", "simp": "星期", "pron": ["xīng", "qī"], "fr": "semaine",
+      "note": "Suivi d'un chiffre, il donne le jour : [[hsk-xingqi]] [[hsk-yi]], lundi.",
+      "phrases": [
+        {"suite": ["hsk-jintian", "hsk-xingqi", "hsk-ji", "？"], "fr": "Quel jour sommes-nous ?", "eviter": ["hsk-shi"], "regle": "[[hsk-ji]] prend la place du chiffre du jour. Pas besoin de verbe « être » pour une date, un jour ou un âge."},
+        {"suite": ["hsk-mingtian", "hsk-xingqi", "hsk-yi", "。"], "fr": "Demain, c'est lundi.", "eviter": ["hsk-shi"], "regle": "[[hsk-xingqi]], puis le chiffre du jour : un pour lundi, six pour samedi."}
+      ]
+    },
+    {
+      "id": "hsk-xingqiri", "trad": "星期日", "simp": "星期日", "pron": ["xīng", "qī", "rì"], "fr": "dimanche",
+      "note": "Le seul jour sans chiffre.",
+      "proche": ["hsk-xingqitian"],
+      "phrases": [{"suite": ["hsk-jintian", "hsk-xingqiri", "。"], "fr": "Aujourd'hui, c'est dimanche.", "eviter": ["hsk-shi"], "regle": "Pas besoin de verbe « être » pour une date, un jour ou un âge."}]
+    },
+    {
+      "id": "hsk-xingqitian", "trad": "星期天", "simp": "星期天", "pron": ["xīng", "qī", "tiān"], "fr": "dimanche (à l'oral)",
+      "note": "Le même jour que [[hsk-xingqiri]], en parlant.",
+      "proche": ["hsk-xingqiri"],
+      "phrases": [{"suite": ["hsk-xingqitian", "hsk-women", "hsk-chi", "hsk-zhongguo", "hsk-cai", "。"], "fr": "Le dimanche, nous mangeons chinois.", "aussi": [["hsk-women", "hsk-xingqitian", "hsk-chi", "hsk-zhongguo", "hsk-cai"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-yue", "trad": "月", "simp": "月", "pron": ["yuè"], "fr": "mois, lune",
+      "note": "Le dessin de la lune.",
+      "phrases": [
+        {"suite": ["hsk-yi", "hsk-yue", "。"], "fr": "Janvier.", "regle": "Le chiffre, puis [[hsk-yue]] : janvier est le « mois un »."},
+        {"suite": ["hsk-dix", "hsk-er", "hsk-yue", "。"], "fr": "Décembre.", "regle": "Le chiffre, puis [[hsk-yue]] : décembre est le « mois douze »."}
+      ]
+    },
+    {
+      "id": "hsk-ri", "trad": "日", "simp": "日", "pron": ["rì"], "fr": "jour, soleil",
+      "note": "Le dessin du soleil. Pour une date écrite ; à l'oral, on dit plutôt 號 (hào).",
+      "proche": ["hsk-hao2"],
+      "phrases": [{"suite": ["hsk-dix", "hsk-yue", "hsk-yi", "hsk-ri", "。"], "fr": "Le premier octobre.", "regle": "Le mois d'abord, puis le jour : du plus grand au plus petit."}]
+    },
+    {
+      "id": "hsk-hao2", "trad": "號", "simp": "号", "pron": ["hào"], "fr": "numéro, date",
+      "note": "Pour le jour du mois, à l'oral. Sert aussi de numéro : chambre, taille, maison.",
+      "proche": ["hsk-ri"],
+      "phrases": [
+        {"suite": ["hsk-jintian", "hsk-ji", "hsk-hao2", "？"], "fr": "On est le combien ?", "eviter": ["hsk-shi"], "regle": "[[hsk-ji]] prend la place du chiffre. Pas besoin de verbe « être » pour une date, un jour ou un âge."},
+        {"suite": ["hsk-mingtian", "hsk-dix", "hsk-yue", "hsk-ba", "hsk-hao2", "。"], "fr": "Demain, c'est le 8 octobre.", "eviter": ["hsk-shi"], "regle": "Le mois d'abord, puis le jour. Pas besoin de verbe « être » pour une date, un jour ou un âge."}
+      ]
+    },
+    {
+      "id": "hsk-nian", "trad": "年", "simp": "年", "pron": ["nián"], "fr": "année",
+      "phrases": [{"suite": ["hsk-yi", "hsk-nian", "hsk-you", "hsk-dix", "hsk-er", "hsk-ge", "hsk-yue", "。"], "fr": "Une année a douze mois.", "regle": "[[hsk-nian]] se compte sans compteur ; [[hsk-yue]] a besoin de [[hsk-ge]]."}]
+    }
+  ]
+}

@@ -45,6 +45,7 @@
     {
       "id": "hsk-shuiguo", "trad": "水果", "simp": "水果", "pron": ["shuǐ", "guǒ"], "fr": "fruit",
       "note": "Commence par le caractère de [[hsk-shui]], « eau ». À l'oreille, on entend shuí guǒ : quand deux 3es tons se suivent, le premier monte.",
+      "sansTon": true,
       "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-shuiguo", "？"], "fr": "C'est quel fruit ?", "eviter": ["hsk-na"], "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."}]
     },
     {

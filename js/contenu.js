@@ -44,8 +44,9 @@ export function motsVus(contenu, arretId, lecon, ligne) {
   return vus.reverse();
 }
 
-/** Prononciation : syllabes du pinyin collées (sauf `espace`, comme nǐ hǎo), celles du jyutping séparées. */
-export const prononciation = (u) => u.pron.join(u.ligne === 'hsk' && !u.espace ? '' : ' ');
+/** Prononciation : syllabes du jyutping séparées, celles du pinyin collées, sauf après la syllabe numéro `espace`,
+    comme nǐ hǎo ou dǎ diànhuà. Une apostrophe sépare nǚ et ér, comme dans la liste. */
+export const prononciation = (u) => u.pron.map((s, i) => (!i ? s : u.ligne === 'hk' || i === u.espace ? ` ${s}` : /^[aeoāáǎàēéěèōóǒò]/.test(s) ? `'${s}` : s)).join('');
 
 /** Même son, comme 他 et 她 : l'oreille ne peut pas choisir entre eux. */
 export const memeSon = (contenu, a, b) => {

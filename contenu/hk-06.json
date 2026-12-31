@@ -1,0 +1,58 @@
+{
+  "id": "hk-06",
+  "ligne": "hk",
+  "nom": "Au cha chaan teng",
+  "lecons": [
+    ["hk-caacaanteng", "hk-dung", "hk-jit", "hk-gaafe", "hk-lingmungcaa"],
+    ["hk-bolobaau", "hk-dosi", "hk-faan", "hk-min", "hk-gai"]
+  ],
+  "mots": [
+    {
+      "id": "hk-caacaanteng", "trad": "茶餐廳", "simp": "茶餐厅", "pron": ["caa4", "caan1", "teng1"], "fr": "café-restaurant de Hong Kong",
+      "note": "« Restaurant à thé » : simple, rapide, avec des plats de Hong Kong et d'Occident.",
+      "phrases": [{"suite": ["hk-caacaanteng", "hk-jau", "hk-naaicaa", "。"], "fr": "Au cha chaan teng, il y a du thé au lait.", "aRelire": true, "regle": "Le lieu, puis [[hk-jau]], puis la chose."}]
+    },
+    {
+      "id": "hk-dung", "trad": "凍", "simp": "冻", "pron": ["dung3"], "fr": "froid, glacé",
+      "note": "Une boisson glacée coûte souvent un peu plus cher.",
+      "phrases": [{"suite": ["hk-dung", "hk-naaicaa", "，", "hk-mgoi", "！"], "fr": "Un thé au lait glacé, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-dung", "hk-naaicaa"]], "eviter": ["hk-jiu"], "regle": "[[hk-dung]] se place devant la boisson."}]
+    },
+    {
+      "id": "hk-jit", "trad": "熱", "simp": "热", "pron": ["jit6"], "fr": "chaud",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-jit", "hk-naaicaa", "，", "hk-mgoi", "！"], "fr": "Je voudrais un thé au lait chaud, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-ngo", "hk-jiu", "hk-jit", "hk-naaicaa"]], "regle": "[[hk-jit]] se place devant la boisson."}]
+    },
+    {
+      "id": "hk-gaafe", "trad": "咖啡", "simp": "咖啡", "pron": ["gaa3", "fe1"], "fr": "café",
+      "note": "La boisson, pas le lieu.",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-jam", "hk-gaafe", "。"], "fr": "Je ne bois pas de café.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-lingmungcaa", "trad": "檸檬茶", "simp": "柠檬茶", "pron": ["ning4", "mung1", "caa4"], "fr": "thé au citron",
+      "note": "À la commande, on raccourcit : 凍檸茶 (dung3 ning4 caa4).",
+      "phrases": [{"suite": ["hk-keoi", "hk-jiu", "hk-dung", "hk-lingmungcaa", "。"], "fr": "Elle veut un thé au citron glacé.", "aRelire": true, "eviter": ["hk-caa"], "regle": "[[hk-dung]] se place devant la boisson."}]
+    },
+    {
+      "id": "hk-bolobaau", "trad": "菠蘿包", "simp": "菠萝包", "pron": ["bo1", "lo4", "baau1"], "fr": "brioche « ananas »",
+      "note": "Il n'y a pas d'ananas : c'est la croûte qui y ressemble.",
+      "phrases": [{"suite": ["hk-jat", "hk-go", "hk-bolobaau", "，", "hk-mgoi", "！"], "fr": "Une brioche « ananas », s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-jat", "hk-go", "hk-bolobaau"]], "eviter": ["hk-jiu"], "regle": "Le nombre, puis [[hk-go]], puis la chose."}]
+    },
+    {
+      "id": "hk-dosi", "trad": "多士", "simp": "多士", "pron": ["do1", "si2"], "fr": "pain grillé",
+      "note": "Vient de l'anglais « toast ».",
+      "phrases": [{"suite": ["hk-ngo", "hk-sik", "hk-dosi", "，", "hk-jam", "hk-gaafe", "。"], "fr": "Je mange du pain grillé et je bois du café.", "aRelire": true, "aussi": [["hk-ngo", "hk-jam", "hk-gaafe", "hk-sik", "hk-dosi"]], "regle": "Deux actions à la suite, sans mot pour « et »."}]
+    },
+    {
+      "id": "hk-faan", "trad": "飯", "simp": "饭", "pron": ["faan6"], "fr": "riz, repas",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-faan", "？"], "fr": "Il y a du riz ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question : « y a, y a pas »."}]
+    },
+    {
+      "id": "hk-min", "trad": "麪", "simp": "面", "pron": ["min6"], "fr": "nouilles",
+      "note": "S'écrit aussi 麵.",
+      "phrases": [{"suite": ["hk-ngo", "hk-m", "hk-sik", "hk-min", "。"], "fr": "Je ne mange pas de nouilles.", "aRelire": true, "regle": "[[hk-m]] se place devant le verbe."}]
+    },
+    {
+      "id": "hk-gai", "trad": "雞", "simp": "鸡", "pron": ["gai1"], "fr": "poulet",
+      "phrases": [{"suite": ["hk-gai", "hk-faan", "，", "hk-mgoi", "！"], "fr": "Un riz au poulet, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-gai", "hk-faan"]], "eviter": ["hk-jiu"], "regle": "Ce qui accompagne d'abord, puis [[hk-faan]]."}]
+    }
+  ]
+}

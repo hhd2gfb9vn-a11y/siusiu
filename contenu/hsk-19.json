@@ -1,0 +1,58 @@
+{
+  "id": "hsk-19",
+  "ligne": "hsk",
+  "nom": "Au travail",
+  "lecons": [
+    ["hsk-gongzuo", "hsk-gongsi", "hsk-shangban", "hsk-xiaban", "hsk-mang"],
+    ["hsk-zuo", "hsk-yisheng", "hsk-yiyuan", "hsk-xiansheng", "hsk-nushi"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-gongzuo", "trad": "工作", "simp": "工作", "pron": ["gōng", "zuò"], "fr": "travail, travailler",
+      "note": "Le même mot pour la chose et pour l'action.",
+      "proche": ["hsk-shangban"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-zai", "hsk-nali", "hsk-gongzuo", "？"], "fr": "Où travailles-tu ?", "eviter": ["hsk-shi", "hsk-quel", "hsk-li"], "regle": "Le lieu se place avant le verbe : [[hsk-zai]], le lieu, puis ce qu'on y fait."}]
+    },
+    {
+      "id": "hsk-gongsi", "trad": "公司", "simp": "公司", "pron": ["gōng", "sī"], "fr": "entreprise",
+      "phrases": [{"suite": ["hsk-wo", "hsk-de", "hsk-gongsi", "hsk-hen", "hsk-xiao", "。"], "fr": "Mon entreprise est petite.", "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-shangban", "trad": "上班", "simp": "上班", "pron": ["shàng", "bān"], "fr": "aller au travail",
+      "note": "Y aller, ou commencer sa journée.",
+      "proche": ["hsk-gongzuo"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-baba", "hsk-ba", "hsk-dian", "hsk-shangban", "。"], "fr": "Mon père commence le travail à huit heures.", "eviter": ["hsk-shang"], "regle": "L'heure se place avant le verbe."}]
+    },
+    {
+      "id": "hsk-xiaban", "trad": "下班", "simp": "下班", "pron": ["xià", "bān"], "fr": "finir le travail",
+      "note": "Le contraire de [[hsk-shangban]].",
+      "phrases": [{"suite": ["hsk-ni", "hsk-ji", "hsk-dian", "hsk-xiaban", "？"], "fr": "Tu finis le travail à quelle heure ?", "eviter": ["hsk-xia"], "regle": "L'heure se place avant le verbe, même dans une question."}]
+    },
+    {
+      "id": "hsk-mang", "trad": "忙", "simp": "忙", "pron": ["máng"], "fr": "occupé",
+      "phrases": [{"suite": ["hsk-wo", "hsk-jintian", "hsk-hen", "hsk-mang", "。"], "fr": "Je suis occupé aujourd'hui.", "aussi": [["hsk-jintian", "hsk-wo", "hsk-hen", "hsk-mang"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-zuo", "trad": "做", "simp": "做", "pron": ["zuò"], "fr": "faire",
+      "phrases": [{"suite": ["hsk-ni", "hsk-zai", "hsk-zuo", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu es en train de faire ?", "regle": "[[hsk-zai]] devant un verbe : l'action est en cours."}]
+    },
+    {
+      "id": "hsk-yisheng", "trad": "醫生", "simp": "医生", "pron": ["yī", "shēng"], "fr": "médecin",
+      "phrases": [{"suite": ["hsk-wo", "hsk-jiejie", "hsk-shi", "hsk-yisheng", "。"], "fr": "Ma grande sœur est médecin.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-yiyuan", "trad": "醫院", "simp": "医院", "pron": ["yī", "yuàn"], "fr": "hôpital",
+      "phrases": [{"suite": ["hsk-yiyuan", "hsk-zai", "hsk-naer", "？"], "fr": "Où est l'hôpital ?", "eviter": ["hsk-shi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-xiansheng", "trad": "先生", "simp": "先生", "pron": ["xiān", "sheng"], "fr": "monsieur",
+      "note": "Après un nom de famille aussi. La seconde syllabe est légère.",
+      "phrases": [{"suite": ["hsk-xiansheng", "，", "hsk-zaijian", "！"], "fr": "Au revoir, monsieur !", "aussi": [["hsk-zaijian", "hsk-xiansheng"]], "regle": "On peut dire [[hsk-xiansheng]] avant ou après la salutation."}]
+    },
+    {
+      "id": "hsk-nushi", "trad": "女士", "simp": "女士", "pron": ["nǚ", "shì"], "fr": "madame",
+      "note": "Respectueux, pour toute femme adulte. Pour ü, on dit « i » avec les lèvres du « ou ».",
+      "phrases": [{"suite": ["hsk-nushi", "，", "hsk-zaoshang", "hsk-hao", "！"], "fr": "Bonjour, madame ! (le matin)", "aussi": [["hsk-zaoshang", "hsk-hao", "hsk-nushi"]], "eviter": ["hsk-nihao"], "regle": "On peut dire [[hsk-nushi]] avant ou après la salutation."}]
+    }
+  ]
+}

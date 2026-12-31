@@ -1,0 +1,61 @@
+{
+  "id": "hsk-24",
+  "ligne": "hsk",
+  "nom": "À la maison",
+  "lecons": [
+    ["hsk-dianhua", "hsk-dadianhua", "hsk-shouji", "hsk-diannao", "hsk-dianshi"],
+    ["hsk-fangjian", "hsk-zhuozi", "hsk-yizi", "hsk-beizi", "hsk-gei"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-dianhua", "trad": "電話", "simp": "电话", "pron": ["diàn", "huà"], "fr": "téléphone",
+      "note": "L'appareil, l'appel ou le numéro.",
+      "proche": ["hsk-shouji"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-de", "hsk-dianhua", "hsk-shi", "hsk-duoshao", "？"], "fr": "Quel est ton numéro de téléphone ?", "regle": "Le mot de question prend la place de la réponse. Un numéro se demande avec [[hsk-duoshao]]."}]
+    },
+    {
+      "id": "hsk-dadianhua", "trad": "打電話", "simp": "打电话", "pron": ["dǎ", "diàn", "huà"], "espace": 1, "fr": "téléphoner",
+      "note": "Mot à mot : « frapper le téléphone ».",
+      "phrases": [{"suite": ["hsk-ta", "hsk-zai", "hsk-dadianhua", "。"], "fr": "Il est en train de téléphoner.", "eviter": ["hsk-dianhua"], "regle": "[[hsk-zai]] devant un verbe : l'action est en cours."}]
+    },
+    {
+      "id": "hsk-shouji", "trad": "手機", "simp": "手机", "pron": ["shǒu", "jī"], "fr": "téléphone portable",
+      "note": "Mot à mot : « machine à main ».",
+      "proche": ["hsk-dianhua"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-de", "hsk-shouji", "hsk-zai", "hsk-naer", "？"], "fr": "Où est mon téléphone ?", "eviter": ["hsk-shi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-diannao", "trad": "電腦", "simp": "电脑", "pron": ["diàn", "nǎo"], "fr": "ordinateur",
+      "note": "Mot à mot : « cerveau électrique ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-mai", "hsk-xin", "hsk-diannao", "。"], "fr": "Je voudrais acheter un nouvel ordinateur.", "regle": "[[hsk-xin]] se place devant la chose."}]
+    },
+    {
+      "id": "hsk-dianshi", "trad": "電視", "simp": "电视", "pron": ["diàn", "shì"], "fr": "télévision",
+      "phrases": [{"suite": ["hsk-ta", "hsk-xihuan", "hsk-kan", "hsk-dianshi", "。"], "fr": "Il aime regarder la télévision.", "regle": "[[hsk-xihuan]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-fangjian", "trad": "房間", "simp": "房间", "pron": ["fáng", "jiān"], "fr": "chambre, pièce",
+      "phrases": [{"suite": ["hsk-ni", "hsk-de", "hsk-fangjian", "hsk-hen", "hsk-da", "。"], "fr": "Ta chambre est grande.", "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-zhuozi", "trad": "桌子", "simp": "桌子", "pron": ["zhuō", "zi"], "fr": "table",
+      "phrases": [{"suite": ["hsk-shu", "hsk-zai", "hsk-zhuozi", "hsk-shang", "。"], "fr": "Le livre est sur la table.", "eviter": ["hsk-shi"], "regle": "[[hsk-zai]], puis la chose, puis [[hsk-shang]] : « sur » vient après."}]
+    },
+    {
+      "id": "hsk-yizi", "trad": "椅子", "simp": "椅子", "pron": ["yǐ", "zi"], "fr": "chaise",
+      "phrases": [{"suite": ["hsk-yizi", "hsk-zai", "hsk-waibian", "。"], "fr": "La chaise est dehors.", "eviter": ["hsk-shi"], "regle": "La chose, puis [[hsk-zai]], puis le lieu."}]
+    },
+    {
+      "id": "hsk-beizi", "trad": "杯子", "simp": "杯子", "pron": ["bēi", "zi"], "fr": "verre, tasse",
+      "phrases": [{"suite": ["hsk-beizi", "hsk-li", "hsk-you", "hsk-shui", "。"], "fr": "Il y a de l'eau dans le verre.", "eviter": ["hsk-zai", "hsk-yixie", "hsk-xie"], "regle": "Le lieu vient en premier, puis [[hsk-you]], puis la chose. [[hsk-li]] suit la chose."}]
+    },
+    {
+      "id": "hsk-gei", "trad": "給", "simp": "给", "pron": ["gěi"], "fr": "donner, à",
+      "note": "Verbe pour « donner », et petit mot pour « à quelqu'un ».",
+      "phrases": [
+        {"suite": ["hsk-ta", "hsk-gei", "hsk-wo", "hsk-yi", "hsk-ben", "hsk-shu", "。"], "fr": "Il me donne un livre.", "eviter": ["hsk-ge", "hsk-jian"], "regle": "[[hsk-gei]], puis la personne, puis la chose."},
+        {"suite": ["hsk-wo", "hsk-gei", "hsk-mama", "hsk-dadianhua", "。"], "fr": "Je téléphone à maman.", "eviter": ["hsk-dianhua"], "regle": "[[hsk-gei]] et la personne se placent avant le verbe."}
+      ]
+    }
+  ]
+}

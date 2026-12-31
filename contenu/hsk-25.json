@@ -1,0 +1,62 @@
+{
+  "id": "hsk-25",
+  "ligne": "hsk",
+  "nom": "On sort ?",
+  "lecons": [
+    ["hsk-dianying", "hsk-ge2", "hsk-chang", "hsk-wan2", "hsk-haowaner"],
+    ["hsk-haokan", "hsk-haoting", "hsk-dou", "hsk-zhengzai", "hsk-zhao"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-dianying", "trad": "電影", "simp": "电影", "pron": ["diàn", "yǐng"], "fr": "film",
+      "note": "Mot à mot : « ombres électriques ».",
+      "phrases": [{"suite": ["hsk-ni", "hsk-xiang", "hsk-kan", "hsk-dianying", "hsk-ma", "？"], "fr": "Tu veux voir un film ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-ge2", "trad": "歌", "simp": "歌", "pron": ["gē"], "fr": "chanson",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-ge2", "？"], "fr": "C'est quelle chanson ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."}]
+    },
+    {
+      "id": "hsk-chang", "trad": "唱", "simp": "唱", "pron": ["chàng"], "fr": "chanter",
+      "phrases": [{"suite": ["hsk-elle", "hsk-xihuan", "hsk-chang", "hsk-ge2", "。"], "fr": "Elle aime chanter.", "regle": "Chanter se dit avec son objet : [[hsk-chang]] [[hsk-ge2]], « chanter chanson »."}]
+    },
+    {
+      "id": "hsk-wan2", "trad": "玩", "simp": "玩", "pron": ["wán"], "fr": "jouer, s'amuser",
+      "note": "Jouer, sortir, passer un bon moment : aussi pour les adultes.",
+      "phrases": [
+        {"suite": ["hsk-women", "hsk-qu", "hsk-wan2", "hsk-ba-fin", "！"], "fr": "Allons nous amuser !", "eviter": ["hsk-lai"], "regle": "[[hsk-qu]] devant l'autre verbe, [[hsk-ba-fin]] à la fin pour proposer."},
+        {"suite": ["hsk-mingtian", "hsk-lai", "hsk-wo", "hsk-jia", "hsk-wan2", "hsk-ba-fin", "！"], "fr": "Viens t'amuser chez moi demain !", "eviter": ["hsk-qu", "hsk-dao", "hsk-zai"], "regle": "Le moment, puis le lieu où l'on va, puis ce qu'on y fait."}
+      ]
+    },
+    {
+      "id": "hsk-haowaner", "trad": "好玩兒", "simp": "好玩儿", "pron": ["hǎo", "wán", "r"], "fr": "amusant",
+      "note": "[[hsk-hao]] et [[hsk-wan2]], avec le r de Pékin à la fin.",
+      "phrases": [{"suite": ["hsk-zhege", "hsk-hen", "hsk-haowaner", "。"], "fr": "Celui-ci est très amusant.", "eviter": ["hsk-hao", "hsk-ge"], "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-haokan", "trad": "好看", "simp": "好看", "pron": ["hǎo", "kàn"], "fr": "beau, agréable à voir",
+      "note": "Pour un film, un livre, un vêtement ou une personne.",
+      "phrases": [{"suite": ["hsk-zhege", "hsk-dianying", "hsk-hen", "hsk-haokan", "。"], "fr": "Ce film est très bien.", "eviter": ["hsk-hao", "hsk-ge", "hsk-haowaner", "hsk-haoting", "hsk-nage"], "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-haoting", "trad": "好聽", "simp": "好听", "pron": ["hǎo", "tīng"], "fr": "agréable à entendre",
+      "phrases": [{"suite": ["hsk-elle", "hsk-de", "hsk-ge2", "hsk-zhen", "hsk-haoting", "！"], "fr": "Ses chansons sont vraiment belles !", "eviter": ["hsk-hao", "hsk-haokan", "hsk-tai", "hsk-haowaner"], "regle": "[[hsk-zhen]] se place devant la qualité. Pas de verbe « être »."}]
+    },
+    {
+      "id": "hsk-dou", "trad": "都", "simp": "都", "pron": ["dōu"], "fr": "tous",
+      "note": "Regroupe ce qui le précède, jamais ce qui le suit.",
+      "phrases": [{"suite": ["hsk-women", "hsk-dou", "hsk-shi", "hsk-xuesheng", "。"], "fr": "Nous sommes tous étudiants.", "regle": "[[hsk-dou]] se place après les personnes et avant le verbe."}]
+    },
+    {
+      "id": "hsk-zhengzai", "trad": "正在", "simp": "正在", "pron": ["zhèng", "zài"], "fr": "être en train de",
+      "note": "Plus précis que [[hsk-zai]] : en ce moment même.",
+      "proche": ["hsk-zai"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-zhengzai", "hsk-shuijiao", "。"], "fr": "Il est en train de dormir.", "regle": "[[hsk-zhengzai]] se place devant le verbe."}]
+    },
+    {
+      "id": "hsk-zhao", "trad": "找", "simp": "找", "pron": ["zhǎo"], "fr": "chercher",
+      "note": "Chercher un objet, ou demander à voir quelqu'un.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-zhao", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu cherches ?", "regle": "Le mot de question prend la place de la réponse."}]
+    }
+  ]
+}

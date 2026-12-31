@@ -10,6 +10,7 @@ const icone = (d) => `<svg viewBox="0 0 20 20" aria-hidden="true">${d}</svg>`;
 const ENTREES = [
   ['accueil', 'Accueil', '<path d="M4 3h12v12H4zM4 9h12M10 3v6"/><path d="M7 15v2M13 15v2"/>'],
   ['mots', 'Mes mots', '<path d="M4 3h9l3 3v11H4z"/><path d="M7 8h6M7 11h6M7 14h4"/>'],
+  ['carnet', 'Carnet', '<path d="M5 3h11v14H5zM8 3v14"/><path d="M11 7h3M11 10h3"/><path d="M3 6h3M3 10h3M3 14h3"/>'],
   ['tons', 'Tons', '<path d="M3 6h5M3 14l5-4M11 10l3 4 3-8"/>'],
   ['reglages', 'Réglages', '<path d="M3 6h8M15 6h2M3 14h2M9 14h8"/><circle cx="13" cy="6" r="2"/><circle cx="7" cy="14" r="2"/>'],
 ];

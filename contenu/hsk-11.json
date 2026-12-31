@@ -1,0 +1,76 @@
+{
+  "id": "hsk-11",
+  "ligne": "hsk",
+  "nom": "Quelle heure ?",
+  "lecons": [
+    ["hsk-xianzai", "hsk-dian", "hsk-fen", "hsk-ban", "hsk-fenzhong"],
+    ["hsk-xiaoshi", "hsk-shijian", "hsk-shihou", "hsk-yiban", "hsk-tian"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-xianzai", "trad": "現在", "simp": "现在", "pron": ["xiàn", "zài"], "fr": "maintenant",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xianzai", "hsk-meiyou", "hsk-qian", "。"], "fr": "Je n'ai pas d'argent en ce moment.", "aussi": [["hsk-xianzai", "hsk-wo", "hsk-meiyou", "hsk-qian"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-dian", "trad": "點", "simp": "点", "pron": ["diǎn"], "fr": "heure (sur l'horloge)",
+      "note": "L'heure qu'on lit sur l'horloge, pas une durée.",
+      "proche": ["hsk-xiaoshi"],
+      "phrases": [
+        {"suite": ["hsk-xianzai", "hsk-ji", "hsk-dian", "？"], "fr": "Quelle heure est-il ?", "eviter": ["hsk-shi"], "regle": "[[hsk-ji]] prend la place du chiffre. Pas besoin de verbe « être » pour l'heure."},
+        {"suite": ["hsk-xianzai", "hsk-ba", "hsk-dian", "。"], "fr": "Il est huit heures.", "eviter": ["hsk-shi"], "regle": "Pas besoin de verbe « être » pour l'heure."}
+      ]
+    },
+    {
+      "id": "hsk-fen", "trad": "分", "simp": "分", "pron": ["fēn"], "fr": "minute (sur l'horloge)",
+      "proche": ["hsk-fenzhong"],
+      "phrases": [{"suite": ["hsk-xianzai", "hsk-jiu", "hsk-dian", "hsk-dix", "hsk-fen", "。"], "fr": "Il est neuf heures dix.", "eviter": ["hsk-shi"], "regle": "Les heures et [[hsk-dian]], puis les minutes et [[hsk-fen]]."}]
+    },
+    {
+      "id": "hsk-ban", "trad": "半", "simp": "半", "pron": ["bàn"], "fr": "demi",
+      "proche": ["hsk-yiban"],
+      "phrases": [{"suite": ["hsk-xianzai", "hsk-qi", "hsk-dian", "hsk-ban", "。"], "fr": "Il est sept heures et demie.", "eviter": ["hsk-shi"], "regle": "[[hsk-ban]] se place tout à la fin, après [[hsk-dian]]."}]
+    },
+    {
+      "id": "hsk-fenzhong", "trad": "分鐘", "simp": "分钟", "pron": ["fēn", "zhōng"], "fr": "minute (durée)",
+      "note": "Pour une durée. Pour lire l'heure : [[hsk-fen]].",
+      "proche": ["hsk-fen"],
+      "phrases": [{"suite": ["hsk-women", "hsk-you", "hsk-dix", "hsk-fenzhong", "。"], "fr": "Nous avons dix minutes.", "eviter": ["hsk-ge"], "regle": "Le nombre, puis [[hsk-fenzhong]], sans compteur."}]
+    },
+    {
+      "id": "hsk-xiaoshi", "trad": "小時", "simp": "小时", "pron": ["xiǎo", "shí"], "fr": "heure (durée)",
+      "note": "Pour une durée. Pour lire l'heure : [[hsk-dian]].",
+      "proche": ["hsk-dian"],
+      "phrases": [{"suite": ["hsk-women", "hsk-you", "hsk-liang", "hsk-ge", "hsk-xiaoshi", "。"], "fr": "Nous avons deux heures.", "regle": "Le nombre, puis [[hsk-ge]], puis [[hsk-xiaoshi]]."}]
+    },
+    {
+      "id": "hsk-shijian", "trad": "時間", "simp": "时间", "pron": ["shí", "jiān"], "fr": "temps",
+      "note": "Le temps qu'on a, ou qu'on n'a pas. Pas la météo.",
+      "proche": ["hsk-shihou"],
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-you", "hsk-shijian", "hsk-ma", "？"], "fr": "Tu as le temps ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."},
+        {"suite": ["hsk-wo", "hsk-meiyou", "hsk-shijian", "。"], "fr": "Je n'ai pas le temps.", "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}
+      ]
+    },
+    {
+      "id": "hsk-shihou", "trad": "時候", "simp": "时候", "pron": ["shí", "hou"], "fr": "moment",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "proche": ["hsk-shijian"],
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-shenme", "hsk-shihou", "hsk-you", "hsk-shijian", "？"], "fr": "Quand est-ce que tu as le temps ?", "regle": "« Quand » se dit [[hsk-shenme]] [[hsk-shihou]], « quel moment », et se place avant le verbe."},
+        {"suite": ["hsk-shenme", "hsk-shihou", "？"], "fr": "Quand ?", "regle": "Mot à mot : « quel moment »."}
+      ]
+    },
+    {
+      "id": "hsk-yiban", "trad": "一半", "simp": "一半", "pron": ["yí", "bàn"], "fr": "moitié",
+      "note": "[[hsk-yi]] monte ici, car [[hsk-ban]] tombe d'un coup.",
+      "proche": ["hsk-ban"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-chi", "hsk-le", "hsk-yiban", "。"], "fr": "J'en ai mangé la moitié.", "regle": "[[hsk-le]] se place juste après le verbe, puis la quantité."}]
+    },
+    {
+      "id": "hsk-tian", "trad": "天", "simp": "天", "pron": ["tiān"], "fr": "jour, ciel",
+      "note": "Déjà vu dans [[hsk-jintian]], [[hsk-mingtian]] et [[hsk-zuotian]].",
+      "proche": ["hsk-ri"],
+      "phrases": [{"suite": ["hsk-yi", "hsk-tian", "hsk-you", "hsk-er", "hsk-dix", "hsk-si", "hsk-ge", "hsk-xiaoshi", "。"], "fr": "Une journée a vingt-quatre heures.", "regle": "[[hsk-tian]] se compte sans compteur ; [[hsk-xiaoshi]] a besoin de [[hsk-ge]]."}]
+    }
+  ]
+}

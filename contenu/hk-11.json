@@ -1,0 +1,57 @@
+{
+  "id": "hk-11",
+  "ligne": "hk",
+  "nom": "Aujourd'hui, demain",
+  "lecons": [
+    ["hk-gamjat", "hk-tingjat", "hk-camjat", "hk-jigaa", "hk-dim"],
+    ["hk-ziuzou", "hk-jemaan", "hk-faangung", "hk-fonggung", "hk-dakhaan"]
+  ],
+  "mots": [
+    {
+      "id": "hk-gamjat", "trad": "今日", "simp": "今日", "pron": ["gam1", "jat6"], "fr": "aujourd'hui",
+      "phrases": [{"suite": ["hk-gamjat", "hk-ngo", "hk-m", "hk-heoi", "。"], "fr": "Aujourd'hui, je n'y vais pas.", "aRelire": true, "aussi": [["hk-ngo", "hk-gamjat", "hk-m", "hk-heoi"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hk-tingjat", "trad": "聽日", "simp": "听日", "pron": ["ting1", "jat6"], "fr": "demain",
+      "phrases": [{"suite": ["hk-tingjat", "hk-jau", "hk-haausi", "。"], "fr": "Demain, il y a un examen.", "aRelire": true, "regle": "Le moment d'abord, puis [[hk-jau]] et la chose."}]
+    },
+    {
+      "id": "hk-camjat", "trad": "尋日", "simp": "寻日", "pron": ["cam4", "jat6"], "fr": "hier",
+      "phrases": [{"suite": ["hk-camjat", "hk-ngo", "hk-hai2", "hk-ukkei", "。"], "fr": "Hier, j'étais à la maison.", "aRelire": true, "aussi": [["hk-ngo", "hk-camjat", "hk-hai2", "hk-ukkei"]], "eviter": ["hk-hai"], "regle": "Le moment se place avant le verbe, devant ou derrière la personne. Le verbe ne change pas."}]
+    },
+    {
+      "id": "hk-jigaa", "trad": "而家", "simp": "而家", "pron": ["ji4", "gaa1"], "fr": "maintenant",
+      "phrases": [{"suite": ["hk-nei", "hk-jigaa", "hk-hai2", "hk-bindou", "？"], "fr": "Où es-tu en ce moment ?", "aRelire": true, "aussi": [["hk-jigaa", "hk-nei", "hk-hai2", "hk-bindou"]], "eviter": ["hk-hai", "hk-heoi"], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hk-dim", "trad": "點", "simp": "点", "pron": ["dim2"], "fr": "heure (sur l'horloge)",
+      "note": "On demande aussi l'heure avec 幾點 (gei2 dim2).",
+      "phrases": [
+        {"suite": ["hk-jigaa", "hk-geido", "hk-dim", "？"], "fr": "Quelle heure est-il ?", "aRelire": true, "eviter": ["hk-hai"], "regle": "[[hk-geido]] prend la place du chiffre. Pas de verbe « être »."},
+        {"suite": ["hk-jigaa", "hk-saam", "hk-dim", "。"], "fr": "Il est trois heures.", "aRelire": true, "eviter": ["hk-hai"], "regle": "Pas besoin de verbe « être » pour l'heure."}
+      ]
+    },
+    {
+      "id": "hk-ziuzou", "trad": "朝早", "simp": "朝早", "pron": ["ziu1", "zou2"], "fr": "matin",
+      "phrases": [{"suite": ["hk-ziuzou", "hk-ngo", "hk-jam", "hk-gaafe", "。"], "fr": "Le matin, je bois du café.", "aRelire": true, "aussi": [["hk-ngo", "hk-ziuzou", "hk-jam", "hk-gaafe"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hk-jemaan", "trad": "夜晚", "simp": "夜晚", "pron": ["je6", "maan5"], "fr": "soir, nuit",
+      "phrases": [{"suite": ["hk-tingjat", "hk-jemaan", "hk-nei", "hk-heoi", "hk-bindou", "？"], "fr": "Où vas-tu demain soir ?", "aRelire": true, "aussi": [["hk-nei", "hk-tingjat", "hk-jemaan", "hk-heoi", "hk-bindou"]], "regle": "Le jour, puis la partie de la journée."}]
+    },
+    {
+      "id": "hk-faangung", "trad": "返工", "simp": "返工", "pron": ["faan1", "gung1"], "fr": "aller au travail",
+      "phrases": [{"suite": ["hk-ngo", "hk-gau", "hk-dim", "hk-faangung", "。"], "fr": "Je commence le travail à neuf heures.", "aRelire": true, "regle": "L'heure se place avant le verbe."}]
+    },
+    {
+      "id": "hk-fonggung", "trad": "放工", "simp": "放工", "pron": ["fong3", "gung1"], "fr": "finir le travail",
+      "note": "Le contraire de [[hk-faangung]].",
+      "phrases": [{"suite": ["hk-nei", "hk-geido", "hk-dim", "hk-fonggung", "？"], "fr": "Tu finis le travail à quelle heure ?", "aRelire": true, "regle": "L'heure se place avant le verbe, même dans une question."}]
+    },
+    {
+      "id": "hk-dakhaan", "trad": "得閒", "simp": "得闲", "pron": ["dak1", "haan4"], "fr": "libre, disponible",
+      "note": "Avoir du temps, ne rien avoir de prévu.",
+      "phrases": [{"suite": ["hk-ngo", "hk-gamjat", "hk-m", "hk-dakhaan", "。"], "fr": "Je ne suis pas libre aujourd'hui.", "aRelire": true, "aussi": [["hk-gamjat", "hk-ngo", "hk-m", "hk-dakhaan"]], "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-dakhaan]]."}]
+    }
+  ]
+}

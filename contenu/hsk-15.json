@@ -1,0 +1,66 @@
+{
+  "id": "hsk-15",
+  "ligne": "hsk",
+  "nom": "Celui-ci ou celui-là",
+  "lecons": [
+    ["hsk-zhege", "hsk-nage", "hsk-nage3", "hsk-zhexie", "hsk-naxie"],
+    ["hsk-naxie3", "hsk-xie", "hsk-yixie", "hsk-zhebian", "hsk-nabian"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-zhege", "trad": "這個", "simp": "这个", "pron": ["zhè", "ge"], "fr": "celui-ci",
+      "note": "[[hsk-zhe]] et [[hsk-ge]]. Pratique en montrant du doigt.",
+      "phrases": [{"suite": ["hsk-zhege", "hsk-duoshao", "hsk-qian", "？"], "fr": "Combien coûte celui-ci ?", "eviter": ["hsk-shi", "hsk-ge"], "regle": "La chose d'abord, puis [[hsk-duoshao]] et [[hsk-qian]], sans verbe « coûter »."}]
+    },
+    {
+      "id": "hsk-nage", "trad": "那個", "simp": "那个", "pron": ["nà", "ge"], "fr": "celui-là",
+      "note": "[[hsk-na]] et [[hsk-ge]]. En parlant, sert aussi à chercher ses mots, comme « euh ».",
+      "phrases": [{"suite": ["hsk-nage", "hsk-hen", "hsk-pianyi", "。"], "fr": "Celui-là est très bon marché.", "eviter": ["hsk-ge"], "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-nage3", "trad": "哪個", "simp": "哪个", "pron": ["nǎ", "ge"], "fr": "lequel",
+      "note": "Le ton descend puis remonte. S'il tombe, c'est [[hsk-nage]], « celui-là ».",
+      "proche": ["hsk-quel"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-xihuan", "hsk-nage3", "？"], "fr": "Tu aimes lequel ?", "eviter": ["hsk-ge", "hsk-naxie3"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-zhexie", "trad": "這些", "simp": "这些", "pron": ["zhè", "xiē"], "fr": "ceux-ci",
+      "note": "Pour plusieurs choses ou personnes, près de soi.",
+      "phrases": [{"suite": ["hsk-zhexie", "hsk-cai", "hsk-hen", "hsk-haochi", "。"], "fr": "Ces plats sont très bons.", "eviter": ["hsk-hao", "hsk-xie"], "regle": "[[hsk-zhexie]] se place devant la chose. Rien d'autre ne marque le pluriel."}]
+    },
+    {
+      "id": "hsk-naxie", "trad": "那些", "simp": "那些", "pron": ["nà", "xiē"], "fr": "ceux-là",
+      "note": "Pour plusieurs choses ou personnes, loin de soi.",
+      "phrases": [{"suite": ["hsk-naxie", "hsk-ren", "hsk-shi", "hsk-shei", "？"], "fr": "Qui sont ces gens, là-bas ?", "eviter": ["hsk-xie"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-naxie3", "trad": "哪些", "simp": "哪些", "pron": ["nǎ", "xiē"], "fr": "lesquels",
+      "note": "Au pluriel. Un seul : [[hsk-nage3]].",
+      "proche": ["hsk-nage3"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-xihuan", "hsk-naxie3", "hsk-cai", "？"], "fr": "Quels plats aimes-tu ?", "eviter": ["hsk-xie", "hsk-nage3", "hsk-quel"], "regle": "[[hsk-naxie3]] se place devant la chose."}]
+    },
+    {
+      "id": "hsk-xie", "trad": "些", "simp": "些", "pron": ["xiē"], "fr": "quelques",
+      "note": "Rarement seul : [[hsk-zhexie]], [[hsk-naxie]], [[hsk-yixie]].",
+      "proche": ["hsk-yixie"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-yao", "hsk-mai", "hsk-xie", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu veux acheter ? (plusieurs choses)", "regle": "[[hsk-xie]] entre le verbe et la chose : il y en a plusieurs."}]
+    },
+    {
+      "id": "hsk-yixie", "trad": "一些", "simp": "一些", "pron": ["yì", "xiē"], "fr": "quelques, un peu de",
+      "note": "[[hsk-yi]] tombe ici : devant un ton haut, il change.",
+      "proche": ["hsk-xie"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-mai", "hsk-yixie", "hsk-shuiguo", "。"], "fr": "Je voudrais acheter quelques fruits.", "regle": "[[hsk-yixie]] se place devant la chose, sans compteur."}]
+    },
+    {
+      "id": "hsk-zhebian", "trad": "這邊", "simp": "这边", "pron": ["zhè", "biān"], "fr": "ce côté-ci",
+      "note": "Sert aussi à dire « par ici ».",
+      "proche": ["hsk-zheer", "hsk-zheli"],
+      "phrases": [{"suite": ["hsk-women", "hsk-zai", "hsk-zhebian", "。"], "fr": "Nous sommes de ce côté-ci.", "eviter": ["hsk-shi"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."}]
+    },
+    {
+      "id": "hsk-nabian", "trad": "那邊", "simp": "那边", "pron": ["nà", "biān"], "fr": "ce côté-là",
+      "proche": ["hsk-naer4", "hsk-nali4"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-baba", "hsk-zai", "hsk-nabian", "。"], "fr": "Ton père est de ce côté-là.", "eviter": ["hsk-shi"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."}]
+    }
+  ]
+}

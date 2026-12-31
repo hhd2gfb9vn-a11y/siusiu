@@ -21,13 +21,16 @@ export function melanger(liste, hasard) {
   return l;
 }
 
+/** Mots de sens voisin, dans les deux sens : l'un ne sert jamais de piège pour l'autre. */
+const voisins = (contenu, a, b) => (unite(contenu, a).proche ?? []).includes(b) || (unite(contenu, b).proche ?? []).includes(a);
+
 /** Mauvaises réponses : même langue, jamais un mot qui serait juste aussi. */
 export function mauvaisChoix(contenu, bonne, candidats, nombre, hasard, exclus = [], forces = []) {
   const b = unite(contenu, bonne);
-  const interdits = new Set([bonne, ...(b.proche ?? []), ...exclus]);
+  const interdits = new Set([bonne, ...exclus]);
   const possible = (id) => {
     const u = unite(contenu, id);
-    return !interdits.has(id) && u.ligne === b.ligne && u.fr !== b.fr && u.trad !== b.trad && !memeSon(contenu, id, bonne) && !(u.proche ?? []).includes(bonne);
+    return !interdits.has(id) && u.ligne === b.ligne && u.fr !== b.fr && u.trad !== b.trad && !memeSon(contenu, id, bonne) && !voisins(contenu, id, bonne);
   };
   const imposes = [...new Set(forces)].filter(possible).slice(0, nombre);
   const libres = [...new Set(candidats)].filter((id) => possible(id) && !imposes.includes(id));
@@ -40,6 +43,11 @@ const choix = (contenu, bonne, vus, hasard, forces) =>
 
 export function ecouter(contenu, mot, vus, hasard, forces) {
   return { type: 'ecouter', mot, son: mot, bonne: mot, choix: choix(contenu, mot, vus, hasard, forces) };
+}
+
+/** Test de départ : on entend un mot, on choisit son sens. Lire la prononciation ne suffit pas. */
+export function entendre(contenu, mot, vus, hasard) {
+  return { ...ecouter(contenu, mot, vus, hasard), forme: 'sens' };
 }
 
 /** Correspondance : on entend un mot, on dit de quelle langue il vient. */
@@ -94,9 +102,12 @@ export function completer(contenu, mot, n, trou, vus, hasard, pieges = []) {
 function avecTuiles(type, contenu, mot, n, vus, hasard, pieges) {
   const p = phrase(contenu, mot, n);
   const mots = motsDe(p.suite);
-  const exclus = [...mots, ...(p.eviter ?? []), ...mots.flatMap((m) => unite(contenu, m).proche ?? [])];
-  const sosies = vus.filter((v) => mots.some((m) => memeSon(contenu, v, m)));
-  const enTrop = pieges ?? mauvaisChoix(contenu, mots[0], vus, 2, hasard, [...exclus, ...sosies]);
+  // Des petits mots comme 的 ou 了 s'ajoutent presque partout : la phrase resterait juste.
+  const petits = contenu.plan.lignes.find((l) => l.id === unite(contenu, mot).ligne).jamaisEnTrop ?? [];
+  const exclus = [...mots, ...(p.eviter ?? []), ...petits];
+  const sosies = vus.filter((v) => mots.some((m) => memeSon(contenu, v, m) || voisins(contenu, v, m)));
+  const enTrop = pieges ?? mauvaisChoix(contenu, mots[0], vus, 6, hasard, [...exclus, ...sosies])
+    .filter((x, i, tous) => !tous.slice(0, i).some((y) => memeSon(contenu, x, y))).slice(0, 2);
   // Par oreille, un seul ordre est juste : celui qu'on entend.
   const solutions = type === 'ordre' ? [mots, ...(p.aussi ?? [])] : [mots];
   let tuiles = melanger([...mots, ...enTrop], hasard);
@@ -127,6 +138,7 @@ export function estJuste(q, reponse) {
 export function expliquer(contenu, q, reponse) {
   const sens = (id) => `« ${unite(contenu, id).fr} »`;
   const veutDire = (id) => `[[${id}]] veut dire ${sens(id)}.`;
+  if (reponse == null) return `${veutDire(q.bonne)} ${unite(contenu, q.bonne).note ?? ''}`.trim(); // « Je ne sais pas »
   const juste = estJuste(q, reponse);
   if (q.type === 'paires') return juste ? '' : reponse.map(veutDire).join(' ');
   if (q.type === 'ton') {

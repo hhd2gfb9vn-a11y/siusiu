@@ -1,0 +1,75 @@
+{
+  "id": "hsk-12",
+  "ligne": "hsk",
+  "nom": "Ma journée",
+  "lecons": [
+    ["hsk-zao", "hsk-zaoshang", "hsk-shangwu", "hsk-zhongwu", "hsk-xiawu"],
+    ["hsk-wan", "hsk-wanshang", "hsk-baitian", "hsk-qichuang", "hsk-shuijiao"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-zao", "trad": "早", "simp": "早", "pron": ["zǎo"], "fr": "tôt",
+      "note": "Seul, c'est un bonjour rapide, le matin.",
+      "proche": ["hsk-zaoshang"],
+      "phrases": [
+        {"suite": ["hsk-tai", "hsk-zao", "hsk-le", "！"], "fr": "C'est trop tôt !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."},
+        {"suite": ["hsk-zao", "！"], "fr": "Salut ! (le matin)"}
+      ]
+    },
+    {
+      "id": "hsk-zaoshang", "trad": "早上", "simp": "早上", "pron": ["zǎo", "shang"], "fr": "matin",
+      "note": "Tôt le matin, jusque vers neuf heures.",
+      "proche": ["hsk-zao", "hsk-shangwu"],
+      "phrases": [
+        {"suite": ["hsk-zaoshang", "hsk-wo", "hsk-boire", "hsk-cha", "。"], "fr": "Le matin, je bois du thé.", "aussi": [["hsk-wo", "hsk-zaoshang", "hsk-boire", "hsk-cha"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."},
+        {"suite": ["hsk-zaoshang", "hsk-hao", "！"], "fr": "Bonjour ! (le matin)", "eviter": ["hsk-nihao"], "regle": "[[hsk-zaoshang]], puis [[hsk-hao]]."}
+      ]
+    },
+    {
+      "id": "hsk-shangwu", "trad": "上午", "simp": "上午", "pron": ["shàng", "wǔ"], "fr": "matinée",
+      "note": "Du matin jusqu'à midi.",
+      "proche": ["hsk-zaoshang"],
+      "phrases": [{"suite": ["hsk-shangwu", "hsk-jiu", "hsk-dian", "。"], "fr": "Neuf heures du matin.", "regle": "La partie de la journée d'abord, puis l'heure."}]
+    },
+    {
+      "id": "hsk-zhongwu", "trad": "中午", "simp": "中午", "pron": ["zhōng", "wǔ"], "fr": "midi",
+      "phrases": [{"suite": ["hsk-zhongwu", "hsk-women", "hsk-chi", "hsk-mifan", "。"], "fr": "À midi, nous mangeons du riz.", "aussi": [["hsk-women", "hsk-zhongwu", "hsk-chi", "hsk-mifan"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-xiawu", "trad": "下午", "simp": "下午", "pron": ["xià", "wǔ"], "fr": "après-midi",
+      "phrases": [{"suite": ["hsk-mingtian", "hsk-xiawu", "hsk-ni", "hsk-you", "hsk-shijian", "hsk-ma", "？"], "fr": "Tu as le temps demain après-midi ?", "aussi": [["hsk-ni", "hsk-mingtian", "hsk-xiawu", "hsk-you", "hsk-shijian", "hsk-ma"]], "regle": "Le jour, puis la partie de la journée : du plus grand au plus petit."}]
+    },
+    {
+      "id": "hsk-wan", "trad": "晚", "simp": "晚", "pron": ["wǎn"], "fr": "tard",
+      "note": "Le contraire de [[hsk-zao]].",
+      "proche": ["hsk-wanshang"],
+      "phrases": [{"suite": ["hsk-tai", "hsk-wan", "hsk-le", "！"], "fr": "C'est trop tard !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}]
+    },
+    {
+      "id": "hsk-wanshang", "trad": "晚上", "simp": "晚上", "pron": ["wǎn", "shang"], "fr": "soir",
+      "proche": ["hsk-wan"],
+      "phrases": [
+        {"suite": ["hsk-wanshang", "hsk-hao", "！"], "fr": "Bonsoir !", "eviter": ["hsk-nihao"], "regle": "[[hsk-wanshang]], puis [[hsk-hao]]."},
+        {"suite": ["hsk-jintian", "hsk-wanshang", "hsk-wo", "hsk-chi", "hsk-zhongguo", "hsk-cai", "。"], "fr": "Ce soir, je mange chinois.", "aussi": [["hsk-wo", "hsk-jintian", "hsk-wanshang", "hsk-chi", "hsk-zhongguo", "hsk-cai"]], "regle": "Le jour, puis la partie de la journée. « Ce soir » se dit « aujourd'hui soir »."}
+      ]
+    },
+    {
+      "id": "hsk-baitian", "trad": "白天", "simp": "白天", "pron": ["bái", "tiān"], "fr": "journée",
+      "note": "Les heures où il fait jour, par opposition à la nuit.",
+      "proche": ["hsk-tian"],
+      "phrases": [{"suite": ["hsk-baitian", "hsk-wo", "hsk-meiyou", "hsk-shijian", "。"], "fr": "En journée, je n'ai pas le temps.", "aussi": [["hsk-wo", "hsk-baitian", "hsk-meiyou", "hsk-shijian"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-qichuang", "trad": "起床", "simp": "起床", "pron": ["qǐ", "chuáng"], "fr": "se lever",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-ji", "hsk-dian", "hsk-qichuang", "？"], "fr": "Tu te lèves à quelle heure ?", "regle": "L'heure se place avant le verbe, même dans une question."},
+        {"suite": ["hsk-wo", "hsk-qi", "hsk-dian", "hsk-qichuang", "。"], "fr": "Je me lève à sept heures.", "regle": "L'heure se place avant le verbe."}
+      ]
+    },
+    {
+      "id": "hsk-shuijiao", "trad": "睡覺", "simp": "睡觉", "pron": ["shuì", "jiào"], "fr": "dormir",
+      "note": "Aussi « aller se coucher ».",
+      "phrases": [{"suite": ["hsk-ta", "hsk-dix", "hsk-yi", "hsk-dian", "hsk-shuijiao", "。"], "fr": "Il va dormir à onze heures.", "regle": "L'heure se place avant le verbe."}]
+    }
+  ]
+}

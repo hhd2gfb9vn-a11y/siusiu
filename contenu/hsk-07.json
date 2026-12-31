@@ -1,0 +1,78 @@
+{
+  "id": "hsk-07",
+  "ligne": "hsk",
+  "nom": "C'est très bon",
+  "lecons": [
+    ["hsk-hao", "hsk-hen", "hsk-haochi", "hsk-le", "hsk-tai"],
+    ["hsk-cai", "hsk-feichang", "hsk-zhen", "hsk-xihuan", "hsk-ai"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-hao", "trad": "好", "simp": "好", "pron": ["hǎo"], "fr": "bon, bien",
+      "note": "Seul, il veut dire « d'accord ».",
+      "phrases": [{"suite": ["hsk-nimen", "hsk-hao", "！"], "fr": "Bonjour à vous !", "eviter": ["hsk-nihao", "hsk-ni"], "regle": "La personne, puis [[hsk-hao]]. C'est [[hsk-nihao]], pour plusieurs personnes."}]
+    },
+    {
+      "id": "hsk-hen", "trad": "很", "simp": "很", "pron": ["hěn"], "fr": "très",
+      "note": "Se place devant une qualité. Dit sans insister, il n'ajoute presque rien.",
+      "proche": ["hsk-feichang", "hsk-zhen"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-hen", "hsk-hao", "，", "hsk-ni", "hsk-ne", "？"], "fr": "Je vais bien, et toi ?", "eviter": ["hsk-ye"], "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-haochi", "trad": "好吃", "simp": "好吃", "pron": ["hǎo", "chī"], "fr": "bon à manger",
+      "note": "[[hsk-hao]] et [[hsk-chi]] : « bon à manger ». Pour une boisson, on ne l'emploie pas.",
+      "phrases": [{"suite": ["hsk-pingguo", "hsk-hen", "hsk-haochi", "。"], "fr": "Les pommes sont très bonnes.", "eviter": ["hsk-hao"], "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-le", "trad": "了", "simp": "了", "pron": ["le"], "fr": "(action faite, changement)",
+      "note": "Syllabe légère, sans ton. Le verbe lui-même ne change jamais.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-chi", "hsk-le", "hsk-yi", "hsk-ge", "hsk-pingguo", "。"], "fr": "J'ai mangé une pomme.", "regle": "[[hsk-le]] se place juste après le verbe quand l'action est faite."}]
+    },
+    {
+      "id": "hsk-tai", "trad": "太", "simp": "太", "pron": ["tài"], "fr": "trop",
+      "note": "Souvent avec [[hsk-le]] à la fin. Peut être un compliment ou un reproche.",
+      "phrases": [
+        {"suite": ["hsk-tai", "hsk-hao", "hsk-le", "！"], "fr": "Super !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."},
+        {"suite": ["hsk-shuiguo", "hsk-tai", "hsk-haochi", "hsk-le", "！"], "fr": "Les fruits sont trop bons !", "eviter": ["hsk-hao"], "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}
+      ]
+    },
+    {
+      "id": "hsk-cai", "trad": "菜", "simp": "菜", "pron": ["cài"], "fr": "plat, légume",
+      "note": "Un plat, un légume ou la cuisine d'un pays.",
+      "phrases": [{"suite": ["hsk-zhongguo", "hsk-cai", "hsk-hen", "hsk-haochi", "。"], "fr": "La cuisine chinoise est très bonne.", "eviter": ["hsk-hao"], "regle": "Le mot qui précise vient devant : [[hsk-zhongguo]], puis [[hsk-cai]]."}]
+    },
+    {
+      "id": "hsk-feichang", "trad": "非常", "simp": "非常", "pron": ["fēi", "cháng"], "fr": "extrêmement",
+      "note": "Plus fort que [[hsk-hen]].",
+      "proche": ["hsk-hen", "hsk-zhen"],
+      "phrases": [{"suite": ["hsk-shuiguo", "hsk-feichang", "hsk-haochi", "。"], "fr": "Les fruits sont extrêmement bons.", "eviter": ["hsk-hao", "hsk-tai"], "regle": "[[hsk-feichang]] se place devant la qualité, comme [[hsk-hen]]."}]
+    },
+    {
+      "id": "hsk-zhen", "trad": "真", "simp": "真", "pron": ["zhēn"], "fr": "vraiment",
+      "note": "Pour dire ce qu'on ressent, sur le moment.",
+      "proche": ["hsk-hen", "hsk-feichang"],
+      "phrases": [
+        {"suite": ["hsk-zhen", "hsk-haochi", "！"], "fr": "C'est vraiment bon !", "eviter": ["hsk-hao", "hsk-tai"], "regle": "[[hsk-zhen]] se place devant la qualité. Pas de verbe « être »."},
+        {"suite": ["hsk-ni", "hsk-zhen", "hsk-hao", "！"], "fr": "Tu es vraiment gentil !", "eviter": ["hsk-tai"], "regle": "[[hsk-zhen]] se place devant la qualité. Pas de verbe « être »."}
+      ]
+    },
+    {
+      "id": "hsk-xihuan", "trad": "喜歡", "simp": "喜欢", "pron": ["xǐ", "huan"], "fr": "aimer bien",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "proche": ["hsk-ai"],
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-xihuan", "hsk-zhongguo", "hsk-cai", "。"], "fr": "J'aime bien la cuisine chinoise.", "regle": "Même ordre qu'en français."},
+        {"suite": ["hsk-ni", "hsk-xihuan", "hsk-boire", "hsk-cha", "hsk-ma", "？"], "fr": "Tu aimes boire du thé ?", "regle": "[[hsk-xihuan]] se place devant l'autre verbe."}
+      ]
+    },
+    {
+      "id": "hsk-ai", "trad": "愛", "simp": "爱", "pron": ["ài"], "fr": "aimer",
+      "note": "Pour les personnes, c'est fort. Devant un verbe : « adorer ».",
+      "proche": ["hsk-xihuan"],
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-ai", "hsk-ni", "。"], "fr": "Je t'aime.", "regle": "La personne aimée se place après le verbe, pas avant."},
+        {"suite": ["hsk-wo", "hsk-didi", "hsk-ai", "hsk-chi", "hsk-pingguo", "。"], "fr": "Mon petit frère adore manger des pommes.", "regle": "[[hsk-ai]] se place devant l'autre verbe."}
+      ]
+    }
+  ]
+}

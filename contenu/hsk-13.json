@@ -1,0 +1,69 @@
+{
+  "id": "hsk-13",
+  "ligne": "hsk",
+  "nom": "Où es-tu ?",
+  "lecons": [
+    ["hsk-zai", "hsk-quel", "hsk-naer", "hsk-zheer", "hsk-naer4"],
+    ["hsk-nali", "hsk-zheli", "hsk-nali4", "hsk-li", "hsk-wai"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-zai", "trad": "在", "simp": "在", "pron": ["zài"], "fr": "être à, dans",
+      "note": "« Être » quelque part. Pour dire ce qu'on est : [[hsk-shi]].",
+      "phrases": [
+        {"suite": ["hsk-ta", "hsk-zai", "hsk-jia", "。"], "fr": "Il est à la maison.", "eviter": ["hsk-shi", "hsk-li"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."},
+        {"suite": ["hsk-ni", "hsk-mama", "hsk-zai", "hsk-jia", "hsk-ma", "？"], "fr": "Ta mère est à la maison ?", "eviter": ["hsk-shi", "hsk-li"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu. [[hsk-ma]] vient à la fin."}
+      ]
+    },
+    {
+      "id": "hsk-quel", "trad": "哪", "simp": "哪", "pron": ["nǎ"], "fr": "quel",
+      "note": "Le ton descend puis remonte. S'il tombe, c'est [[hsk-na]], « cela ».",
+      "phrases": [{"suite": ["hsk-ni", "hsk-yao", "hsk-quel", "hsk-jian", "？"], "fr": "Tu veux lequel ? (un vêtement)", "eviter": ["hsk-ge", "hsk-ben", "hsk-ji"], "regle": "[[hsk-quel]], puis le compteur."}]
+    },
+    {
+      "id": "hsk-naer", "trad": "哪兒", "simp": "哪儿", "pron": ["nǎ", "r"], "fr": "où",
+      "proche": ["hsk-nali"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-zai", "hsk-naer", "？"], "fr": "Où es-tu ?", "eviter": ["hsk-shi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-zheer", "trad": "這兒", "simp": "这儿", "pron": ["zhè", "r"], "fr": "ici",
+      "note": "Finit par un r, comme on parle à Pékin.",
+      "proche": ["hsk-zheli"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-zai", "hsk-zheer", "。"], "fr": "Je suis ici.", "eviter": ["hsk-shi"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."}]
+    },
+    {
+      "id": "hsk-naer4", "trad": "那兒", "simp": "那儿", "pron": ["nà", "r"], "fr": "là-bas",
+      "proche": ["hsk-nali4"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-zai", "hsk-naer4", "。"], "fr": "Il est là-bas.", "eviter": ["hsk-shi"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."}]
+    },
+    {
+      "id": "hsk-nali", "trad": "哪裏", "simp": "哪里", "pron": ["nǎ", "lǐ"], "fr": "où (partout en Chine)",
+      "note": "Même sens que [[hsk-naer]]. Ailleurs qu'à Pékin, c'est la forme la plus courante. On entend ná lǐ.",
+      "sansTon": true,
+      "proche": ["hsk-naer"],
+      "phrases": [{"suite": ["hsk-laoshi", "hsk-zai", "hsk-nali", "？"], "fr": "Où est le professeur ?", "eviter": ["hsk-shi", "hsk-quel", "hsk-li"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-zheli", "trad": "這裏", "simp": "这里", "pron": ["zhè", "lǐ"], "fr": "ici (partout en Chine)",
+      "note": "Même sens que [[hsk-zheer]].",
+      "proche": ["hsk-zheer"],
+      "phrases": [{"suite": ["hsk-zheli", "hsk-you", "hsk-shui", "hsk-ma", "？"], "fr": "Il y a de l'eau ici ?", "eviter": ["hsk-li", "hsk-zai"], "regle": "Le lieu vient en premier, puis [[hsk-you]], puis la chose."}]
+    },
+    {
+      "id": "hsk-nali4", "trad": "那裏", "simp": "那里", "pron": ["nà", "lǐ"], "fr": "là-bas (partout en Chine)",
+      "note": "Même sens que [[hsk-naer4]].",
+      "proche": ["hsk-naer4"],
+      "phrases": [{"suite": ["hsk-nali4", "hsk-meiyou", "hsk-shui", "。"], "fr": "Là-bas, il n'y a pas d'eau.", "eviter": ["hsk-li", "hsk-zai"], "regle": "Le lieu vient en premier, puis [[hsk-meiyou]], puis la chose."}]
+    },
+    {
+      "id": "hsk-li", "trad": "裏", "simp": "里", "pron": ["lǐ"], "fr": "dans, intérieur",
+      "note": "On voit aussi 裡.",
+      "phrases": [{"suite": ["hsk-jia", "hsk-li", "hsk-you", "hsk-ren", "hsk-ma", "？"], "fr": "Il y a quelqu'un à la maison ?", "eviter": ["hsk-zai"], "regle": "[[hsk-li]] se place après le lieu, à l'inverse du français."}]
+    },
+    {
+      "id": "hsk-wai", "trad": "外", "simp": "外", "pron": ["wài"], "fr": "dehors, extérieur",
+      "note": "Rare tout seul : il sert surtout à former d'autres mots.",
+      "phrases": [{"suite": ["hsk-li", "、", "hsk-wai", "。"], "fr": "Dedans, dehors.", "regle": "Deux contraires, dits à la suite."}]
+    }
+  ]
+}

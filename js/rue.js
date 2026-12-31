@@ -100,7 +100,8 @@ export function creerRue({ contenu, etages, arret, avancee }) {
     return t;
   });
   const scene = h('div', { class: 'scene', style: `--n:${n}` }, calque('loin', loin), calque('pres', pres), h('div', { class: 'chaussee' }),
-    contenu.plan.lignes.map((l) => h('div', { class: `voie ${l.id}` }, h('span', { class: 'nom-voie' }, l.langue[0].toUpperCase() + l.langue.slice(1)))), trams,
+    contenu.plan.lignes.map((l, k) => h('div', { class: `voie ${l.id}`, style: `width:calc(${x(etages.findLastIndex((e) => e.arrets?.[k]))} + 12px)` }, // elle s'arrête au terminus
+       h('span', { class: 'nom-voie' }, l.langue[0].toUpperCase() + l.langue.slice(1)))), trams,
     etages.map((e, i) => {
       const place = (b) => { b.style.left = x(i); return b; };
       return e.arrets ? e.arrets.map((id, k) => id && place(arret(id, contenu.plan.lignes[k].id))) : place(arret(e.correspondance, 'correspondance'));

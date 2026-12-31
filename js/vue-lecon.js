@@ -8,6 +8,7 @@ import * as L from './lecon.js';
 
 const CONSIGNES = {
   ecouter: 'Quel mot entends-tu ?',
+  entendre: 'Que veut dire ce que tu entends ?',
   paires: 'Relie les paires',
   ton: 'Quel ton entends-tu ?',
   completer: 'Complète la phrase',
@@ -32,13 +33,14 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
   const aide = h('p', { class: 'aide', 'aria-hidden': 'true' });
   const retour = h('div', { class: 'reponse', role: 'status' });
   const principal = h('button', { class: 'principal' }, 'Vérifier');
+  const passer = h('button', { class: 'contour passer', onclick: () => { if (repondu || performance.now() < pretA) return; reponse = null; valider(); } }, 'Je ne sais pas');
   const dialogue = h('dialog', {}, h('h2', {}, 'Quitter ?'), h('p', {}, avis),
     h('div', { class: 'deux' }, h('button', { class: 'contour', onclick: () => { partir(); quitter(); } }, 'Quitter'),
       h('button', { class: 'principal', onclick: () => dialogue.close() }, 'Continuer')));
   const ecran = h('div', { class: 'ecran lecon' },
     h('header', { class: 'barre' },
       h('button', { class: 'fermer', 'aria-label': 'Quitter la leçon', onclick: () => dialogue.showModal() }, '✕'), rail, etiquette),
-    corps, h('footer', { class: 'action' }, retour, principal), aide, dialogue);
+    corps, h('footer', { class: 'action' }, retour, session.test && passer, principal), aide, dialogue);
   racine.replaceChildren(ecran);
 
   let reponse = null;
@@ -82,7 +84,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
     if (q.type === 'mot') return 'Entrée : continuer · Espace : écouter';
     if (q.type === 'paires') return 'Clique sur un mot, puis sur celui qui va avec.';
     const choisir = q.tuiles ? `1 à ${q.tuiles.length} : poser un mot` : q.type === 'ton' ? 'Le numéro du ton : choisir' : `1 à ${q.choix?.length} : choisir`;
-    return `${choisir} · Entrée : valider${q.son ? ' · Espace : réécouter' : ''}`;
+    return `${choisir}${session.test ? ' · 0 : je ne sais pas' : ''} · Entrée : valider${q.son ? ' · Espace : réécouter' : ''}`;
   };
   const autreApres = (id) => { const a = aff.autre(id); a?.classList.add('apres'); return a; };
 
@@ -113,6 +115,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
         return [consigne('Dans quelle langue ?'), ecouteDouble(q),
           liste(q.choix, (l) => h('span', { class: `nom-langue ${l}` }, LANGUES[l][0].toUpperCase() + LANGUES[l].slice(1)))];
       }
+      if (q.forme === 'sens') return [consigne(CONSIGNES.entendre), ecouteDouble(q), liste(q.choix, (id) => aff.u(id).fr)];
       return [consigne(CONSIGNES.ecouter), ecouteDouble(q), liste(q.choix, (id) => aff.mot(id, { pron: pronVisible(id) }), 'deux-colonnes')];
     },
     lire(q) {
@@ -226,6 +229,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
     principal.textContent = lecture ? 'Continuer' : 'Vérifier';
     principal.disabled = !lecture;
     principal.hidden = q.type === 'paires';
+    passer.hidden = false;
     corps.querySelector('.consigne').focus({ preventScroll: true });
     placerTram();
     const auto = q.type === 'mot' || (q.type === 'lire' && q.forme === 'sens') ? q.mot : null;
@@ -236,6 +240,7 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
   function valider() {
     const q = L.courante(session);
     repondu = true;
+    passer.hidden = true;
     const { juste, explication } = L.repondre(session, contenu, reponse, hasard);
     surGeste?.();
     surReponse?.(q, reponse, juste);
@@ -275,7 +280,8 @@ export function afficherLecon({ racine, contenu, aff, etat, session, hasard, tit
   document.onkeydown = (e) => {
     if (e.key === 'Escape' && !dialogue.open) { e.preventDefault(); dialogue.showModal(); return; }
     if (dialogue.open || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
-    if (/^[1-9]$/.test(e.key)) (corps.querySelector(`.choix[data-touche="${e.key}"]`) ?? corps.querySelectorAll('.reserve .tuile')[e.key - 1])?.click();
+    if (e.key === '0' && session.test) passer.click();
+    else if (/^[1-9]$/.test(e.key)) (corps.querySelector(`.choix[data-touche="${e.key}"]`) ?? corps.querySelectorAll('.reserve .tuile')[e.key - 1])?.click();
     else if (e.key === 'Enter' && !principal.hidden && !principal.disabled && !document.activeElement.closest('.fermer, .ecoute, .lent')) { e.preventDefault(); principal.click(); }
     else if (e.key === ' ' && !document.activeElement.closest('button:not(.principal)')) { e.preventDefault(); corps.querySelector('.ecoute')?.click(); }
   };

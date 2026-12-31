@@ -103,9 +103,9 @@ small { font-size: 14px; }
 
 /* Le plan : hauteurs en rem, les mêmes que dans plan.js */
 .carte { position: relative; padding-bottom: 2.5rem; }
-.carte::before, .carte::after { content: ""; position: absolute; top: 4.8rem; bottom: 2.5rem; width: 8px; border-radius: 6px; background: var(--langue); }
-.carte::before { --langue: var(--mandarin); left: calc(10% - 4px); }
-.carte::after { --langue: var(--cantonais); right: calc(10% - 4px); }
+.carte::before, .carte::after { content: ""; position: absolute; top: 4.8rem; height: max(0rem, calc(var(--fin) - 4.8rem)); width: 8px; border-radius: 6px; background: var(--langue); }
+.carte::before { --fin: var(--fin-hsk); --langue: var(--mandarin); left: calc(10% - 4px); }
+.carte::after { --fin: var(--fin-hk); --langue: var(--cantonais); right: calc(10% - 4px); }
 .tete { height: 5.5rem; padding: 1.2rem 0 0; display: flex; justify-content: space-between; gap: 8px; }
 .terminus { display: flex; flex-direction: column; color: var(--langue); }
 .terminus strong { font: 600 20px/1.2 var(--titre); white-space: nowrap; }
@@ -121,6 +121,9 @@ small { font-size: 14px; }
 .arret.correspondance { width: 100%; max-width: none; min-height: 68px; justify-content: center; text-align: center; background: var(--plaque); border: 4px solid var(--encre); border-radius: 34px; padding: 6px 24px; }
 .correspondance .rond { display: none; }
 .correspondance.fini { background: var(--selection); }
+.pli { position: relative; z-index: 1; display: block; height: 3rem; margin: .5rem auto; padding: 0 18px; border: 1px solid var(--contour); border-radius: 6px; background: var(--fond); font-size: 16px; font-weight: 600; }
+.essai { display: grid; gap: 12px; padding: 16px 0 0; }
+.essai .contour { color: var(--langue); padding-inline: 10px; }
 .suite { position: absolute; bottom: .4rem; left: 0; right: 0; text-align: center; font-size: 14px; color: var(--encre-douce); }
 .tram svg { display: block; width: 100%; }
 .tram .caisse { fill: var(--langue, var(--encre)); }
@@ -133,6 +136,7 @@ small { font-size: 14px; }
 .a-reviser { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; }
 .a-reviser + .a-reviser { border-top: 1px solid var(--trait); }
 .revisions nav { padding: 12px 0; border-top: 1px solid var(--trait); }
+.revisions nav > * { flex-basis: 96px; padding-inline: 8px; }
 .a-reviser h2 { font-size: 19px; color: var(--langue); }
 .a-reviser p { font-size: 15px; }
 
@@ -208,6 +212,7 @@ small { font-size: 14px; }
 .reserve { display: flex; flex-wrap: wrap; gap: 8px; min-height: 70px; }
 .tuile { min-height: 66px; min-width: 56px; padding: 6px 12px; }
 
+.passer { display: block; width: 100%; margin-bottom: 12px; }
 .lecon .action { margin-top: 0; background: none; padding-top: 0; }
 .reponse { margin: 0 -20px; padding: 0 20px; }
 .reponse.juste, .reponse.pas-encore { padding: 14px 20px; margin-bottom: 12px; animation: monter .22s ease-out; }
@@ -261,6 +266,25 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
 .table-tons polyline, .un-ton polyline { fill: none; stroke: var(--encre); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .en-rang { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .en-rang label { gap: 8px; white-space: nowrap; }
+
+/* Le carnet : des cartes dessinées à l'encre, comme la rue */
+.d-ciel { fill: var(--ciel); } .d-mer { fill: var(--mer); } .d-creme { fill: var(--creme); } .d-sable { fill: var(--sable); } .d-brique { fill: var(--brique); } .d-menthe { fill: var(--menthe); }
+.d-bois { fill: var(--bois); } .d-laiton { fill: var(--laiton); } .d-sapin { fill: var(--sapin); } .d-loin { fill: var(--loin); } .d-plaque { fill: var(--plaque); } .d-trottoir { fill: var(--trottoir); }
+.d-encre { fill: var(--encre); }
+.dessin { display: block; width: 100%; }
+.dessin * { stroke: var(--encre); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.dessin .trait { fill: none; } .dessin .fin { fill: none; stroke-width: 1; } .dessin .epais { fill: none; stroke-width: 2.6; }
+.carnet { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.carnet > li { display: grid; }
+.carte-carnet { position: relative; display: grid; justify-items: center; align-content: start; gap: 6px; width: 100%; padding: 14px 6px 12px; text-align: center; border: 1px solid var(--trait); border-radius: 8px; background: var(--plaque); }
+.carte-carnet > span:first-child { width: min(100%, 120px); }
+.carte-carnet .fr { font-size: 15px; line-height: 1.3; padding-bottom: 52px; }
+.carte-carnet .mot .car, .carte-carnet .mot .pron { white-space: normal; }
+.carte-carnet .ecoute { position: absolute; bottom: 8px; }
+.cachee { align-content: center; border: 1px dashed var(--contour); background: none; }
+.cachee small { color: var(--encre-douce); }
+.inconnu .dessin * { fill: var(--selection); stroke: var(--selection); }
+.trouvaille { justify-self: start; padding-block: 10px; text-align: left; border-left: 8px solid var(--accent); }
 
 /* Écran court : iPhone avec les barres de Safari */
 @media (max-height: 740px) {
@@ -336,10 +360,8 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   .calque [class^="a-"] { stroke: none; }
   .a-mont { fill: var(--mont); } .a-loin { fill: var(--loin); } .a-fond { fill: var(--ciel); } .a-mer { fill: var(--mer); }
   .calque .vague { fill: none; stroke: var(--plaque); }
-  .d-ciel { fill: var(--ciel); } .d-mer { fill: var(--mer); } .d-creme { fill: var(--creme); } .d-sable { fill: var(--sable); } .d-brique { fill: var(--brique); } .d-menthe { fill: var(--menthe); }
-  .d-bois { fill: var(--bois); } .d-laiton { fill: var(--laiton); } .d-sapin { fill: var(--sapin); } .d-loin { fill: var(--loin); } .d-plaque { fill: var(--plaque); } .d-trottoir { fill: var(--trottoir); }
   .chaussee { position: absolute; inset: auto 0 0; height: var(--chaussee); border-top: 1.5px solid var(--encre); background: linear-gradient(var(--trottoir) 0 12px, var(--bitume) 12px); }
-  .voie { position: absolute; left: 0; right: 0; height: 6px; background: var(--langue); }
+  .voie { position: absolute; left: 0; height: 6px; background: var(--langue); }
   .voie.hsk, .scene .hsk { --base: var(--voie1); }
   .voie.hk, .scene .hk { --base: var(--voie2); }
   .voie { bottom: var(--base); }
@@ -433,7 +455,7 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   /* Les autres pages */
   .barre.titre { margin: 0; padding: 24px 0 0; }
   .barre.titre h1 { font-size: 34px; }
-  .page-mots .fermer, .page-tons .fermer, .page-reglages .fermer { display: none; }
+  .page-mots .fermer, .page-carnet .fermer, .page-tons .fermer, .page-reglages .fermer { display: none; }
   .detail { align-content: start; gap: 20px 48px; padding-bottom: 36px; }
   .note, .chapeau, .fiche p { max-width: 75ch; }
   .page-mots:not(.rien) { display: grid; grid-template: auto auto minmax(0, 1fr) / 340px minmax(0, 1fr); height: 100vh; padding-bottom: 0; }
@@ -458,6 +480,8 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   .page-mots .difficultes ul { display: flex; flex-wrap: wrap; gap: 0 36px; margin: 0; }
   .page-mots .ligne-titre { justify-content: flex-start; gap: 24px; }
 
+  .carnet { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 16px; }
+  .accueil .essai { padding-top: 8px; }
   .page-tons { display: grid; grid-template: auto auto auto 1fr / minmax(0, 1.4fr) minmax(280px, 1fr); }
   .page-tons .barre, .page-tons .langues { grid-column: 1 / -1; }
   .page-tons .langues { width: 460px; }

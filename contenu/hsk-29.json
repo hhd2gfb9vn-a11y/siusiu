@@ -1,0 +1,68 @@
+{
+  "id": "hsk-29",
+  "ligne": "hsk",
+  "nom": "Ce que j'en pense",
+  "lecons": [
+    ["hsk-juede", "hsk-renshi", "hsk-gaoxing", "hsk-jian4", "hsk-kanjian"],
+    ["hsk-tingjian", "hsk-shuohua", "hsk-shui4", "hsk-shi4", "hsk-hai"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-juede", "trad": "覺得", "simp": "觉得", "pron": ["jué", "de"], "fr": "trouver, penser",
+      "note": "Pour donner son avis. Avoir envie : [[hsk-xiang]].",
+      "phrases": [{"suite": ["hsk-ni", "hsk-juede", "hsk-zenmeyang", "？"], "fr": "Qu'en penses-tu ?", "regle": "[[hsk-juede]], puis l'avis, ou la question sur l'avis."}]
+    },
+    {
+      "id": "hsk-renshi", "trad": "認識", "simp": "认识", "pron": ["rèn", "shi"], "fr": "connaître (quelqu'un)",
+      "note": "Une personne ou un caractère. Une information : [[hsk-zhidao]].",
+      "proche": ["hsk-zhidao"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-renshi", "hsk-ta", "hsk-ma", "？"], "fr": "Tu le connais ?", "regle": "La personne connue se place après le verbe."}]
+    },
+    {
+      "id": "hsk-gaoxing", "trad": "高興", "simp": "高兴", "pron": ["gāo", "xìng"], "fr": "content",
+      "phrases": [{"suite": ["hsk-renshi", "hsk-ni", "hsk-hen", "hsk-gaoxing", "。"], "fr": "Enchanté de faire ta connaissance.", "aussi": [["hsk-hen", "hsk-gaoxing", "hsk-renshi", "hsk-ni"]], "regle": "Mot à mot : « connaître toi, très content ». L'ordre inverse se dit aussi."}]
+    },
+    {
+      "id": "hsk-jian4", "trad": "見", "simp": "见", "pron": ["jiàn"], "fr": "voir, rencontrer",
+      "note": "Voir quelqu'un exprès, se retrouver. Déjà vu dans [[hsk-zaijian]].",
+      "proche": ["hsk-kanjian"],
+      "phrases": [{"suite": ["hsk-mingtian", "hsk-jian4", "！"], "fr": "À demain !", "regle": "Le moment, puis [[hsk-jian4]]."}]
+    },
+    {
+      "id": "hsk-kanjian", "trad": "看見", "simp": "看见", "pron": ["kàn", "jiàn"], "fr": "voir, apercevoir",
+      "note": "[[hsk-kan]], c'est regarder ; [[hsk-kanjian]], c'est réussir à voir.",
+      "proche": ["hsk-jian4", "hsk-kan"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-kanjian", "hsk-ta", "hsk-le", "。"], "fr": "Je l'ai vu.", "eviter": ["hsk-tingjian", "hsk-kan", "hsk-jian4"], "regle": "La personne vue se place après le verbe, puis [[hsk-le]]."}]
+    },
+    {
+      "id": "hsk-tingjian", "trad": "聽見", "simp": "听见", "pron": ["tīng", "jiàn"], "fr": "entendre",
+      "note": "[[hsk-ting]], c'est écouter ; [[hsk-tingjian]], c'est réussir à entendre.",
+      "proche": ["hsk-ting"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-tingjian", "hsk-le", "hsk-ma", "？"], "fr": "Tu as entendu ?", "eviter": ["hsk-ting", "hsk-jian4", "hsk-kanjian"], "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-shuohua", "trad": "說話", "simp": "说话", "pron": ["shuō", "huà"], "fr": "parler",
+      "note": "Parler, sans dire de quoi. Pour une langue : [[hsk-shuo]].",
+      "proche": ["hsk-shuo"],
+      "phrases": [{"suite": ["hsk-qing", "hsk-buyao", "hsk-shuohua", "。"], "fr": "Ne parlez pas, s'il vous plaît.", "eviter": ["hsk-shuo"], "regle": "[[hsk-qing]], puis [[hsk-buyao]], puis le verbe : une interdiction polie."}]
+    },
+    {
+      "id": "hsk-shui4", "trad": "睡", "simp": "睡", "pron": ["shuì"], "fr": "dormir",
+      "note": "Plus court que [[hsk-shuijiao]].",
+      "proche": ["hsk-shuijiao"],
+      "phrases": [{"suite": ["hsk-haizi", "hsk-shui4", "hsk-le", "。"], "fr": "L'enfant s'est endormi.", "regle": "[[hsk-le]] à la fin : la situation a changé."}]
+    },
+    {
+      "id": "hsk-shi4", "trad": "事", "simp": "事", "pron": ["shì"], "fr": "affaire, chose à faire",
+      "note": "Une affaire, un événement. Un objet : [[hsk-dongxi]].",
+      "phrases": [{"suite": ["hsk-wo", "hsk-jintian", "hsk-you", "hsk-shi4", "。"], "fr": "J'ai quelque chose à faire aujourd'hui.", "aussi": [["hsk-jintian", "hsk-wo", "hsk-you", "hsk-shi4"]], "eviter": ["hsk-dongxi"], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-hai", "trad": "還", "simp": "还", "pron": ["hái"], "fr": "encore",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-hai", "hsk-yao", "hsk-shenme", "？"], "fr": "Que veux-tu encore ?", "regle": "[[hsk-hai]] se place devant le verbe."},
+        {"suite": ["hsk-ta", "hsk-hai", "hsk-meiyou", "hsk-lai", "。"], "fr": "Il n'est pas encore venu.", "eviter": ["hsk-qu", "hsk-dao"], "regle": "[[hsk-hai]], puis [[hsk-meiyou]], puis le verbe : « pas encore »."}
+      ]
+    }
+  ]
+}

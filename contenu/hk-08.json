@@ -1,0 +1,58 @@
+{
+  "id": "hk-08",
+  "ligne": "hk",
+  "nom": "Trouver son chemin",
+  "lecons": [
+    ["hk-hai2", "hk-nidou", "hk-godou", "hk-zo", "hk-jau6"],
+    ["hk-cinmin", "hk-haumin", "hk-haang", "hk-jyun", "hk-cisok"]
+  ],
+  "mots": [
+    {
+      "id": "hk-hai2", "trad": "喺", "simp": "喺", "pron": ["hai2"], "fr": "être à",
+      "note": "« Être » quelque part : la voix monte. [[hk-hai]], plus bas, dit ce qu'on est.",
+      "phrases": [{"suite": ["hk-nei", "hk-hai2", "hk-bindou", "？"], "fr": "Où es-tu ?", "aRelire": true, "eviter": ["hk-hai", "hk-heoi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hk-nidou", "trad": "呢度", "simp": "呢度", "pron": ["ni1", "dou6"], "fr": "ici",
+      "note": "On entend souvent li1 dou6.",
+      "phrases": [{"suite": ["hk-ngo", "hk-hai2", "hk-nidou", "。"], "fr": "Je suis ici.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La personne, puis [[hk-hai2]], puis le lieu."}]
+    },
+    {
+      "id": "hk-godou", "trad": "嗰度", "simp": "嗰度", "pron": ["go2", "dou6"], "fr": "là-bas",
+      "note": "Le contraire de [[hk-nidou]].",
+      "phrases": [{"suite": ["hk-deitit", "hk-zaam", "hk-hai2", "hk-godou", "。"], "fr": "La station de métro est là-bas.", "aRelire": true, "eviter": ["hk-hai"], "regle": "Le lieu qu'on cherche, puis [[hk-hai2]], puis l'endroit."}]
+    },
+    {
+      "id": "hk-zo", "trad": "左", "simp": "左", "pron": ["zo2"], "fr": "gauche",
+      "note": "Pour le côté gauche, on dit 左邊 (zo2 bin1).",
+      "phrases": [{"suite": ["hk-zo", "！"], "fr": "À gauche !", "aRelire": true}]
+    },
+    {
+      "id": "hk-jau6", "trad": "右", "simp": "右", "pron": ["jau6"], "fr": "droite",
+      "note": "Pour le côté droit, on dit 右邊 (jau6 bin1).",
+      "phrases": [{"suite": ["hk-zo", "、", "hk-jau6", "。"], "fr": "Gauche, droite.", "aRelire": true, "regle": "Deux contraires, dits à la suite."}]
+    },
+    {
+      "id": "hk-cinmin", "trad": "前面", "simp": "前面", "pron": ["cin4", "min6"], "fr": "devant",
+      "phrases": [{"suite": ["hk-deitit", "hk-zaam", "hk-hai2", "hk-cinmin", "。"], "fr": "La station de métro est devant.", "aRelire": true, "eviter": ["hk-hai"], "regle": "Le lieu qu'on cherche, puis [[hk-hai2]], puis l'endroit."}]
+    },
+    {
+      "id": "hk-haumin", "trad": "後面", "simp": "后面", "pron": ["hau6", "min6"], "fr": "derrière",
+      "note": "Le contraire de [[hk-cinmin]].",
+      "phrases": [{"suite": ["hk-keoi", "hk-hai2", "hk-haumin", "。"], "fr": "Il est derrière.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La personne, puis [[hk-hai2]], puis l'endroit."}]
+    },
+    {
+      "id": "hk-haang", "trad": "行", "simp": "行", "pron": ["haang4"], "fr": "marcher",
+      "phrases": [{"suite": ["hk-ngo", "hk-haang", "hk-heoi", "hk-deitit", "hk-zaam", "。"], "fr": "Je vais à la station de métro à pied.", "aRelire": true, "regle": "La façon d'y aller d'abord, puis [[hk-heoi]] et le lieu."}]
+    },
+    {
+      "id": "hk-jyun", "trad": "遠", "simp": "远", "pron": ["jyun5"], "fr": "loin",
+      "phrases": [{"suite": ["hk-deitit", "hk-zaam", "hk-m", "hk-jyun", "。"], "fr": "La station de métro n'est pas loin.", "aRelire": true, "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-jyun]]."}]
+    },
+    {
+      "id": "hk-cisok", "trad": "廁所", "simp": "厕所", "pron": ["ci3", "so2"], "fr": "toilettes",
+      "note": "Sur les portes, on lit aussi 洗手間 (sai2 sau2 gaan1).",
+      "phrases": [{"suite": ["hk-mgoi", "，", "hk-cisok", "hk-hai2", "hk-bindou", "？"], "fr": "S'il vous plaît, où sont les toilettes ?", "aRelire": true, "aussi": [["hk-cisok", "hk-hai2", "hk-bindou", "hk-mgoi"]], "eviter": ["hk-hai", "hk-heoi"], "regle": "[[hk-mgoi]] pour aborder la personne, puis la question."}]
+    }
+  ]
+}

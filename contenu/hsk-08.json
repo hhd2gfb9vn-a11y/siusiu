@@ -1,0 +1,76 @@
+{
+  "id": "hsk-08",
+  "ligne": "hsk",
+  "nom": "Combien ça coûte ?",
+  "lecons": [
+    ["hsk-mai", "hsk-vendre", "hsk-qian", "hsk-kuai", "hsk-yuan"],
+    ["hsk-duoshao", "hsk-gui", "hsk-pianyi", "hsk-yao", "hsk-buyao"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-mai", "trad": "買", "simp": "买", "pron": ["mǎi"], "fr": "acheter",
+      "note": "Attention au ton : il descend puis remonte. S'il tombe d'un coup, c'est « vendre ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-mai", "hsk-shuiguo", "。"], "fr": "Je voudrais acheter des fruits.", "regle": "[[hsk-xiang]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-vendre", "trad": "賣", "simp": "卖", "pron": ["mài"], "fr": "vendre",
+      "note": "Presque [[hsk-mai]], mais le ton tombe d'un coup. L'écriture traditionnelle ajoute 士 en haut.",
+      "phrases": [{"suite": ["hsk-nimen", "hsk-vendre", "hsk-mianbao", "hsk-ma", "？"], "fr": "Vous vendez du pain ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-qian", "trad": "錢", "simp": "钱", "pron": ["qián"], "fr": "argent",
+      "phrases": [{"suite": ["hsk-wo", "hsk-meiyou", "hsk-qian", "。"], "fr": "Je n'ai pas d'argent.", "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}]
+    },
+    {
+      "id": "hsk-kuai", "trad": "塊", "simp": "块", "pron": ["kuài"], "fr": "yuan (à l'oral)",
+      "note": "La monnaie de Chine continentale, à l'oral.",
+      "proche": ["hsk-yuan"],
+      "phrases": [{"suite": ["hsk-mianbao", "hsk-ba", "hsk-kuai", "hsk-qian", "。"], "fr": "Le pain coûte huit yuans.", "eviter": ["hsk-shi", "hsk-yuan"], "regle": "La chose, puis le prix, sans verbe « coûter ». [[hsk-qian]] peut disparaître."}]
+    },
+    {
+      "id": "hsk-yuan", "trad": "元", "simp": "元", "pron": ["yuán"], "fr": "yuan (à l'écrit)",
+      "note": "Ce qu'on lit sur les prix. À l'oral, on dit plutôt [[hsk-kuai]].",
+      "proche": ["hsk-kuai"],
+      "phrases": [{"suite": ["hsk-mianbao", "hsk-dix", "hsk-yuan", "。"], "fr": "Le pain coûte dix yuans.", "eviter": ["hsk-shi", "hsk-qian"], "regle": "La chose, puis le prix, sans verbe « coûter »."}]
+    },
+    {
+      "id": "hsk-duoshao", "trad": "多少", "simp": "多少", "pron": ["duō", "shao"], "fr": "combien",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "proche": ["hsk-ji"],
+      "phrases": [
+        {"suite": ["hsk-pingguo", "hsk-duoshao", "hsk-qian", "？"], "fr": "Combien coûtent les pommes ?", "eviter": ["hsk-shi"], "regle": "La chose d'abord, puis [[hsk-duoshao]] et [[hsk-qian]], sans verbe « coûter »."},
+        {"suite": ["hsk-duoshao", "hsk-qian", "？"], "fr": "C'est combien ?", "regle": "Mot à mot : « combien d'argent »."}
+      ]
+    },
+    {
+      "id": "hsk-gui", "trad": "貴", "simp": "贵", "pron": ["guì"], "fr": "cher",
+      "phrases": [
+        {"suite": ["hsk-zhongguo", "hsk-cai", "hsk-bu", "hsk-gui", "。"], "fr": "La cuisine chinoise n'est pas chère.", "eviter": ["hsk-shi"], "regle": "Pas de verbe « être » : [[hsk-bu]], puis [[hsk-gui]]."},
+        {"suite": ["hsk-shuiguo", "hsk-tai", "hsk-gui", "hsk-le", "！"], "fr": "Les fruits sont trop chers !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}
+      ]
+    },
+    {
+      "id": "hsk-pianyi", "trad": "便宜", "simp": "便宜", "pron": ["pián", "yi"], "fr": "bon marché",
+      "note": "Le contraire de [[hsk-gui]]. La seconde syllabe est légère.",
+      "phrases": [{"suite": ["hsk-mianbao", "hsk-hen", "hsk-pianyi", "。"], "fr": "Le pain est très bon marché.", "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-yao", "trad": "要", "simp": "要", "pron": ["yào"], "fr": "vouloir",
+      "note": "Plus direct que [[hsk-xiang]] : on a décidé.",
+      "proche": ["hsk-xiang"],
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-yao", "hsk-yi", "hsk-ge", "hsk-pingguo", "。"], "fr": "Je veux une pomme.", "regle": "[[hsk-yao]], puis le nombre, [[hsk-ge]] et la chose."},
+        {"suite": ["hsk-ni", "hsk-yao", "hsk-shenme", "？"], "fr": "Que veux-tu ?", "regle": "Le mot de question prend la place de la réponse."}
+      ]
+    },
+    {
+      "id": "hsk-buyao", "trad": "不要", "simp": "不要", "pron": ["bú", "yào"], "fr": "ne pas vouloir",
+      "note": "Devant un verbe, il sert aussi à dire « ne fais pas ça ».",
+      "proche": ["hsk-bu"],
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-buyao", "hsk-niunai", "。"], "fr": "Je ne veux pas de lait.", "regle": "[[hsk-buyao]] se place devant la chose."},
+        {"suite": ["hsk-buyao", "hsk-mai", "，", "hsk-tai", "hsk-gui", "hsk-le", "！"], "fr": "N'achète pas, c'est trop cher !", "regle": "Devant un verbe, sans personne, [[hsk-buyao]] interdit."}
+      ]
+    }
+  ]
+}

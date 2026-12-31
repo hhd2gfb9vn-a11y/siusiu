@@ -13,6 +13,7 @@ const phrasesLongues = (contenu, mots) => mots.flatMap((m) =>
 function selonSons(contenu, q, sons, vus, hasard) {
   if (!QUESTIONS_ECOUTE.has(q.type) || sons.has(q.son)) return q;
   if (q.type === 'reconstruire') return ex.ordre(contenu, q.mot, q.n, vus, hasard);
+  if (q.forme === 'sens') return ex.lire(contenu, q.mot, vus, hasard);
   if (q.type === 'ecouter' && !q.forme) return ex.lire(contenu, q.mot, vus, hasard, 'mot');
   return null;
 }
@@ -40,7 +41,7 @@ export function creerLecon(contenu, arretId, numero, { sons, hasard }) {
     ex.lire(contenu, a, vus, hasard), ex.ecouter(contenu, b, vus, hasard),
     voir(c), ex.lire(contenu, c, vus, hasard),
     voir(d), ex.ecouter(contenu, d, vus, hasard),
-    voir(e), ex.lire(contenu, e, vus, hasard, 'mot'),
+    ...(e ? [voir(e), ex.lire(contenu, e, vus, hasard, 'mot')] : []), // la toute dernière leçon n'a que quatre mots
     ex.paires(contenu, mots, hasard),
     ...tons.map((m) => ex.trouverTon(contenu, m, hasard)),
     ex.completer(contenu, prise(0).mot, prise(0).n, trou(prise(0)), vus, hasard),
@@ -114,7 +115,10 @@ export function repondre(s, contenu, reponse, hasard) {
   }
   const juste = ex.estJuste(q, reponse);
   const explication = ex.expliquer(contenu, q, reponse);
-  if (juste) s.reussies++;
+  if (s.test) { // test de départ : rien ne revient, le tram avance à chaque réponse
+    s.reussies++;
+    if (!juste) { s.erreurs++; s.rates.add(q.mot); }
+  } else if (juste) s.reussies++;
   else {
     s.erreurs++;
     ex.motsRates(q, reponse).forEach((m) => s.rates.add(m));

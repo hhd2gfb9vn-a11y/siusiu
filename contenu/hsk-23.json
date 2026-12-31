@@ -1,0 +1,63 @@
+{
+  "id": "hsk-23",
+  "ligne": "hsk",
+  "nom": "En ville",
+  "lecons": [
+    ["hsk-dian4", "hsk-shangdian", "hsk-chaoshi", "hsk-shudian", "hsk-fandian"],
+    ["hsk-dianyingyuan", "hsk-dongxi", "hsk-xin", "hsk-duo", "hsk-shao"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-dian4", "trad": "店", "simp": "店", "pron": ["diàn"], "fr": "boutique",
+      "proche": ["hsk-shangdian"],
+      "phrases": [{"suite": ["hsk-zhe", "hsk-jia", "hsk-dian4", "hsk-hen", "hsk-hao", "。"], "fr": "Cette boutique est très bien.", "eviter": ["hsk-ge", "hsk-haokan", "hsk-haowaner"], "regle": "[[hsk-zhe]], puis le compteur, puis la chose. Pour une boutique, le compteur est [[hsk-jia]]."}]
+    },
+    {
+      "id": "hsk-shangdian", "trad": "商店", "simp": "商店", "pron": ["shāng", "diàn"], "fr": "magasin",
+      "proche": ["hsk-dian4"],
+      "phrases": [{"suite": ["hsk-shangdian", "hsk-li", "hsk-you", "hsk-shui", "hsk-ma", "？"], "fr": "Il y a de l'eau au magasin ?", "eviter": ["hsk-zai", "hsk-zheli", "hsk-nali4"], "regle": "Le lieu vient en premier, puis [[hsk-you]], puis la chose. [[hsk-li]] suit le lieu."}]
+    },
+    {
+      "id": "hsk-chaoshi", "trad": "超市", "simp": "超市", "pron": ["chāo", "shì"], "fr": "supermarché",
+      "phrases": [{"suite": ["hsk-wo", "hsk-qu", "hsk-chaoshi", "hsk-mai", "hsk-niunai", "。"], "fr": "Je vais au supermarché acheter du lait.", "eviter": ["hsk-lai", "hsk-dao"], "regle": "D'abord le lieu où l'on va, puis ce qu'on y fait."}]
+    },
+    {
+      "id": "hsk-shudian", "trad": "書店", "simp": "书店", "pron": ["shū", "diàn"], "fr": "librairie",
+      "phrases": [{"suite": ["hsk-xuexiao", "hsk-li", "hsk-you", "hsk-shudian", "。"], "fr": "Il y a une librairie dans l'école.", "eviter": ["hsk-zai", "hsk-yixie", "hsk-xie", "hsk-shu", "hsk-dian4"], "regle": "Le lieu vient en premier, puis [[hsk-you]], puis la chose. [[hsk-li]] suit le lieu."}]
+    },
+    {
+      "id": "hsk-fandian", "trad": "飯店", "simp": "饭店", "pron": ["fàn", "diàn"], "fr": "restaurant, hôtel",
+      "note": "Restaurant le plus souvent ; les grands hôtels portent aussi ce nom.",
+      "phrases": [{"suite": ["hsk-women", "hsk-qu", "hsk-fandian", "hsk-chi", "hsk-ba-fin", "！"], "fr": "Allons manger au restaurant !", "eviter": ["hsk-lai", "hsk-dao"], "regle": "D'abord le lieu où l'on va, puis ce qu'on y fait. [[hsk-ba-fin]] propose."}]
+    },
+    {
+      "id": "hsk-dianyingyuan", "trad": "電影院", "simp": "电影院", "pron": ["diàn", "yǐng", "yuàn"], "fr": "cinéma",
+      "note": "Le lieu. Mot à mot : « cour des images électriques ».",
+      "phrases": [{"suite": ["hsk-ni", "hsk-xiang", "hsk-qu", "hsk-dianyingyuan", "hsk-ma", "？"], "fr": "Tu veux aller au cinéma ?", "eviter": ["hsk-lai", "hsk-dao"], "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."}]
+    },
+    {
+      "id": "hsk-dongxi", "trad": "東西", "simp": "东西", "pron": ["dōng", "xi"], "fr": "chose",
+      "note": "Mot à mot : « est, ouest ». La seconde syllabe est légère.",
+      "phrases": [
+        {"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-dongxi", "？"], "fr": "C'est quoi, cette chose ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."},
+        {"suite": ["hsk-wo", "hsk-qu", "hsk-mai", "hsk-dongxi", "。"], "fr": "Je vais faire des courses.", "eviter": ["hsk-lai", "hsk-yixie", "hsk-xie"], "regle": "Mot à mot : « je vais acheter des choses »."}
+      ]
+    },
+    {
+      "id": "hsk-xin", "trad": "新", "simp": "新", "pron": ["xīn"], "fr": "nouveau",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-wo", "hsk-de", "hsk-xin", "hsk-shu", "。"], "fr": "Voici mon nouveau livre.", "regle": "[[hsk-xin]] se place devant la chose."}]
+    },
+    {
+      "id": "hsk-duo", "trad": "多", "simp": "多", "pron": ["duō"], "fr": "beaucoup",
+      "phrases": [
+        {"suite": ["hsk-ren", "hsk-tai", "hsk-duo", "hsk-le", "！"], "fr": "Il y a trop de monde !", "regle": "Mot à mot : « les gens sont trop nombreux »."},
+        {"suite": ["hsk-ta", "hsk-you", "hsk-hen", "hsk-duo", "hsk-shu", "。"], "fr": "Il a beaucoup de livres.", "eviter": ["hsk-ben"], "regle": "[[hsk-hen]] et [[hsk-duo]], puis la chose, sans compteur."}
+      ]
+    },
+    {
+      "id": "hsk-shao", "trad": "少", "simp": "少", "pron": ["shǎo"], "fr": "peu",
+      "note": "Le contraire de [[hsk-duo]]. Les deux ensemble donnent [[hsk-duoshao]], « combien ».",
+      "phrases": [{"suite": ["hsk-ren", "hsk-hen", "hsk-shao", "。"], "fr": "Il y a très peu de monde.", "regle": "Mot à mot : « les gens sont peu nombreux »."}]
+    }
+  ]
+}

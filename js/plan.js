@@ -46,14 +46,26 @@ const etatArret = (faites, total) => (faites === total ? 'Terminé' : total === 
 const TETE = 5.5;
 const ARRET = 7;
 const CORRESPONDANCE = 7;
+const PLI = 4;
+const AVANT = 1, APRES = 4; // arrêts gardés autour du chemin en cours, quand le plan est replié
+const deplie = { haut: false, bas: false };
 const dernieres = {}; // où était chaque tram la dernière fois, pour le voir avancer
 
-function placesDesTrams(contenu, etat, rangees) {
+/** Le bout du plan à montrer : tout ce qui est en cours sur les lignes, correspondance comprise, avec quelques arrêts autour. */
+export function bouts(contenu, etat, rangees) {
+  const aFaire = (id) => id && leconsFaites(etat, contenu.arrets.get(id)) < contenu.arrets.get(id).lecons.length;
+  const rangs = [rangees.findIndex((r) => aFaire(r.correspondance)), ...contenu.plan.lignes.map((l, cote) => rangees.findIndex((r) => aFaire(r.arrets?.[cote])))].filter((i) => i >= 0);
+  if (!rangs.length) return [0, rangees.length];
+  const [a, b] = [Math.max(0, Math.min(...rangs) - AVANT), Math.min(rangees.length, Math.max(...rangs) + 1 + APRES)];
+  return [a < 2 ? 0 : a, rangees.length - b < 2 ? rangees.length : b]; // replier un seul arrêt ne gagne rien
+}
+
+function placesDesTrams(contenu, etat, rangees, debut, fin) {
   const places = {};
   contenu.plan.lignes.forEach((l, cote) => {
-    let y = TETE;
-    let place = TETE + 0.1; // sous le titre de la ligne
-    for (const r of rangees) {
+    let y = TETE + (debut ? PLI : 0);
+    let place = debut ? null : TETE + 0.1; // sous le titre de la ligne, ou caché avec les arrêts repliés
+    for (const r of rangees.slice(debut, fin)) {
       const milieu = y + (r.arrets ? ARRET : CORRESPONDANCE) / 2;
       const id = r.arrets?.[cote];
       if (id) {
@@ -69,7 +81,7 @@ function placesDesTrams(contenu, etat, rangees) {
   return places;
 }
 
-export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, tons, large, aff, exercer }) {
+export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, carnet, tons, tester, redessiner, large, aff, exercer }) {
   const aujourdhui = jour();
   const suite = prochaine(contenu, etat);
   const lignes = contenu.plan.lignes.map((l) => {
@@ -86,10 +98,23 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
     return h('button', { class: `arret ${classe} ${faites === a.lecons.length ? 'fini' : ''}`, onclick: () => ouvrirArret(a) },
       h('span', { class: 'rond' }), h('span', { class: 'plaque' }, h('strong', {}, a.nom), h('small', {}, etatArret(faites, a.lecons.length))));
   };
-  const places = placesDesTrams(contenu, etat, rangees);
-  const trams = contenu.plan.lignes.map((l) => h('span', { class: `tram ${l.id}`, style: `top:${dernieres[l.id] ?? places[l.id]}rem`, html: TRAM }));
-  requestAnimationFrame(() => requestAnimationFrame(() => trams.forEach((t, i) => { t.style.top = `${places[contenu.plan.lignes[i].id]}rem`; })));
+  const [de, a] = bouts(contenu, etat, rangees);
+  const [debut, fin] = [deplie.haut ? 0 : de, deplie.bas ? rangees.length : a];
+  const places = placesDesTrams(contenu, etat, rangees, debut, fin);
+  const trams = contenu.plan.lignes.filter((l) => places[l.id] != null).map((l) => h('span', { class: `tram ${l.id}`, style: `top:${dernieres[l.id] ?? places[l.id]}rem`, html: TRAM }));
+  requestAnimationFrame(() => requestAnimationFrame(() => trams.forEach((t) => { t.style.top = `${places[t.classList[1]]}rem`; })));
   Object.assign(dernieres, places);
+  /** Longueur de chaque ligne : elle s'arrête à son terminus. */
+  const bout = (cote) => {
+    const dernier = rangees.findLastIndex((r) => r.arrets?.[cote]);
+    if (dernier < debut) return 0;
+    const y = rangees.slice(debut, Math.min(dernier, fin)).reduce((s, r) => s + (r.arrets ? ARRET : CORRESPONDANCE), TETE + (debut ? PLI : 0));
+    return dernier < fin ? y + ARRET / 2 : y + (fin < rangees.length ? PLI : 0);
+  };
+  const pli = (texte, cle) => h('button', { class: 'pli', onclick: () => { deplie[cle] = true; redessiner(); if (cle === 'haut') requestAnimationFrame(() => requestAnimationFrame(() => scrollTo(0, 0))); } }, texte);
+  const nouveau = !Object.keys(etat.lecons).length && !garde;
+  const essai = () => h('section', { class: 'essai' }, h('p', {}, 'Tu connais déjà un peu de chinois ? Un petit test trouve ton premier arrêt.'),
+    h('div', { class: 'deux' }, contenu.plan.lignes.map((l) => h('button', { class: `contour ${l.id}`, onclick: () => tester(l.id) }, `Test de ${l.langue}`))));
 
   const revision = (l) => {
     if (!l.appris.length) return null;
@@ -131,18 +156,20 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
     h('header', { class: 'girouette' },
       h('div', { class: 'enseigne' }, h('h1', {}, 'Siu Siu'), h('span', { lang: 'yue-Hant-HK' }, '少少')),
       h('button', { class: 'reglages', onclick: reglages }, 'Réglages'),
-      h('p', { class: 'defile cible' }, h('span', { class: 'etiquette' }, suite ? 'Prochain arrêt' : 'Terminus'),
-        h('span', { class: 'destination' }, suite ? suite.arret.nom : 'Tout est fait'))),
+      h('p', { class: 'defile cible' }, h('span', { class: 'etiquette' }, garde ? 'Leçon interrompue' : suite ? 'Prochain arrêt' : 'Terminus'),
+        h('span', { class: 'destination' }, garde ? contenu.arrets.get(garde.arret).nom : suite ? suite.arret.nom : 'Tout est fait'))),
     avis,
     habitude,
-    h('div', { class: 'carte' },
+    nouveau && essai(),
+    h('div', { class: 'carte', style: `--fin-hsk:${bout(0)}rem;--fin-hk:${bout(1)}rem` },
       h('div', { class: 'tete' }, contenu.plan.lignes.map((l) => h('p', { class: `terminus ${l.id}` }, h('strong', {}, l.nom), h('span', {}, l.langue)))),
-      rangees.map((r) => (r.arrets
+      debut > 0 && pli('Voir le début du plan', 'haut'),
+      rangees.slice(debut, fin).map((r) => (r.arrets
         ? h('div', { class: 'rangee' }, r.arrets.map((id, i) => arretBouton(id, `${contenu.plan.lignes[i].id} ${id && id === devant ? 'vise' : ''}`)))
         : h('div', { class: 'rangee' }, arretBouton(r.correspondance, `correspondance ${r.correspondance === devant ? 'vise' : ''}`)))),
-      trams, h('p', { class: 'suite' }, 'Arrêts suivants en construction')),
+      fin < rangees.length ? pli('Voir la suite du plan', 'bas') : h('p', { class: 'suite' }, 'Terminus'), trams),
     lignes.some((l) => l.appris.length) && h('div', { class: 'revisions' }, lignes.map(revision),
-      h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: tons }, 'Tons'))),
+      h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: carnet }, 'Carnet'), h('button', { class: 'contour', onclick: tons }, 'Tons'))),
     h('footer', { class: 'action' }, action()));
 
   /** Grand écran : la rue sur toute la largeur, puis trois colonnes. */
@@ -176,7 +203,7 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
         h('section', { class: 'cible etape' }, h('p', { class: 'etiquette' }, etiquette), h('h2', { class: 'destination' }, titre),
           liste.length > 0 && h('p', { class: 'apercu-mots' }, liste.slice(0, 5).map((id) => aff.mot(id))),
           h('footer', { class: 'action' }, action(), (garde || due) && suite && suite.arret !== cible && h('button', { class: 'contour', onclick: () => lancer(suite.arret, suite.n) }, 'Leçon suivante'))),
-        h('section', {}, h('h2', {}, 'À réviser'), lignes.some((l) => l.appris.length) ? lignes.map(revision) : h('p', { class: 'note' }, 'Les mots de tes leçons reviendront ici : demain, puis de moins en moins souvent.')),
+        h('section', {}, h('h2', {}, 'À réviser'), lignes.some((l) => l.appris.length) ? lignes.map(revision) : nouveau ? essai() : h('p', { class: 'note' }, 'Les mots de tes leçons reviendront ici : demain, puis de moins en moins souvent.')),
         h('section', { class: 'difficultes' }, h('h2', {}, 'Mes difficultés'),
           durs.length ? [h('ul', {}, durs.slice(0, 3).map((d) => h('li', {}, aff.mot(d.mot, { classe: 'en-ligne' }), ...(d.avec.length ? [' confondu avec ', aff.mot(d.avec[0], { classe: 'en-ligne' })] : [' à revoir'])))),
             h('button', { class: 'contour', onclick: () => exercer(durs[0].ligne) }, `S'exercer en ${LANGUES[durs[0].ligne]}`)]

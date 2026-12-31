@@ -1,0 +1,59 @@
+{
+  "id": "hsk-28",
+  "ligne": "hsk",
+  "nom": "Quel temps fait-il ?",
+  "lecons": [
+    ["hsk-tianqi", "hsk-yu", "hsk-xiayu", "hsk-xue2", "hsk-yifu"],
+    ["hsk-chuan", "hsk-piaoliang", "hsk-mao", "hsk-gou", "hsk-zhi"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-tianqi", "trad": "天氣", "simp": "天气", "pron": ["tiān", "qì"], "fr": "temps, météo",
+      "note": "Seulement la météo. Le temps qui passe : [[hsk-shijian]].",
+      "phrases": [{"suite": ["hsk-jintian", "hsk-tianqi", "hsk-zenmeyang", "？"], "fr": "Quel temps fait-il aujourd'hui ?", "regle": "[[hsk-zenmeyang]] vient à la fin. Pas de verbe « être »."}]
+    },
+    {
+      "id": "hsk-yu", "trad": "雨", "simp": "雨", "pron": ["yǔ"], "fr": "pluie",
+      "note": "Le dessin des gouttes qui tombent.",
+      "phrases": [{"suite": ["hsk-yu", "hsk-hen", "hsk-da", "。"], "fr": "Il pleut très fort.", "regle": "Mot à mot : « la pluie est très grande »."}]
+    },
+    {
+      "id": "hsk-xiayu", "trad": "下雨", "simp": "下雨", "pron": ["xià", "yǔ"], "espace": 1, "fr": "pleuvoir",
+      "note": "Mot à mot : « descendre pluie ».",
+      "phrases": [{"suite": ["hsk-mingtian", "hsk-hui4", "hsk-xiayu", "hsk-ma", "？"], "fr": "Il va pleuvoir demain ?", "eviter": ["hsk-xia", "hsk-yu"], "regle": "[[hsk-hui4]] parle aussi de ce qui va arriver."}]
+    },
+    {
+      "id": "hsk-xue2", "trad": "雪", "simp": "雪", "pron": ["xuě"], "fr": "neige",
+      "phrases": [{"suite": ["hsk-xia", "hsk-xue2", "hsk-le", "！"], "fr": "Il neige !", "regle": "[[hsk-xia]], « descendre », puis [[hsk-xue2]]. [[hsk-le]] à la fin : la situation a changé."}]
+    },
+    {
+      "id": "hsk-yifu", "trad": "衣服", "simp": "衣服", "pron": ["yī", "fu"], "fr": "vêtement",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-jian", "hsk-yifu", "hsk-hen", "hsk-gui", "。"], "fr": "Ce vêtement est très cher.", "eviter": ["hsk-ge", "hsk-ben"], "regle": "[[hsk-zhe]], puis le compteur [[hsk-jian]], puis la chose."}]
+    },
+    {
+      "id": "hsk-chuan", "trad": "穿", "simp": "穿", "pron": ["chuān"], "fr": "porter (un vêtement)",
+      "phrases": [{"suite": ["hsk-jintian", "hsk-ni", "hsk-chuan", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu portes aujourd'hui ?", "aussi": [["hsk-ni", "hsk-jintian", "hsk-chuan", "hsk-shenme"]], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-piaoliang", "trad": "漂亮", "simp": "漂亮", "pron": ["piào", "liang"], "fr": "joli",
+      "note": "La seconde syllabe est légère : elle n'a pas de ton.",
+      "proche": ["hsk-haokan"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-de", "hsk-yifu", "hsk-zhen", "hsk-piaoliang", "！"], "fr": "Tes vêtements sont vraiment jolis !", "eviter": ["hsk-tai"], "regle": "[[hsk-zhen]] se place devant la qualité. Pas de verbe « être »."}]
+    },
+    {
+      "id": "hsk-mao", "trad": "貓", "simp": "猫", "pron": ["māo"], "fr": "chat",
+      "note": "Le mot ressemble au cri du chat.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-jia", "hsk-you", "hsk-mao", "hsk-ma", "？"], "fr": "Il y a un chat chez toi ?", "regle": "Le lieu vient en premier, puis [[hsk-you]], puis l'animal."}]
+    },
+    {
+      "id": "hsk-gou", "trad": "狗", "simp": "狗", "pron": ["gǒu"], "fr": "chien",
+      "phrases": [{"suite": ["hsk-ta", "hsk-de", "hsk-gou", "hsk-hen", "hsk-da", "。"], "fr": "Son chien est très grand.", "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-zhi", "trad": "隻", "simp": "只", "pron": ["zhī"], "fr": "(compteur des animaux)",
+      "note": "Pour la plupart des animaux. En simplifié, 只 sert aussi à écrire zhǐ, « seulement ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-san", "hsk-zhi", "hsk-mao", "。"], "fr": "J'ai trois chats.", "eviter": ["hsk-ge", "hsk-kou", "hsk-ben", "hsk-jian"], "regle": "Le nombre, puis [[hsk-zhi]], puis l'animal."}]
+    }
+  ]
+}

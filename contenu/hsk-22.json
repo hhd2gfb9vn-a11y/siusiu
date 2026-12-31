@@ -1,0 +1,73 @@
+{
+  "id": "hsk-22",
+  "ligne": "hsk",
+  "nom": "En route",
+  "lecons": [
+    ["hsk-che", "hsk-huoche", "hsk-feiji", "hsk-chuzuche", "hsk-kaiche"],
+    ["hsk-kai", "hsk-zuo2", "hsk-keyi", "hsk-neng", "hsk-zhidao"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-che", "trad": "車", "simp": "车", "pron": ["chē"], "fr": "voiture, véhicule",
+      "phrases": [
+        {"suite": ["hsk-zhe", "hsk-shi", "hsk-shei", "hsk-de", "hsk-che", "？"], "fr": "C'est la voiture de qui ?", "regle": "[[hsk-shei]] et [[hsk-de]] : « de qui », devant la chose."},
+        {"suite": ["hsk-wo", "hsk-meiyou", "hsk-che", "。"], "fr": "Je n'ai pas de voiture.", "regle": "[[hsk-meiyou]] prend la place de [[hsk-you]]."}
+      ]
+    },
+    {
+      "id": "hsk-huoche", "trad": "火車", "simp": "火车", "pron": ["huǒ", "chē"], "fr": "train",
+      "note": "Mot à mot : « véhicule à feu ».",
+      "phrases": [{"suite": ["hsk-huoche", "hsk-ji", "hsk-dian", "hsk-dao", "？"], "fr": "À quelle heure arrive le train ?", "eviter": ["hsk-lai"], "regle": "L'heure se place avant le verbe, même dans une question."}]
+    },
+    {
+      "id": "hsk-feiji", "trad": "飛機", "simp": "飞机", "pron": ["fēi", "jī"], "fr": "avion",
+      "note": "Mot à mot : « machine qui vole ».",
+      "phrases": [{"suite": ["hsk-feiji", "hsk-tai", "hsk-gui", "hsk-le", "！"], "fr": "L'avion est trop cher !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}]
+    },
+    {
+      "id": "hsk-chuzuche", "trad": "出租車", "simp": "出租车", "pron": ["chū", "zū", "chē"], "fr": "taxi",
+      "note": "Mot à mot : « véhicule à louer ».",
+      "phrases": [{"suite": ["hsk-chuzuche", "hsk-zai", "hsk-naer4", "。"], "fr": "Le taxi est là-bas.", "eviter": ["hsk-shi", "hsk-che"], "regle": "La chose, puis [[hsk-zai]], puis le lieu."}]
+    },
+    {
+      "id": "hsk-kaiche", "trad": "開車", "simp": "开车", "pron": ["kāi", "chē"], "fr": "conduire",
+      "proche": ["hsk-kai"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-bu", "hsk-hui4", "hsk-kaiche", "。"], "fr": "Je ne sais pas conduire.", "eviter": ["hsk-kai", "hsk-che"], "regle": "[[hsk-bu]] devant [[hsk-hui4]], puis l'autre verbe."}]
+    },
+    {
+      "id": "hsk-kai", "trad": "開", "simp": "开", "pron": ["kāi"], "fr": "ouvrir, conduire",
+      "note": "Aussi pour allumer un appareil, ou ouvrir une porte.",
+      "proche": ["hsk-kaiche"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-kai", "hsk-shenme", "hsk-che", "？"], "fr": "Quelle voiture conduit-il ?", "eviter": ["hsk-kaiche"], "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."}]
+    },
+    {
+      "id": "hsk-zuo2", "trad": "坐", "simp": "坐", "pron": ["zuò"], "fr": "s'asseoir, prendre (un transport)",
+      "note": "Même son que [[hsk-zuo]], autre écriture : deux personnes, 人, sur la terre, 土.",
+      "phrases": [
+        {"suite": ["hsk-qing", "hsk-zuo2", "！"], "fr": "Asseyez-vous, je vous en prie !", "regle": "[[hsk-qing]] se place devant le verbe."},
+        {"suite": ["hsk-wo", "hsk-zuo2", "hsk-huoche", "hsk-qu", "。"], "fr": "J'y vais en train.", "eviter": ["hsk-lai"], "regle": "La façon d'y aller d'abord, puis [[hsk-qu]]."}
+      ]
+    },
+    {
+      "id": "hsk-keyi", "trad": "可以", "simp": "可以", "pron": ["kě", "yǐ"], "fr": "pouvoir (permission)",
+      "note": "Demander ou donner la permission. À l'oreille : ké yǐ.",
+      "sansTon": true,
+      "proche": ["hsk-neng", "hsk-hui4"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-keyi", "hsk-kan", "hsk-yixia", "hsk-ma", "？"], "fr": "Je peux regarder un instant ?", "regle": "[[hsk-keyi]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-neng", "trad": "能", "simp": "能", "pron": ["néng"], "fr": "pouvoir (capacité)",
+      "note": "La situation le permet. Pour ce qu'on a appris : [[hsk-hui4]].",
+      "proche": ["hsk-keyi", "hsk-hui4"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-mingtian", "hsk-neng", "hsk-lai", "hsk-ma", "？"], "fr": "Tu peux venir demain ?", "aussi": [["hsk-mingtian", "hsk-ni", "hsk-neng", "hsk-lai", "hsk-ma"]], "eviter": ["hsk-qu"], "regle": "[[hsk-neng]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-zhidao", "trad": "知道", "simp": "知道", "pron": ["zhī", "dào"], "fr": "savoir",
+      "note": "Savoir une information. Connaître une personne se dit autrement.",
+      "phrases": [
+        {"suite": ["hsk-wo", "hsk-bu", "hsk-zhidao", "。"], "fr": "Je ne sais pas.", "regle": "[[hsk-bu]] se place devant le verbe."},
+        {"suite": ["hsk-ni", "hsk-zhidao", "hsk-ta", "hsk-shi", "hsk-shei", "hsk-ma", "？"], "fr": "Tu sais qui il est ?", "eviter": ["hsk-renshi"], "regle": "La petite question garde son ordre, et [[hsk-ma]] vient à la fin."}
+      ]
+    }
+  ]
+}

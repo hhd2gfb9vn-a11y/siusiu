@@ -8,7 +8,7 @@ import { jour } from './revision.js';
 import { motsDeLigne } from './plan.js';
 
 /** Deux boutons, une langue. */
-function choixLangue(ligne, changer) {
+export function choixLangue(ligne, changer) {
   return h('div', { class: 'langues', role: 'group', 'aria-label': 'Langue' }, ['hsk', 'hk'].map((l) =>
     h('button', { class: l, 'aria-pressed': String(l === ligne), onclick: () => changer(l) }, LANGUES[l][0].toUpperCase() + LANGUES[l].slice(1))));
 }

@@ -1,7 +1,7 @@
 {
   "lignes": [
-    {"id": "hsk", "nom": "HSK", "langue": "mandarin", "arrets": ["hsk-01", "hsk-02", "hsk-03", "hsk-04", "hsk-05", "hsk-06"]},
-    {"id": "hk", "nom": "Hong Kong", "langue": "cantonais", "arrets": ["hk-01", "hk-02", "hk-03", "hk-04"]}
+    {"id": "hsk", "nom": "HSK", "langue": "mandarin", "arrets": ["hsk-01", "hsk-02", "hsk-03", "hsk-04", "hsk-05", "hsk-06", "hsk-07", "hsk-08", "hsk-09", "hsk-10", "hsk-11", "hsk-12", "hsk-13", "hsk-14", "hsk-15", "hsk-16", "hsk-17", "hsk-18", "hsk-19", "hsk-20", "hsk-21", "hsk-22", "hsk-23", "hsk-24", "hsk-25", "hsk-26", "hsk-27", "hsk-28", "hsk-29", "hsk-30"], "jamaisEnTrop": ["hsk-de", "hsk-hen", "hsk-le", "hsk-ne", "hsk-ba-fin", "hsk-men", "hsk-dou", "hsk-yixia", "hsk-zhe", "hsk-na", "hsk-nin"]},
+    {"id": "hk", "nom": "Hong Kong", "langue": "cantonais", "arrets": ["hk-01", "hk-02", "hk-03", "hk-04", "hk-05", "hk-06", "hk-07", "hk-08", "hk-09", "hk-10", "hk-11", "hk-12"]}
   ],
   "correspondances": ["corr-01"],
   "noms": [

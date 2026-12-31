@@ -1,0 +1,69 @@
+{
+  "id": "hsk-17",
+  "ligne": "hsk",
+  "nom": "Parler chinois",
+  "lecons": [
+    ["hsk-shuo", "hsk-hanyu", "hsk-zhongwen", "hsk-hanzi", "hsk-zi"],
+    ["hsk-hui4", "hsk-ting", "hsk-kan", "hsk-wen", "hsk-wenti"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-shuo", "trad": "說", "simp": "说", "pron": ["shuō"], "fr": "parler, dire",
+      "phrases": [{"suite": ["hsk-ni", "hsk-shuo", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu dis ?", "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-hanyu", "trad": "漢語", "simp": "汉语", "pron": ["Hàn", "yǔ"], "fr": "langue chinoise",
+      "note": "Le mot des cours et des examens, comme le HSK.",
+      "proche": ["hsk-zhongwen"],
+      "phrases": [{"suite": ["hsk-women", "hsk-xuexi", "hsk-hanyu", "。"], "fr": "Nous étudions le chinois.", "regle": "Même ordre qu'en français."}]
+    },
+    {
+      "id": "hsk-zhongwen", "trad": "中文", "simp": "中文", "pron": ["Zhōng", "wén"], "fr": "le chinois",
+      "note": "Le mot de tous les jours, pour la langue parlée et écrite.",
+      "proche": ["hsk-hanyu"],
+      "phrases": [{"suite": ["hsk-laoshi", "hsk-shuo", "hsk-zhongwen", "。"], "fr": "Le professeur parle chinois.", "regle": "Même ordre qu'en français."}]
+    },
+    {
+      "id": "hsk-hanzi", "trad": "漢字", "simp": "汉字", "pron": ["Hàn", "zì"], "fr": "caractère chinois",
+      "proche": ["hsk-zi"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-xihuan", "hsk-xie3", "hsk-hanzi", "。"], "fr": "J'aime écrire des caractères chinois.", "regle": "[[hsk-xihuan]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-zi", "trad": "字", "simp": "字", "pron": ["zì"], "fr": "caractère, mot écrit",
+      "note": "Déjà vu dans [[hsk-mingzi]], où il est léger.",
+      "proche": ["hsk-hanzi"],
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-zi", "？"], "fr": "C'est quel caractère ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."}]
+    },
+    {
+      "id": "hsk-hui4", "trad": "會", "simp": "会", "pron": ["huì"], "fr": "savoir faire",
+      "note": "Pour ce qu'on a appris : une langue, la cuisine.",
+      "proche": ["hsk-neng", "hsk-keyi"],
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-hui4", "hsk-shuo", "hsk-zhongwen", "hsk-ma", "？"], "fr": "Tu sais parler chinois ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place. [[hsk-hui4]] se place devant l'autre verbe."},
+        {"suite": ["hsk-wo", "hsk-hui4", "hsk-xie3", "hsk-zhege", "hsk-zi", "。"], "fr": "Je sais écrire ce caractère.", "eviter": ["hsk-ge"], "regle": "[[hsk-hui4]] se place devant l'autre verbe."}
+      ]
+    },
+    {
+      "id": "hsk-ting", "trad": "聽", "simp": "听", "pron": ["tīng"], "fr": "écouter",
+      "phrases": [{"suite": ["hsk-ni", "hsk-ting", "！"], "fr": "Écoute !", "regle": "La personne, puis le verbe : c'est un ordre gentil."}]
+    },
+    {
+      "id": "hsk-kan", "trad": "看", "simp": "看", "pron": ["kàn"], "fr": "regarder, lire",
+      "note": "Pour un livre lu en silence, un film, un paysage.",
+      "proche": ["hsk-du"],
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-kan", "hsk-shenme", "hsk-shu", "？"], "fr": "Quel livre lis-tu ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."},
+        {"suite": ["hsk-wo", "hsk-zai", "hsk-kan", "hsk-shu", "。"], "fr": "Je suis en train de lire.", "regle": "[[hsk-zai]] devant un verbe : l'action est en cours."}
+      ]
+    },
+    {
+      "id": "hsk-wen", "trad": "問", "simp": "问", "pron": ["wèn"], "fr": "demander",
+      "note": "Poser une question. Déjà vu dans [[hsk-qingwen]].",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-wen", "hsk-laoshi", "。"], "fr": "Je voudrais demander au professeur.", "regle": "[[hsk-wen]], puis la personne, sans mot pour « à »."}]
+    },
+    {
+      "id": "hsk-wenti", "trad": "問題", "simp": "问题", "pron": ["wèn", "tí"], "fr": "question, problème",
+      "phrases": [{"suite": ["hsk-wo", "hsk-you", "hsk-yi", "hsk-ge", "hsk-wenti", "。"], "fr": "J'ai une question.", "regle": "Le nombre, puis [[hsk-ge]], puis la chose."}]
+    }
+  ]
+}

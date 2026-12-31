@@ -1,0 +1,56 @@
+{
+  "id": "hk-12",
+  "ligne": "hk",
+  "nom": "En cas de problème",
+  "lecons": [
+    ["hk-bong", "hk-gaumeng", "hk-jisang", "hk-jijyun", "hk-gingcaat"],
+    ["hk-beng", "hk-tung", "hk-joek", "hk-siusam", "hk-dinwaa"]
+  ],
+  "mots": [
+    {
+      "id": "hk-bong", "trad": "幫", "simp": "帮", "pron": ["bong1"], "fr": "aider",
+      "phrases": [{"suite": ["hk-mgoi", "hk-bong", "hk-ngo", "！"], "fr": "Aidez-moi, s'il vous plaît !", "aRelire": true, "aussi": [["hk-bong", "hk-ngo", "hk-mgoi"]], "regle": "[[hk-bong]], puis la personne. On peut dire [[hk-mgoi]] avant ou après."}]
+    },
+    {
+      "id": "hk-gaumeng", "trad": "救命", "simp": "救命", "pron": ["gau3", "meng6"], "fr": "au secours",
+      "note": "Mot à mot : « sauver la vie ». Seulement en cas de danger.",
+      "phrases": [{"suite": ["hk-gaumeng", "！"], "fr": "Au secours !", "aRelire": true}]
+    },
+    {
+      "id": "hk-jisang", "trad": "醫生", "simp": "医生", "pron": ["ji1", "sang1"], "fr": "médecin",
+      "phrases": [{"suite": ["hk-bindou", "hk-jau", "hk-jisang", "？"], "fr": "Où y a-t-il un médecin ?", "aRelire": true, "regle": "[[hk-bindou]] vient en premier, puis [[hk-jau]] et la personne."}]
+    },
+    {
+      "id": "hk-jijyun", "trad": "醫院", "simp": "医院", "pron": ["ji1", "jyun2"], "fr": "hôpital",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-heoi", "hk-jijyun", "。"], "fr": "Je dois aller à l'hôpital.", "aRelire": true, "regle": "[[hk-jiu]] veut dire « vouloir », mais aussi « devoir »."}]
+    },
+    {
+      "id": "hk-gingcaat", "trad": "警察", "simp": "警察", "pron": ["ging2", "caat3"], "fr": "police, policier",
+      "note": "À Hong Kong, le numéro d'urgence est le 999.",
+      "phrases": [{"suite": ["hk-mgoi", "，", "hk-giu", "hk-gingcaat", "！"], "fr": "Appelez la police, s'il vous plaît !", "aRelire": true, "aussi": [["hk-giu", "hk-gingcaat", "hk-mgoi"]], "regle": "[[hk-giu]] veut aussi dire « appeler quelqu'un »."}]
+    },
+    {
+      "id": "hk-beng", "trad": "病", "simp": "病", "pron": ["beng6"], "fr": "malade",
+      "note": "Pour « je suis tombé malade » : 病咗 (beng6 zo2).",
+      "phrases": [{"suite": ["hk-ngo", "hk-gamjat", "hk-beng", "，", "hk-m", "hk-heoi", "hk-soengtong", "。"], "fr": "Je suis malade aujourd'hui, je ne vais pas en cours.", "aRelire": true, "aussi": [["hk-gamjat", "hk-ngo", "hk-beng", "hk-m", "hk-heoi", "hk-soengtong"]], "regle": "La raison d'abord, puis la conséquence, sans mot pour « donc »."}]
+    },
+    {
+      "id": "hk-tung", "trad": "痛", "simp": "痛", "pron": ["tung3"], "fr": "avoir mal",
+      "phrases": [{"suite": ["hk-nidou", "hk-tung", "。"], "fr": "J'ai mal ici.", "aRelire": true, "regle": "L'endroit d'abord, puis [[hk-tung]]. Montre du doigt."}]
+    },
+    {
+      "id": "hk-joek", "trad": "藥", "simp": "药", "pron": ["joek6"], "fr": "médicament",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-maai", "hk-joek", "。"], "fr": "Je veux acheter des médicaments.", "aRelire": true, "regle": "[[hk-jiu]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hk-siusam", "trad": "小心", "simp": "小心", "pron": ["siu2", "sam1"], "fr": "attention",
+      "note": "Mot à mot : « petit cœur ». Tu l'entendras dans le métro.",
+      "phrases": [{"suite": ["hk-siusam", "hk-baasi", "！"], "fr": "Attention au bus !", "aRelire": true, "regle": "[[hk-siusam]], puis le danger, sans mot pour « à »."}]
+    },
+    {
+      "id": "hk-dinwaa", "trad": "電話", "simp": "电话", "pron": ["din6", "waa2"], "fr": "téléphone",
+      "note": "Le téléphone portable : 手機 (sau2 gei1).",
+      "phrases": [{"suite": ["hk-ngo", "hk-mou", "hk-dinwaa", "。"], "fr": "Je n'ai pas de téléphone.", "aRelire": true, "regle": "[[hk-mou]] prend la place de [[hk-jau]]."}]
+    }
+  ]
+}

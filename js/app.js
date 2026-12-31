@@ -6,9 +6,12 @@ import { creerMenu, grand } from './cadre.js';
 import { afficherPlan, leconsFaites, motsDe, motsDeLigne, prochaine } from './plan.js';
 import { afficherLecon } from './vue-lecon.js';
 import { afficherMots, afficherTons } from './vue-mots.js';
+import { afficherCarnet } from './vue-carnet.js';
+import { dansLeCarnet } from './carnet.js';
 import { afficherReglages } from './vue-reglages.js';
 import * as L from './lecon.js';
 import * as D from './difficultes.js';
+import * as T from './depart.js';
 import * as sauvegarde from './sauvegarde.js';
 import * as sons from './sons.js';
 import * as habitude from './habitude.js';
@@ -50,7 +53,7 @@ function geste() {
 
 // ---- Écrans simples
 
-const majMenu = creerMenu(document.getElementById('menu'), { accueil: () => plan(), mots: () => mots(), tons: () => tons(), reglages: () => reglages() });
+const majMenu = creerMenu(document.getElementById('menu'), { accueil: () => plan(), mots: () => mots(), carnet: () => carnet(), tons: () => tons(), reglages: () => reglages() });
 grand.addEventListener('change', () => affiche?.());
 
 function ecran(titre, contenuEcran, redessiner = null, entree = '') {
@@ -76,7 +79,7 @@ function leconGardee() {
 function plan() {
   const avis = stockageRefuse && h('p', { class: 'avis' }, 'Ce navigateur refuse de garder ta progression. Exporte-la dans les réglages avant de fermer.');
   ecran('', afficherPlan({
-    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, tons, large: grand.matches, aff: affichage(), exercer: difficultes,
+    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, carnet, tons, tester, redessiner: plan, large: grand.matches, aff: affichage(), exercer: difficultes,
   }), plan, 'accueil');
 }
 
@@ -100,6 +103,12 @@ function motLigne(id, { rate = false, detail = '' } = {}) {
 function mots(ligne = 'hsk') {
   if (typeof ligne !== 'string') ligne = motsDeLigne(contenu, 'hsk').some((i) => etat.mots[i]) ? 'hsk' : 'hk';
   ecran('Mes mots', afficherMots({ contenu, etat, aff: affichage(), ligne, changer: mots, entete: entete('Mes mots'), motLigne, exercer: () => difficultes(ligne), large: grand.matches, ecouter }), () => mots(ligne), 'mots');
+}
+
+/** S'ouvre sur la langue où il y a le plus de cartes à voir : le cantonais, sauf si seul le mandarin a commencé. */
+function carnet(ligne) {
+  if (typeof ligne !== 'string') ligne = Object.keys(etat.mots).some((m) => dansLeCarnet(m) && m.startsWith('hk-')) || !Object.keys(etat.mots).some(dansLeCarnet) ? 'hk' : 'hsk';
+  ecran('Carnet', afficherCarnet({ contenu, etat, aff: affichage(), ligne, changer: carnet, entete: entete('Carnet'), ecouter, ouvrirArret }), () => carnet(ligne), 'carnet');
 }
 
 function tons(ligne = 'hsk') {
@@ -142,7 +151,8 @@ function ouvrirArret(arret) {
   ecran(arret.nom, h('div', { class: `ecran detail page-arret ${correspondance ? 'seule' : ''}` },
     entete(arret.nom, arret.ligne),
     h('p', { class: 'chapeau' }, correspondance ? 'Mandarin et cantonais, côte à côte.' : `Arrêt de ${LANGUES[arret.ligne]}, ${arret.lecons.flat().length} mots.`),
-    !avant.every(finis) && h('p', { class: 'avis' }, `Plus facile après ${avant.length > 1 ? 'les arrêts précédents' : "l'arrêt précédent"}, mais tu peux essayer maintenant.`),
+    !avant.every(finis) && h('div', { class: 'avis' }, h('p', {}, `Plus facile après ${avant.length > 1 ? 'les arrêts précédents' : "l'arrêt précédent"}, mais tu peux essayer maintenant.`),
+      !correspondance && h('button', { class: 'contour', onclick: () => tester(arret.ligne) }, 'Je les connais déjà : faire le test')),
     arret.lecons.map((motsLecon, i) => {
       const faite = etat.lecons[sauvegarde.cleLecon(arret.id, i)];
       const nom = correspondance ? 'La leçon' : `Leçon ${i + 1}`;
@@ -171,7 +181,7 @@ function jouer({ session, titre, avis, depart = plan, avantEtape, apresReponse, 
     racine, contenu, aff: affichage(), etat, session, hasard, titre, avis, avantEtape, surGeste: geste,
     quitter() { garder(); depart(); },
     surReponse(q, reponse, juste) {
-      D.retenir(etat, contenu, q, reponse);
+      if (!session.test) D.retenir(etat, contenu, q, reponse);
       apresReponse?.(q, juste);
       garder();
     },
@@ -188,10 +198,11 @@ function lancerSession(arret, numero, session) {
     session, titre: arret.nom, avis: 'Tu pourras la reprendre à cet endroit.',
     avantEtape: () => sauvegarde.garderLecon(stockage, L.suspendre(session, arret.id, numero)),
     finir(ticket) {
+      const nouvelles = motsDe(arret, numero).filter((m) => dansLeCarnet(m) && !etat.mots[m]);
       sauvegarde.garderLecon(stockage, null);
       sauvegarde.finirLecon(etat, arret.id, numero, arret.lecons[numero], session.rates);
       garder();
-      arrivee({ etiquette: 'Arrivée', nom: arret.nom, arret, session, ticket, mots: motsDe(arret, numero), suite: true });
+      arrivee({ etiquette: 'Arrivée', nom: arret.nom, arret, session, ticket, mots: motsDe(arret, numero), nouvelles, suite: true });
     },
   });
 }
@@ -241,7 +252,42 @@ function exercerTons(ligne) {
   });
 }
 
-function arrivee({ etiquette, nom, arret, session, ticket, mots: liste, suite: avecSuite, tons: deTons, retour }) {
+/** Test de départ : il s'arrête au premier arrêt mal connu. Rien n'est sauté sans l'accord de la personne. */
+function tester(ligne) {
+  const options = { sons: sons.disponibles(), hasard };
+  const session = T.creerTest(contenu, etat, ligne, options);
+  if (!session) { plan(); return; }
+  const resultat = () => { garder(); if (session.reussies) bilanDuTest(ligne, session); else plan(); };
+  jouer({
+    session, titre: 'Test de départ', avis: 'Tu verras ton résultat jusqu\'ici.', depart: resultat,
+    apresReponse(q, juste) {
+      T.suivre(session, contenu, juste, options);
+      sons.charger(sonsDe(session.etapes.slice(session.i + 1)));
+    },
+    finir: resultat,
+  });
+}
+
+function bilanDuTest(ligne, session) {
+  const { reussis } = session.test;
+  const n = reussis.length;
+  const id = T.premierArret(session);
+  const arret = id && contenu.arrets.get(id);
+  const rates = [...session.rates];
+  const s = n > 1 ? 's' : '';
+  ecran('Test de départ', h('div', { class: 'ecran detail arrivee' },
+    h('header', { class: 'girouette' }, h('p', { class: 'defile' }, h('span', { class: 'etiquette' }, 'Test de départ'),
+      h('span', { class: 'destination' }, arret ? `Commence à « ${arret.nom} »` : `Toute la ligne de ${LANGUES[ligne]}`))),
+    h('h1', { class: 'chapeau', tabindex: -1 }, n ? `Tu connais déjà ${n} arrêt${s} : ${reussis.map((a) => `« ${contenu.arrets.get(a).nom} »`).join(', ')}.` : 'Cet arrêt est le bon pour commencer.'),
+    n > 0 && h('p', { class: 'note' }, `Si tu commences là, ${n > 1 ? 'ces arrêts seront notés comme faits' : 'cet arrêt sera noté comme fait'}. Leurs mots reviendront en révision, ${T.MOTS_PAR_JOUR} par jour, pour vérifier.`),
+    rates.length > 0 && h('section', {}, h('h2', {}, 'Mots à revoir'), h('ul', { class: 'mots' }, rates.map((m) => motLigne(m)))),
+    h('footer', { class: 'action deux' }, n > 0
+      ? [h('button', { class: 'contour', onclick: plan }, 'Ne rien sauter'), h('button', { class: 'principal', onclick: () => { T.sauter(etat, contenu, session); garder(); if (arret) lancer(arret, arret.lecons.findIndex((_, i) => !etat.lecons[sauvegarde.cleLecon(id, i)])); else plan(); } }, arret ? 'Commencer là' : 'Tout noter comme fait')]
+      : [h('button', { class: 'contour', onclick: plan }, 'Voir le plan'), h('button', { class: 'principal', onclick: () => ouvrirArret(arret) }, "Ouvrir l'arrêt")])));
+  racine.querySelector('.chapeau').focus({ preventScroll: true });
+}
+
+function arrivee({ etiquette, nom, arret, session, ticket, mots: liste, nouvelles = [], suite: avecSuite, tons: deTons, retour }) {
   const suite = avecSuite && prochaine(contenu, etat);
   const n = liste.filter((id) => session.rates.has(id)).length;
   const bilan = deTons
@@ -253,6 +299,7 @@ function arrivee({ etiquette, nom, arret, session, ticket, mots: liste, suite: a
     h('header', { class: 'girouette' }, h('p', { class: 'defile' }, h('span', { class: 'etiquette' }, etiquette), h('span', { class: 'destination' }, nom))),
     ticket && h('p', { class: 'ticket' }, h('strong', {}, 'Ticket du jour'), h('span', {}, `${serie > 1 ? `${serie} d'affilée` : 'Le premier de ta série'}, ${faites} min sur ${etat.reglages.objectif}`)),
     h('h1', { class: 'chapeau', tabindex: -1 }, bilan),
+    nouvelles.length > 0 && h('button', { class: 'contour trouvaille', onclick: () => carnet(contenu.unites.get(nouvelles[0]).ligne) }, `Dans ton carnet : ${nouvelles.map((id) => contenu.unites.get(id).fr).join(', ')}`),
     h('ul', { class: 'mots' }, liste.map((id) => motLigne(id, { rate: session.rates.has(id) }))),
     h('footer', { class: 'action deux' }, h('button', { class: 'contour', onclick: plan }, 'Voir le plan'),
       suite ? h('button', { class: 'principal', onclick: () => lancer(suite.arret, suite.n) }, suite.arret === arret ? `Leçon ${suite.n + 1}` : 'Arrêt suivant')

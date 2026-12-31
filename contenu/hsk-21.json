@@ -1,0 +1,69 @@
+{
+  "id": "hsk-21",
+  "ligne": "hsk",
+  "nom": "Pardon et merci",
+  "lecons": [
+    ["hsk-duibuqi", "hsk-meiguanxi", "hsk-bukeqi", "hsk-qing", "hsk-nin"],
+    ["hsk-dui", "hsk-ba-fin", "hsk-wei", "hsk-zai2", "hsk-yixia"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-duibuqi", "trad": "對不起", "simp": "对不起", "pron": ["duì", "bu", "qǐ"], "fr": "pardon",
+      "note": "Pour s'excuser. Avant une question, on dit [[hsk-qingwen]].",
+      "phrases": [{"suite": ["hsk-duibuqi", "，", "hsk-wo", "hsk-lai", "hsk-wan", "hsk-le", "。"], "fr": "Pardon, je suis en retard.", "eviter": ["hsk-dao"], "regle": "Mot à mot : « je viens tard », avec [[hsk-le]] à la fin."}]
+    },
+    {
+      "id": "hsk-meiguanxi", "trad": "沒關係", "simp": "没关系", "pron": ["méi", "guān", "xi"], "espace": 1, "fr": "ce n'est pas grave",
+      "note": "La réponse à [[hsk-duibuqi]].",
+      "proche": ["hsk-meishi"],
+      "phrases": [{"suite": ["hsk-meiguanxi", "，", "hsk-wo", "hsk-you", "hsk-shijian", "。"], "fr": "Ce n'est pas grave, j'ai le temps.", "eviter": ["hsk-meishi"], "regle": "[[hsk-meiguanxi]] d'abord, puis l'explication."}]
+    },
+    {
+      "id": "hsk-bukeqi", "trad": "不客氣", "simp": "不客气", "pron": ["bú", "kè", "qi"], "espace": 1, "fr": "de rien",
+      "note": "La réponse à [[hsk-xiexie]]. Mot à mot : « pas de politesses ».",
+      "phrases": [{"suite": ["hsk-bukeqi", "！"], "fr": "De rien !"}]
+    },
+    {
+      "id": "hsk-qing", "trad": "請", "simp": "请", "pron": ["qǐng"], "fr": "s'il te plaît, inviter",
+      "note": "Rend une demande polie. Aussi « inviter quelqu'un », et payer pour lui.",
+      "proche": ["hsk-qingwen"],
+      "phrases": [{"suite": ["hsk-qing", "hsk-boire", "hsk-cha", "。"], "fr": "Prenez du thé, je vous en prie.", "regle": "[[hsk-qing]] se place devant le verbe, jamais à la fin."}]
+    },
+    {
+      "id": "hsk-nin", "trad": "您", "simp": "您", "pron": ["nín"], "fr": "vous (poli)",
+      "note": "Pour une seule personne, avec respect. [[hsk-ni]] avec un cœur, 心, en dessous.",
+      "proche": ["hsk-ni", "hsk-nimen"],
+      "phrases": [
+        {"suite": ["hsk-nin", "hsk-xiang", "hsk-boire", "hsk-shenme", "？"], "fr": "Que voulez-vous boire ?", "eviter": ["hsk-nimen"], "regle": "Le mot de question prend la place de la réponse."},
+        {"suite": ["hsk-nin", "hsk-hao", "！"], "fr": "Bonjour ! (avec respect)", "eviter": ["hsk-nihao", "hsk-nimen"], "regle": "[[hsk-nin]], puis [[hsk-hao]]."}
+      ]
+    },
+    {
+      "id": "hsk-dui", "trad": "對", "simp": "对", "pron": ["duì"], "fr": "juste, exact",
+      "phrases": [{"suite": ["hsk-dui", "，", "hsk-wo", "hsk-shi", "hsk-xuesheng", "。"], "fr": "C'est exact, je suis étudiant.", "eviter": ["hsk-shi4"], "regle": "[[hsk-dui]] confirme d'abord, puis la phrase entière."}]
+    },
+    {
+      "id": "hsk-ba-fin", "trad": "吧", "simp": "吧", "pron": ["ba"], "fr": "(proposition, supposition)",
+      "note": "Syllabe légère, sans ton. Adoucit la phrase.",
+      "phrases": [
+        {"suite": ["hsk-women", "hsk-hui", "hsk-jia", "hsk-ba-fin", "！"], "fr": "Rentrons à la maison !", "eviter": ["hsk-qu", "hsk-lai", "hsk-dao", "hsk-zai"], "regle": "[[hsk-ba-fin]] vient à la fin : la phrase devient une proposition."},
+        {"suite": ["hsk-ni", "hsk-shi", "hsk-xuesheng", "hsk-ba-fin", "？"], "fr": "Tu es étudiant, je suppose ?", "eviter": ["hsk-ma"], "regle": "[[hsk-ba-fin]] vient à la fin : on croit savoir, et on vérifie."}
+      ]
+    },
+    {
+      "id": "hsk-wei", "trad": "喂", "simp": "喂", "pron": ["wèi"], "fr": "allô",
+      "note": "Au téléphone, beaucoup de gens le font monter : wéi.",
+      "phrases": [{"suite": ["hsk-wei", "，", "hsk-nihao", "！"], "fr": "Allô, bonjour !", "regle": "[[hsk-wei]] d'abord, puis la salutation."}]
+    },
+    {
+      "id": "hsk-zai2", "trad": "再", "simp": "再", "pron": ["zài"], "fr": "de nouveau",
+      "note": "Même son que [[hsk-zai]], autre écriture. Déjà vu dans [[hsk-zaijian]].",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-zai2", "hsk-chi", "hsk-yi", "hsk-ge", "。"], "fr": "J'en voudrais encore un. (à manger)", "regle": "[[hsk-zai2]] se place devant le verbe."}]
+    },
+    {
+      "id": "hsk-yixia", "trad": "一下", "simp": "一下", "pron": ["yí", "xià"], "fr": "un instant, un peu",
+      "note": "Adoucit un verbe : l'action est courte.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-kan", "hsk-yixia", "。"], "fr": "Je regarde un instant.", "regle": "[[hsk-yixia]] se place juste après le verbe."}]
+    }
+  ]
+}

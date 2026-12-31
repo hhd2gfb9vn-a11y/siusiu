@@ -1,0 +1,72 @@
+{
+  "id": "hsk-14",
+  "ligne": "hsk",
+  "nom": "On y va",
+  "lecons": [
+    ["hsk-qu", "hsk-lai", "hsk-hui", "hsk-dao", "hsk-zhu"],
+    ["hsk-shang", "hsk-xia", "hsk-qian2", "hsk-hou", "hsk-waibian"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-qu", "trad": "去", "simp": "去", "pron": ["qù"], "fr": "aller",
+      "note": "S'éloigner de là où on est. Pour s'approcher : 來 (lái).",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-qu", "hsk-naer", "？"], "fr": "Où vas-tu ?", "regle": "Le mot de question prend la place de la réponse."},
+        {"suite": ["hsk-wo", "hsk-xiang", "hsk-qu", "hsk-zhongguo", "。"], "fr": "Je voudrais aller en Chine.", "regle": "[[hsk-qu]], puis le lieu, sans mot pour « en » ou « à »."}
+      ]
+    },
+    {
+      "id": "hsk-lai", "trad": "來", "simp": "来", "pron": ["lái"], "fr": "venir",
+      "note": "Le contraire de [[hsk-qu]].",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-lai", "hsk-ma", "？"], "fr": "Tu viens ?", "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place."},
+        {"suite": ["hsk-ta", "hsk-mingtian", "hsk-lai", "。"], "fr": "Il vient demain.", "aussi": [["hsk-mingtian", "hsk-ta", "hsk-lai"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}
+      ]
+    },
+    {
+      "id": "hsk-hui", "trad": "回", "simp": "回", "pron": ["huí"], "fr": "revenir, rentrer",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-ji", "hsk-dian", "hsk-hui", "hsk-jia", "？"], "fr": "Tu rentres à quelle heure ?", "eviter": ["hsk-qu", "hsk-lai", "hsk-dao", "hsk-zai"], "regle": "L'heure se place avant le verbe. « Rentrer » se dit [[hsk-hui]] [[hsk-jia]], « rentrer maison »."},
+        {"suite": ["hsk-wo", "hsk-hui", "hsk-jia", "。"], "fr": "Je rentre à la maison.", "eviter": ["hsk-zai"], "regle": "[[hsk-hui]], puis le lieu, sans mot pour « à »."}
+      ]
+    },
+    {
+      "id": "hsk-dao", "trad": "到", "simp": "到", "pron": ["dào"], "fr": "arriver",
+      "phrases": [
+        {"suite": ["hsk-women", "hsk-dao", "hsk-le", "！"], "fr": "On est arrivés !", "regle": "[[hsk-le]] à la fin : la situation a changé."},
+        {"suite": ["hsk-ta", "hsk-jiu", "hsk-dian", "hsk-dao", "。"], "fr": "Il arrive à neuf heures.", "eviter": ["hsk-lai"], "regle": "L'heure se place avant le verbe."}
+      ]
+    },
+    {
+      "id": "hsk-zhu", "trad": "住", "simp": "住", "pron": ["zhù"], "fr": "habiter",
+      "note": "Souvent suivi de [[hsk-zai]] et du lieu.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-zhu", "hsk-zai", "hsk-naer", "？"], "fr": "Où habites-tu ?", "aussi": [["hsk-ni", "hsk-zai", "hsk-naer", "hsk-zhu"]], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-shang", "trad": "上", "simp": "上", "pron": ["shàng"], "fr": "sur, monter",
+      "note": "Après un nom, il veut dire « sur ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-shang", "hsk-qu", "。"], "fr": "Je monte.", "regle": "[[hsk-shang]], puis [[hsk-qu]] : monter en s'éloignant de celui qui écoute."}]
+    },
+    {
+      "id": "hsk-xia", "trad": "下", "simp": "下", "pron": ["xià"], "fr": "sous, descendre",
+      "note": "Le contraire de [[hsk-shang]]. Après un nom, il veut dire « sous ».",
+      "phrases": [{"suite": ["hsk-ni", "hsk-xia", "hsk-lai", "hsk-ma", "？"], "fr": "Tu descends ?", "regle": "[[hsk-xia]], puis [[hsk-lai]] : descendre en venant vers moi."}]
+    },
+    {
+      "id": "hsk-qian2", "trad": "前", "simp": "前", "pron": ["qián"], "fr": "devant, avant",
+      "note": "Pour le temps comme pour le lieu.",
+      "phrases": [{"suite": ["hsk-liang", "hsk-tian", "hsk-qian2", "hsk-ta", "hsk-lai", "hsk-le", "。"], "fr": "Il est venu il y a deux jours.", "aussi": [["hsk-ta", "hsk-liang", "hsk-tian", "hsk-qian2", "hsk-lai", "hsk-le"]], "regle": "La durée, puis [[hsk-qian2]] : « deux jours avant »."}]
+    },
+    {
+      "id": "hsk-hou", "trad": "後", "simp": "后", "pron": ["hòu"], "fr": "derrière, après",
+      "note": "Le contraire de [[hsk-qian2]].",
+      "phrases": [{"suite": ["hsk-san", "hsk-tian", "hsk-hou", "hsk-wo", "hsk-hui", "hsk-jia", "。"], "fr": "Dans trois jours, je rentre à la maison.", "aussi": [["hsk-wo", "hsk-san", "hsk-tian", "hsk-hou", "hsk-hui", "hsk-jia"]], "eviter": ["hsk-qu", "hsk-lai", "hsk-dao", "hsk-zai"], "regle": "La durée, puis [[hsk-hou]] : « trois jours après »."}]
+    },
+    {
+      "id": "hsk-waibian", "trad": "外邊", "simp": "外边", "pron": ["wài", "bian"], "fr": "dehors",
+      "note": "Plus courant que [[hsk-wai]] tout seul.",
+      "proche": ["hsk-wai"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-zai", "hsk-waibian", "。"], "fr": "Il est dehors.", "eviter": ["hsk-shi"], "regle": "La personne ou la chose, puis [[hsk-zai]], puis le lieu."}]
+    }
+  ]
+}

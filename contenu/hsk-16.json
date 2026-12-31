@@ -1,0 +1,63 @@
+{
+  "id": "hsk-16",
+  "ligne": "hsk",
+  "nom": "À l'école",
+  "lecons": [
+    ["hsk-xue", "hsk-xuexi", "hsk-xuexiao", "hsk-shangke", "hsk-xiake"],
+    ["hsk-ke", "hsk-tongxue", "hsk-shu", "hsk-du", "hsk-xie3"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-xue", "trad": "學", "simp": "学", "pron": ["xué"], "fr": "apprendre",
+      "proche": ["hsk-xuexi"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-xiang", "hsk-xue", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu veux apprendre ?", "regle": "Le mot de question prend la place de la réponse. [[hsk-xiang]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-xuexi", "trad": "學習", "simp": "学习", "pron": ["xué", "xí"], "fr": "étudier",
+      "note": "Plus soutenu que [[hsk-xue]].",
+      "proche": ["hsk-xue"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-xihuan", "hsk-xuexi", "。"], "fr": "Il aime étudier.", "regle": "[[hsk-xihuan]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-xuexiao", "trad": "學校", "simp": "学校", "pron": ["xué", "xiào"], "fr": "école",
+      "note": "Tous les niveaux, de l'école à l'université.",
+      "phrases": [{"suite": ["hsk-nimen", "hsk-xuexiao", "hsk-zai", "hsk-nali", "？"], "fr": "Où est votre école ?", "eviter": ["hsk-shi", "hsk-quel", "hsk-li"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-shangke", "trad": "上課", "simp": "上课", "pron": ["shàng", "kè"], "fr": "aller en cours",
+      "note": "Pour l'élève comme pour le professeur.",
+      "phrases": [{"suite": ["hsk-women", "hsk-jiu", "hsk-dian", "hsk-shangke", "。"], "fr": "Nous avons cours à neuf heures.", "regle": "L'heure se place avant le verbe."}]
+    },
+    {
+      "id": "hsk-xiake", "trad": "下課", "simp": "下课", "pron": ["xià", "kè"], "fr": "finir le cours",
+      "note": "Le contraire de [[hsk-shangke]].",
+      "phrases": [{"suite": ["hsk-ni", "hsk-ji", "hsk-dian", "hsk-xiake", "？"], "fr": "À quelle heure finissent tes cours ?", "regle": "L'heure se place avant le verbe, même dans une question."}]
+    },
+    {
+      "id": "hsk-ke", "trad": "課", "simp": "课", "pron": ["kè"], "fr": "cours, leçon",
+      "phrases": [{"suite": ["hsk-jintian", "hsk-meiyou", "hsk-ke", "。"], "fr": "Il n'y a pas cours aujourd'hui.", "regle": "Le moment d'abord, puis [[hsk-meiyou]] et la chose."}]
+    },
+    {
+      "id": "hsk-tongxue", "trad": "同學", "simp": "同学", "pron": ["tóng", "xué"], "fr": "camarade de classe",
+      "note": "Mot à mot : « même étude ».",
+      "phrases": [{"suite": ["hsk-ta", "hsk-shi", "hsk-wo", "hsk-tongxue", "。"], "fr": "C'est mon camarade de classe.", "regle": "[[hsk-wo]] puis la personne, sans [[hsk-de]], comme pour la famille."}]
+    },
+    {
+      "id": "hsk-shu", "trad": "書", "simp": "书", "pron": ["shū"], "fr": "livre",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-ben", "hsk-shu", "hsk-duoshao", "hsk-qian", "？"], "fr": "Combien coûte ce livre ?", "eviter": ["hsk-shi", "hsk-ge", "hsk-jian"], "regle": "[[hsk-zhe]], puis le compteur [[hsk-ben]], puis la chose."}]
+    },
+    {
+      "id": "hsk-du", "trad": "讀", "simp": "读", "pron": ["dú"], "fr": "lire à voix haute",
+      "note": "À voix haute, ou pour étudier un texte.",
+      "proche": ["hsk-kan"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-du", "hsk-zhe", "hsk-ben", "hsk-shu", "。"], "fr": "Je lis ce livre.", "eviter": ["hsk-ge", "hsk-jian"], "regle": "Le verbe, puis [[hsk-zhe]], le compteur et la chose."}]
+    },
+    {
+      "id": "hsk-xie3", "trad": "寫", "simp": "写", "pron": ["xiě"], "fr": "écrire",
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-xie3", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu écris ?", "regle": "Le mot de question prend la place de la réponse."},
+        {"suite": ["hsk-ta", "hsk-xie3", "hsk-le", "hsk-yi", "hsk-ben", "hsk-shu", "。"], "fr": "Il a écrit un livre.", "eviter": ["hsk-ge", "hsk-jian"], "regle": "[[hsk-le]] se place juste après le verbe quand l'action est faite."}
+      ]
+    }
+  ]
+}

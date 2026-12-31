@@ -1,0 +1,73 @@
+{
+  "id": "hsk-20",
+  "ligne": "hsk",
+  "nom": "Ça ne va pas",
+  "lecons": [
+    ["hsk-bing", "hsk-shengbing", "hsk-kanbing", "hsk-zenme", "hsk-zenmeyang"],
+    ["hsk-xiuxi", "hsk-youdianer", "hsk-leng", "hsk-re", "hsk-meishi"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-bing", "trad": "病", "simp": "病", "pron": ["bìng"], "fr": "maladie",
+      "proche": ["hsk-shengbing"],
+      "phrases": [
+        {"suite": ["hsk-zhe", "hsk-shi", "hsk-shenme", "hsk-bing", "？"], "fr": "C'est quelle maladie ?", "regle": "[[hsk-shenme]] se place devant le mot qu'il précise."},
+        {"suite": ["hsk-wo", "hsk-bing", "hsk-le", "。"], "fr": "Je suis tombé malade.", "regle": "[[hsk-le]] à la fin : la situation a changé."}
+      ]
+    },
+    {
+      "id": "hsk-shengbing", "trad": "生病", "simp": "生病", "pron": ["shēng", "bìng"], "fr": "tomber malade",
+      "proche": ["hsk-bing"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-meimei", "hsk-shengbing", "hsk-le", "。"], "fr": "Ma petite sœur est tombée malade.", "regle": "[[hsk-le]] à la fin : la situation a changé."}]
+    },
+    {
+      "id": "hsk-kanbing", "trad": "看病", "simp": "看病", "pron": ["kàn", "bìng"], "fr": "voir un médecin",
+      "note": "En Chine, on consulte le plus souvent à l'hôpital.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-xiang", "hsk-qu", "hsk-yiyuan", "hsk-kanbing", "。"], "fr": "Je voudrais aller voir un médecin à l'hôpital.", "eviter": ["hsk-lai"], "regle": "D'abord le lieu où l'on va, puis ce qu'on y fait."}]
+    },
+    {
+      "id": "hsk-zenme", "trad": "怎麼", "simp": "怎么", "pron": ["zěn", "me"], "fr": "comment",
+      "note": "Pour demander la façon de faire.",
+      "proche": ["hsk-zenmeyang"],
+      "phrases": [
+        {"suite": ["hsk-ni", "hsk-zenme", "hsk-qu", "？"], "fr": "Comment y vas-tu ?", "eviter": ["hsk-lai"], "regle": "[[hsk-zenme]] se place devant le verbe."},
+        {"suite": ["hsk-zhege", "hsk-zi", "hsk-zenme", "hsk-xie3", "？"], "fr": "Comment s'écrit ce caractère ?", "eviter": ["hsk-ge"], "regle": "[[hsk-zenme]] se place devant le verbe."}
+      ]
+    },
+    {
+      "id": "hsk-zenmeyang", "trad": "怎麼樣", "simp": "怎么样", "pron": ["zěn", "me", "yàng"], "fr": "comment est-ce ?",
+      "note": "Pour demander un avis.",
+      "proche": ["hsk-zenme"],
+      "phrases": [{"suite": ["hsk-zhongguo", "hsk-cai", "hsk-zenmeyang", "？"], "fr": "Comment est la cuisine chinoise ?", "regle": "[[hsk-zenmeyang]] vient à la fin. Pas de verbe « être »."}]
+    },
+    {
+      "id": "hsk-xiuxi", "trad": "休息", "simp": "休息", "pron": ["xiū", "xi"], "fr": "se reposer",
+      "phrases": [{"suite": ["hsk-women", "hsk-xiuxi", "hsk-dix", "hsk-fenzhong", "。"], "fr": "Nous nous reposons dix minutes.", "eviter": ["hsk-ge"], "regle": "La durée se place après le verbe, à l'inverse de l'heure."}]
+    },
+    {
+      "id": "hsk-youdianer", "trad": "有點兒", "simp": "有点儿", "pron": ["yǒu", "diǎn", "r"], "fr": "un peu (trop)",
+      "note": "Pour quelque chose qui gêne : un peu cher, un peu froid.",
+      "sansTon": true,
+      "proche": ["hsk-hen"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-youdianer", "hsk-mang", "。"], "fr": "Je suis un peu occupé.", "regle": "[[hsk-youdianer]] se place devant la qualité, sans [[hsk-hen]]."}]
+    },
+    {
+      "id": "hsk-leng", "trad": "冷", "simp": "冷", "pron": ["lěng"], "fr": "froid",
+      "phrases": [
+        {"suite": ["hsk-jintian", "hsk-hen", "hsk-leng", "。"], "fr": "Il fait très froid aujourd'hui.", "regle": "Pas de mot pour « il fait » : le jour, puis [[hsk-hen]], puis la qualité."},
+        {"suite": ["hsk-ni", "hsk-leng", "hsk-ma", "？"], "fr": "Tu as froid ?", "eviter": ["hsk-you"], "regle": "Pas de verbe « avoir » : la personne, puis [[hsk-leng]]."}
+      ]
+    },
+    {
+      "id": "hsk-re", "trad": "熱", "simp": "热", "pron": ["rè"], "fr": "chaud",
+      "note": "Le contraire de [[hsk-leng]].",
+      "phrases": [{"suite": ["hsk-zuotian", "hsk-tai", "hsk-re", "hsk-le", "！"], "fr": "Il faisait trop chaud hier !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin. Le verbe ne change pas, même pour hier."}]
+    },
+    {
+      "id": "hsk-meishi", "trad": "沒事", "simp": "没事", "pron": ["méi", "shì"], "fr": "ce n'est rien",
+      "note": "Pour rassurer. Mot à mot : « pas d'affaire ».",
+      "proche": ["hsk-meiguanxi"],
+      "phrases": [{"suite": ["hsk-meishi", "，", "hsk-wo", "hsk-hen", "hsk-hao", "。"], "fr": "Ce n'est rien, je vais bien.", "eviter": ["hsk-meiguanxi"], "regle": "[[hsk-meishi]] d'abord, puis l'explication."}]
+    }
+  ]
+}

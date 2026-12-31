@@ -8,7 +8,7 @@
   ],
   "mots": [
     {
-      "id": "hsk-nihao", "trad": "你好", "simp": "你好", "pron": ["nǐ", "hǎo"], "espace": true, "fr": "bonjour",
+      "id": "hsk-nihao", "trad": "你好", "simp": "你好", "pron": ["nǐ", "hǎo"], "espace": 1, "fr": "bonjour",
       "note": "À l'oreille, on entend ní hǎo : quand deux 3es tons se suivent, le premier monte.",
       "sansTon": true,
       "phrases": [{"suite": ["hsk-nihao", "！"], "fr": "Bonjour !"}]

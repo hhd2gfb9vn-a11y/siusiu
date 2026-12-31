@@ -1,0 +1,63 @@
+{
+  "id": "hsk-18",
+  "ligne": "hsk",
+  "nom": "Quelle école ?",
+  "lecons": [
+    ["hsk-da", "hsk-xiao", "hsk-daxue", "hsk-daxuesheng", "hsk-zhongxue"],
+    ["hsk-zhongxuesheng", "hsk-xiaoxue", "hsk-xiaoxuesheng", "hsk-shangxue", "hsk-dushu"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-da", "trad": "大", "simp": "大", "pron": ["dà"], "fr": "grand",
+      "note": "Le dessin d'une personne, bras écartés.",
+      "phrases": [{"suite": ["hsk-zhongguo", "hsk-hen", "hsk-da", "。"], "fr": "La Chine est très grande.", "regle": "Pas de verbe « être » devant une qualité : on met [[hsk-hen]], même sans vouloir dire « très »."}]
+    },
+    {
+      "id": "hsk-xiao", "trad": "小", "simp": "小", "pron": ["xiǎo"], "fr": "petit",
+      "note": "Le contraire de [[hsk-da]].",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-jian", "hsk-tai", "hsk-xiao", "hsk-le", "！"], "fr": "Celui-ci est trop petit ! (un vêtement)", "eviter": ["hsk-ge", "hsk-ben"], "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}]
+    },
+    {
+      "id": "hsk-daxue", "trad": "大學", "simp": "大学", "pron": ["dà", "xué"], "fr": "université",
+      "note": "Mot à mot : « grande étude ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-zai", "hsk-daxue", "hsk-xuexi", "。"], "fr": "J'étudie à l'université.", "eviter": ["hsk-da", "hsk-xue", "hsk-shi"], "regle": "Le lieu se place avant le verbe : [[hsk-zai]], le lieu, puis ce qu'on y fait."}]
+    },
+    {
+      "id": "hsk-daxuesheng", "trad": "大學生", "simp": "大学生", "pron": ["dà", "xué", "shēng"], "fr": "étudiant à l'université",
+      "proche": ["hsk-xuesheng"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-gege", "hsk-shi", "hsk-daxuesheng", "。"], "fr": "Mon grand frère est étudiant à l'université.", "eviter": ["hsk-zai"], "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-zhongxue", "trad": "中學", "simp": "中学", "pron": ["zhōng", "xué"], "fr": "collège, lycée",
+      "note": "De douze à dix-huit ans environ : le collège et le lycée ensemble.",
+      "phrases": [{"suite": ["hsk-zhe", "hsk-shi", "hsk-women", "hsk-zhongxue", "。"], "fr": "Voici notre lycée.", "regle": "[[hsk-zhe]], puis [[hsk-shi]], puis la chose. Pas besoin de [[hsk-de]] pour son école."}]
+    },
+    {
+      "id": "hsk-zhongxuesheng", "trad": "中學生", "simp": "中学生", "pron": ["zhōng", "xué", "shēng"], "fr": "collégien, lycéen",
+      "proche": ["hsk-xuesheng"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-meimei", "hsk-shi", "hsk-zhongxuesheng", "。"], "fr": "Ma petite sœur est collégienne.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-xiaoxue", "trad": "小學", "simp": "小学", "pron": ["xiǎo", "xué"], "fr": "école primaire",
+      "note": "Mot à mot : « petite étude ».",
+      "phrases": [{"suite": ["hsk-xiaoxue", "hsk-zai", "hsk-naer", "？"], "fr": "Où est l'école primaire ?", "eviter": ["hsk-xiao", "hsk-xue", "hsk-shi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hsk-xiaoxuesheng", "trad": "小學生", "simp": "小学生", "pron": ["xiǎo", "xué", "shēng"], "fr": "élève du primaire",
+      "proche": ["hsk-xuesheng"],
+      "phrases": [{"suite": ["hsk-ta", "hsk-didi", "hsk-shi", "hsk-xiaoxuesheng", "。"], "fr": "Son petit frère est élève du primaire.", "regle": "[[hsk-shi]] se place entre la personne et ce qu'elle est."}]
+    },
+    {
+      "id": "hsk-shangxue", "trad": "上學", "simp": "上学", "pron": ["shàng", "xué"], "fr": "aller à l'école",
+      "note": "Partir à l'école, ou être en âge d'y aller.",
+      "proche": ["hsk-shangke"],
+      "phrases": [{"suite": ["hsk-ni", "hsk-ji", "hsk-dian", "hsk-shangxue", "？"], "fr": "À quelle heure vas-tu à l'école ?", "eviter": ["hsk-qu", "hsk-xuexiao", "hsk-shang", "hsk-xue"], "regle": "L'heure se place avant le verbe, même dans une question."}]
+    },
+    {
+      "id": "hsk-dushu", "trad": "讀書", "simp": "读书", "pron": ["dú", "shū"], "fr": "lire, étudier",
+      "note": "Veut aussi dire « faire des études ».",
+      "proche": ["hsk-du", "hsk-kan", "hsk-xuexi", "hsk-xue"],
+      "phrases": [{"suite": ["hsk-elle", "hsk-xihuan", "hsk-dushu", "。"], "fr": "Elle aime lire.", "eviter": ["hsk-shu"], "regle": "[[hsk-xihuan]] se place devant l'autre verbe."}]
+    }
+  ]
+}

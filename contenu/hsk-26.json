@@ -1,0 +1,59 @@
+{
+  "id": "hsk-26",
+  "ligne": "hsk",
+  "nom": "À table",
+  "lecons": [
+    ["hsk-fan", "hsk-zaofan", "hsk-wufan", "hsk-wanfan", "hsk-zuofan"],
+    ["hsk-baozi", "hsk-jiaozi", "hsk-miantiaor", "hsk-jidan", "hsk-yidianer"]
+  ],
+  "mots": [
+    {
+      "id": "hsk-fan", "trad": "飯", "simp": "饭", "pron": ["fàn"], "fr": "repas, riz",
+      "proche": ["hsk-mifan"],
+      "phrases": [{"suite": ["hsk-women", "hsk-qu", "hsk-chi", "hsk-fan", "hsk-ba-fin", "！"], "fr": "Allons manger !", "eviter": ["hsk-lai", "hsk-dao"], "regle": "« Manger » sans dire quoi : [[hsk-chi]] [[hsk-fan]], « manger riz »."}]
+    },
+    {
+      "id": "hsk-zaofan", "trad": "早飯", "simp": "早饭", "pron": ["zǎo", "fàn"], "fr": "petit déjeuner",
+      "phrases": [{"suite": ["hsk-ni", "hsk-zaofan", "hsk-chi", "hsk-shenme", "？"], "fr": "Qu'est-ce que tu manges au petit déjeuner ?", "aussi": [["hsk-zaofan", "hsk-ni", "hsk-chi", "hsk-shenme"]], "regle": "Le repas se place avant le verbe, comme un moment."}]
+    },
+    {
+      "id": "hsk-wufan", "trad": "午飯", "simp": "午饭", "pron": ["wǔ", "fàn"], "fr": "déjeuner",
+      "phrases": [{"suite": ["hsk-women", "hsk-dix", "hsk-er", "hsk-dian", "hsk-chi", "hsk-wufan", "。"], "fr": "Nous déjeunons à midi pile. (douze heures)", "regle": "L'heure se place avant le verbe. « Déjeuner » se dit [[hsk-chi]] [[hsk-wufan]]."}]
+    },
+    {
+      "id": "hsk-wanfan", "trad": "晚飯", "simp": "晚饭", "pron": ["wǎn", "fàn"], "fr": "dîner",
+      "phrases": [{"suite": ["hsk-jintian", "hsk-de", "hsk-wanfan", "hsk-zhen", "hsk-haochi", "！"], "fr": "Le dîner d'aujourd'hui est vraiment bon !", "eviter": ["hsk-hao", "hsk-tai"], "regle": "[[hsk-jintian]], puis [[hsk-de]], puis la chose : « le dîner de aujourd'hui »."}]
+    },
+    {
+      "id": "hsk-zuofan", "trad": "做飯", "simp": "做饭", "pron": ["zuò", "fàn"], "espace": 1, "fr": "cuisiner",
+      "note": "Mot à mot : « faire riz ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-baba", "hsk-hui4", "hsk-zuofan", "。"], "fr": "Mon père sait cuisiner.", "eviter": ["hsk-zuo", "hsk-fan"], "regle": "[[hsk-hui4]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-baozi", "trad": "包子", "simp": "包子", "pron": ["bāo", "zi"], "fr": "petit pain farci à la vapeur",
+      "note": "Rond, blanc, cuit à la vapeur : à la viande ou aux légumes.",
+      "phrases": [{"suite": ["hsk-wo", "hsk-yao", "hsk-liang", "hsk-ge", "hsk-baozi", "。"], "fr": "Je veux deux petits pains farcis.", "regle": "[[hsk-liang]], puis [[hsk-ge]], puis la chose."}]
+    },
+    {
+      "id": "hsk-jiaozi", "trad": "餃子", "simp": "饺子", "pron": ["jiǎo", "zi"], "fr": "ravioli",
+      "note": "En forme de demi-lune. On en prépare en famille au Nouvel An.",
+      "phrases": [{"suite": ["hsk-ni", "hsk-hui4", "hsk-zuo", "hsk-jiaozi", "hsk-ma", "？"], "fr": "Tu sais faire des raviolis ?", "eviter": ["hsk-zuofan"], "regle": "[[hsk-ma]] vient à la fin. Le reste de la phrase ne change pas de place. [[hsk-hui4]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hsk-miantiaor", "trad": "麪條兒", "simp": "面条儿", "pron": ["miàn", "tiáo", "r"], "fr": "nouilles",
+      "note": "Finit par le r de Pékin ; ailleurs, on dit miàntiáo.",
+      "phrases": [{"suite": ["hsk-miantiaor", "hsk-tai", "hsk-re", "hsk-le", "！"], "fr": "Les nouilles sont trop chaudes !", "regle": "[[hsk-tai]] devant la qualité, [[hsk-le]] à la fin."}]
+    },
+    {
+      "id": "hsk-jidan", "trad": "雞蛋", "simp": "鸡蛋", "pron": ["jī", "dàn"], "fr": "œuf",
+      "note": "Mot à mot : « œuf de poule ».",
+      "phrases": [{"suite": ["hsk-wo", "hsk-zaoshang", "hsk-chi", "hsk-yi", "hsk-ge", "hsk-jidan", "。"], "fr": "Le matin, je mange un œuf.", "aussi": [["hsk-zaoshang", "hsk-wo", "hsk-chi", "hsk-yi", "hsk-ge", "hsk-jidan"]], "regle": "Le moment se place avant le verbe, devant ou derrière la personne."}]
+    },
+    {
+      "id": "hsk-yidianer", "trad": "一點兒", "simp": "一点儿", "pron": ["yì", "diǎn", "r"], "fr": "un peu",
+      "note": "Une petite quantité. Devant une qualité qui gêne : [[hsk-youdianer]].",
+      "proche": ["hsk-youdianer", "hsk-yixie", "hsk-xie"],
+      "phrases": [{"suite": ["hsk-wo", "hsk-hui4", "hsk-shuo", "hsk-yidianer", "hsk-zhongwen", "。"], "fr": "Je parle un peu chinois.", "regle": "[[hsk-yidianer]] se place devant la chose."}]
+    }
+  ]
+}

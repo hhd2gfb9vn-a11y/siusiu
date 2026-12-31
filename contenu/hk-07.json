@@ -1,0 +1,57 @@
+{
+  "id": "hk-07",
+  "ligne": "hk",
+  "nom": "Dans les transports",
+  "lecons": [
+    ["hk-heoi", "hk-bindou", "hk-deitit", "hk-baasi", "hk-dince"],
+    ["hk-siubaa", "hk-diksi", "hk-zaam", "hk-soengce", "hk-lokce"]
+  ],
+  "mots": [
+    {
+      "id": "hk-heoi", "trad": "去", "simp": "去", "pron": ["heoi3"], "fr": "aller",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-heoi", "hk-caacaanteng", "。"], "fr": "Je veux aller au cha chaan teng.", "aRelire": true, "regle": "[[hk-heoi]], puis le lieu, sans mot pour « à »."}]
+    },
+    {
+      "id": "hk-bindou", "trad": "邊度", "simp": "边度", "pron": ["bin1", "dou6"], "fr": "où",
+      "phrases": [{"suite": ["hk-nei", "hk-heoi", "hk-bindou", "？"], "fr": "Où vas-tu ?", "aRelire": true, "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hk-deitit", "trad": "地鐵", "simp": "地铁", "pron": ["dei6", "tit3"], "fr": "métro",
+      "note": "Sur les panneaux, tu liras 港鐵 (gong2 tit3), le nom de la compagnie : MTR en anglais.",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-deitit", "？"], "fr": "Il y a le métro ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question."}]
+    },
+    {
+      "id": "hk-baasi", "trad": "巴士", "simp": "巴士", "pron": ["baa1", "si2"], "fr": "bus",
+      "note": "Vient de l'anglais « bus ».",
+      "phrases": [{"suite": ["hk-baasi", "hk-heoi", "hk-bindou", "？"], "fr": "Où va le bus ?", "aRelire": true, "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hk-dince", "trad": "電車", "simp": "电车", "pron": ["din6", "ce1"], "fr": "tram",
+      "note": "Le tram à étage de l'île de Hong Kong, surnommé « ding ding » pour sa cloche.",
+      "phrases": [{"suite": ["hk-dince", "hk-m", "hk-gwai", "。"], "fr": "Le tram n'est pas cher.", "aRelire": true, "regle": "Pas de verbe « être » : [[hk-m]], puis [[hk-gwai]]."}]
+    },
+    {
+      "id": "hk-siubaa", "trad": "小巴", "simp": "小巴", "pron": ["siu2", "baa1"], "fr": "minibus",
+      "note": "Petit et rapide. On dit au chauffeur où on veut descendre.",
+      "phrases": [{"suite": ["hk-siubaa", "hk-baat", "hk-man", "。"], "fr": "Le minibus coûte huit dollars.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La chose, puis le prix, sans verbe « coûter »."}]
+    },
+    {
+      "id": "hk-diksi", "trad": "的士", "simp": "的士", "pron": ["dik1", "si2"], "fr": "taxi",
+      "note": "Vient de l'anglais « taxi ».",
+      "phrases": [{"suite": ["hk-diksi", "hk-gwai", "，", "hk-baasi", "hk-peng", "。"], "fr": "Le taxi est cher, le bus est bon marché.", "aRelire": true, "aussi": [["hk-baasi", "hk-peng", "hk-diksi", "hk-gwai"]], "regle": "Deux qualités qu'on compare : pas de verbe « être »."}]
+    },
+    {
+      "id": "hk-zaam", "trad": "站", "simp": "站", "pron": ["zaam6"], "fr": "station, arrêt",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-heoi", "hk-deitit", "hk-zaam", "。"], "fr": "Je veux aller à la station de métro.", "aRelire": true, "regle": "Ce qui précise d'abord : [[hk-deitit]], puis [[hk-zaam]]."}]
+    },
+    {
+      "id": "hk-soengce", "trad": "上車", "simp": "上车", "pron": ["soeng5", "ce1"], "fr": "monter (dans un véhicule)",
+      "phrases": [{"suite": ["hk-heoi", "hk-bindou", "hk-soengce", "？"], "fr": "Où faut-il aller pour monter ?", "aRelire": true, "regle": "Le lieu d'abord, puis ce qu'on y fait."}]
+    },
+    {
+      "id": "hk-lokce", "trad": "落車", "simp": "落车", "pron": ["lok6", "ce1"], "fr": "descendre (d'un véhicule)",
+      "note": "Dans un minibus, on dit souvent 有落 (jau5 lok6) : « quelqu'un descend ».",
+      "phrases": [{"suite": ["hk-lokce", "，", "hk-mgoi", "！"], "fr": "Je descends, s'il vous plaît !", "aRelire": true, "aussi": [["hk-mgoi", "hk-lokce"]], "eviter": ["hk-jiu"], "regle": "Ce qu'on veut, puis [[hk-mgoi]], ou l'inverse."}]
+    }
+  ]
+}

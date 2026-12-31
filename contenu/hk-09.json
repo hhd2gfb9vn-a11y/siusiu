@@ -1,0 +1,60 @@
+{
+  "id": "hk-09",
+  "ligne": "hk",
+  "nom": "Chez moi",
+  "lecons": [
+    ["hk-ukkei", "hk-zyu", "hk-fong", "hk-sukse", "hk-zou"],
+    ["hk-sosi", "hk-laanghei", "hk-jitseoi", "hk-saisaam", "hk-waai"]
+  ],
+  "mots": [
+    {
+      "id": "hk-ukkei", "trad": "屋企", "simp": "屋企", "pron": ["uk1", "kei2"], "fr": "maison, chez soi",
+      "note": "Le lieu et la famille à la fois.",
+      "phrases": [{"suite": ["hk-keoi", "hk-hai2", "hk-ukkei", "。"], "fr": "Il est à la maison.", "aRelire": true, "eviter": ["hk-hai"], "regle": "La personne, puis [[hk-hai2]], puis le lieu."}]
+    },
+    {
+      "id": "hk-zyu", "trad": "住", "simp": "住", "pron": ["zyu6"], "fr": "habiter",
+      "phrases": [{"suite": ["hk-nei", "hk-zyu", "hk-hai2", "hk-bindou", "？"], "fr": "Où habites-tu ?", "aRelire": true, "aussi": [["hk-nei", "hk-hai2", "hk-bindou", "hk-zyu"]], "eviter": ["hk-hai", "hk-heoi"], "regle": "Le mot de question prend la place de la réponse."}]
+    },
+    {
+      "id": "hk-fong", "trad": "房", "simp": "房", "pron": ["fong2"], "fr": "chambre",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-fong", "？"], "fr": "Il y a une chambre libre ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question."}]
+    },
+    {
+      "id": "hk-sukse", "trad": "宿舍", "simp": "宿舍", "pron": ["suk1", "se3"], "fr": "résidence étudiante",
+      "note": "À l'université, on dit aussi « hall », en anglais.",
+      "phrases": [{"suite": ["hk-ngo", "hk-zyu", "hk-sukse", "。"], "fr": "J'habite en résidence étudiante.", "aRelire": true, "eviter": ["hk-hai2"], "regle": "[[hk-zyu]], puis le lieu, sans mot pour « en »."}]
+    },
+    {
+      "id": "hk-zou", "trad": "租", "simp": "租", "pron": ["zou1"], "fr": "louer, loyer",
+      "phrases": [{"suite": ["hk-ngo", "hk-jiu", "hk-zou", "hk-fong", "。"], "fr": "Je veux louer une chambre.", "aRelire": true, "eviter": ["hk-maai"], "regle": "[[hk-jiu]] se place devant l'autre verbe."}]
+    },
+    {
+      "id": "hk-sosi", "trad": "鎖匙", "simp": "锁匙", "pron": ["so2", "si4"], "fr": "clé",
+      "phrases": [
+        {"suite": ["hk-sosi", "hk-hai2", "hk-bindou", "？"], "fr": "Où est la clé ?", "aRelire": true, "eviter": ["hk-hai", "hk-heoi"], "regle": "Le mot de question prend la place de la réponse."},
+        {"suite": ["hk-ngo", "hk-mou", "hk-sosi", "。"], "fr": "Je n'ai pas la clé.", "aRelire": true, "regle": "[[hk-mou]] prend la place de [[hk-jau]]."}
+      ]
+    },
+    {
+      "id": "hk-laanghei", "trad": "冷氣", "simp": "冷气", "pron": ["laang5", "hei3"], "fr": "climatisation",
+      "note": "Souvent très forte à l'intérieur : prévois un pull.",
+      "phrases": [{"suite": ["hk-sukse", "hk-jau", "hk-laanghei", "。"], "fr": "La résidence a la climatisation.", "aRelire": true, "regle": "Le lieu, puis [[hk-jau]], puis la chose."}]
+    },
+    {
+      "id": "hk-jitseoi", "trad": "熱水", "simp": "热水", "pron": ["jit6", "seoi2"], "fr": "eau chaude",
+      "note": "[[hk-jit]], « chaud », et [[hk-seoi]], « eau ».",
+      "phrases": [{"suite": ["hk-mou", "hk-jitseoi", "。"], "fr": "Il n'y a pas d'eau chaude.", "aRelire": true, "eviter": ["hk-jit", "hk-seoi"], "regle": "[[hk-mou]] vient en premier, puis la chose."}]
+    },
+    {
+      "id": "hk-saisaam", "trad": "洗衫", "simp": "洗衫", "pron": ["sai2", "saam1"], "fr": "laver le linge",
+      "note": "Mot à mot : « laver vêtements ».",
+      "phrases": [{"suite": ["hk-hai2", "hk-bindou", "hk-saisaam", "？"], "fr": "Où est-ce qu'on lave le linge ?", "aRelire": true, "eviter": ["hk-hai", "hk-heoi"], "regle": "Le lieu se place avant ce qu'on y fait."}]
+    },
+    {
+      "id": "hk-waai", "trad": "壞", "simp": "坏", "pron": ["waai6"], "fr": "en panne, abîmé",
+      "note": "Pour dire que c'est en panne : 壞咗 (waai6 zo2).",
+      "phrases": [{"suite": ["hk-jau", "hk-mou", "hk-waai", "？"], "fr": "Est-ce que c'est cassé ?", "aRelire": true, "regle": "[[hk-jau]] et [[hk-mou]] côte à côte font la question."}]
+    }
+  ]
+}
