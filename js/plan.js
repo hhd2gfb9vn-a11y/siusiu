@@ -81,7 +81,7 @@ function placesDesTrams(contenu, etat, rangees, debut, fin) {
   return places;
 }
 
-export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, carnet, tons, tester, redessiner, large, aff, exercer }) {
+export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, reviser, continuer, reglages, mots, carnet, tons, parler, examen, tester, redessiner, large, aff, exercer }) {
   const aujourdhui = jour();
   const suite = prochaine(contenu, etat);
   const lignes = contenu.plan.lignes.map((l) => {
@@ -169,7 +169,7 @@ export function afficherPlan({ contenu, etat, garde, avis, ouvrirArret, lancer, 
         : h('div', { class: 'rangee' }, arretBouton(r.correspondance, `correspondance ${r.correspondance === devant ? 'vise' : ''}`)))),
       fin < rangees.length ? pli('Voir la suite du plan', 'bas') : h('p', { class: 'suite' }, 'Terminus'), trams),
     lignes.some((l) => l.appris.length) && h('div', { class: 'revisions' }, lignes.map(revision),
-      h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: carnet }, 'Carnet'), h('button', { class: 'contour', onclick: tons }, 'Tons'))),
+      h('nav', { class: 'deux' }, h('button', { class: 'contour', onclick: mots }, 'Mes mots'), h('button', { class: 'contour', onclick: carnet }, 'Carnet'), h('button', { class: 'contour', onclick: tons }, 'Tons'), h('button', { class: 'contour', onclick: parler }, 'Parler'), h('button', { class: 'contour', onclick: examen }, 'Examen'))),
     h('footer', { class: 'action' }, action()));
 
   /** Grand écran : la rue sur toute la largeur, puis trois colonnes. */

@@ -286,6 +286,46 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
 .inconnu .dessin * { fill: var(--selection); stroke: var(--selection); }
 .trouvaille { justify-self: start; padding-block: 10px; text-align: left; border-left: 8px solid var(--accent); }
 
+/* Parler : deux courbes, l'une large à la couleur de la langue, l'autre fine à l'encre */
+.courbes { border: 1px solid var(--trait); border-radius: 8px; background: var(--plaque); }
+.courbes svg { display: block; width: 100%; }
+.courbes path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.courbes .portee { stroke: var(--trait); stroke-width: 1; }
+.courbes .modele { stroke: var(--langue); stroke-width: 9; opacity: .38; }
+.courbes .moi { stroke: var(--encre); stroke-width: 3; }
+.legende { display: flex; gap: 24px; font-size: 16px; font-weight: 600; }
+.legende span { display: flex; align-items: center; gap: 8px; }
+.legende span::before { content: ""; width: 26px; border-radius: 6px; }
+.legende .modele::before { height: 9px; background: var(--langue); opacity: .38; }
+.legende .moi::before { height: 3px; background: var(--encre); }
+.lecon[data-type="parler"] .sens { text-align: center; margin-top: -8px; }
+.tons-du-mot { display: grid; gap: 2px; justify-items: center; font-size: 16px; color: var(--encre-douce); }
+.tons-du-mot strong { color: var(--encre); }
+.compte { flex: 1; font-weight: 600; }
+.lecon .action .deux > * { min-height: 52px; }
+.en-cours::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 10px; border-radius: 50%; background: var(--accent); }
+.lecon[data-type="parler"] .message:empty { display: none; }
+
+/* Examen blanc */
+.regles li { display: grid; grid-template-columns: 18px minmax(0, 1fr); padding: 5px 0; }
+.regles li::before { content: ""; width: 7px; height: 7px; margin-top: .5em; border-radius: 1px; background: var(--accent); }
+.passes li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding: 8px 0; }
+.passes li + li { border-top: 1px solid var(--trait); }
+.passes strong { min-width: 92px; }
+.passes small { color: var(--encre-douce); }
+.temps { font: 600 17px/1 var(--mono); min-width: 52px; text-align: right; }
+.temps.bientot { color: var(--encore); }
+.trois-images { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.trois-images .choix { padding: 20px 4px 10px; }
+.lecon .ecoute:disabled { opacity: .45; }
+.erreurs > li { display: grid; gap: 8px; padding: 14px 0; }
+.erreurs > li + li { border-top: 1px solid var(--trait); }
+.erreurs .exemple { padding: 0; border: 0; }
+.choisi { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.choisi .car { font-size: 24px; }
+.a-revoir { color: var(--encore); font-weight: 600; }
+.fallait { color: var(--juste); font-weight: 600; }
+
 /* Écran court : iPhone avec les barres de Safari */
 @media (max-height: 740px) {
   .question { gap: 12px; padding-top: 4px; }
@@ -480,6 +520,21 @@ input[type="radio"]:checked { border: 7px solid var(--encre); }
   .page-mots .difficultes ul { display: flex; flex-wrap: wrap; gap: 0 36px; margin: 0; }
   .page-mots .ligne-titre { justify-content: flex-start; gap: 24px; }
 
+  .page-parler .fermer, .page-examen .fermer { display: none; }
+  .page-parler, .page-examen, .bilan-examen { display: grid; grid-template-columns: 1fr 1fr; }
+  :is(.page-parler, .page-examen) > :is(.barre, .chapeau, .action), .page-parler > .langues, .bilan-examen > * { grid-column: 1 / -1; }
+  :is(.page-parler, .page-examen) > section { align-content: start; }
+  .page-parler .langues { width: 460px; }
+  .page-parler .courbes { max-width: 460px; }
+  .trois-images .choix { min-height: clamp(120px, 24vh, 220px); }
+  .trois-images .image { display: block; max-width: 210px; margin: auto; }
+  .lecon[data-forme="pause"] .enonce { grid-column: 1 / -1; border: 0; }
+  .lecon[data-forme="pause"] .reponses { display: none; }
+  .lecon[data-forme="pause"] .action { grid-column: 1 / -1; justify-self: center; width: min(420px, 100%); z-index: 1; }
+  .choix .phrase { justify-content: flex-start; }
+  .lecon .action .deux { max-width: 620px; }
+  .erreurs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+  .erreurs > li, .erreurs > li + li { align-content: start; border: 0; border-bottom: 1px solid var(--trait); }
   .carnet { grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 16px; }
   .accueil .essai { padding-top: 8px; }
   .page-tons { display: grid; grid-template: auto auto auto 1fr / minmax(0, 1.4fr) minmax(280px, 1fr); }

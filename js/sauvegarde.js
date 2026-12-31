@@ -6,11 +6,12 @@ const CLE = 'siusiu';
 const CLE_LECON = 'siusiu-lecon';
 export const VERSION = 2;
 export const vide = () => ({
-  app: 'siusiu', version: VERSION, lecons: {}, mots: {}, confusions: {}, tons: {}, jours: {}, reglages: { ecriture: 'trad', objectif: 10 },
+  app: 'siusiu', version: VERSION, lecons: {}, mots: {}, confusions: {}, tons: {}, jours: {}, examens: [], reglages: { ecriture: 'trad', objectif: 10 },
 });
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const objet = (x) => typeof x === 'object' && x !== null && !Array.isArray(x);
+const partie = (p) => Array.isArray(p) && p.length === 2 && p.every(Number.isInteger) && p[0] >= 0 && p[0] <= p[1] && p[1] <= 40;
 const poids = (n) => Number.isInteger(n) && n > 0 && n <= 99;
 
 /** Vérifie un fichier de progression, et met à jour une ancienne version. Lève une erreur en français simple s'il ne va pas. */
@@ -27,10 +28,11 @@ export function lire(texte) {
     && Object.values(d.lecons).every((j) => DATE.test(j))
     && Object.values(d.mots).every((f) => Number.isInteger(f?.n) && f.n >= 0 && f.n <= 4 && DATE.test(f.du))
     && Object.values(d.confusions).every(poids) && Object.values(d.tons).every(poids)
-    && Object.entries(d.jours).every(([j, x]) => DATE.test(j) && Number.isInteger(x?.s) && x.s >= 0 && typeof x.ticket === 'boolean');
+    && Object.entries(d.jours).every(([j, x]) => DATE.test(j) && Number.isInteger(x?.s) && x.s >= 0 && typeof x.ticket === 'boolean')
+    && (d.examens === undefined || (Array.isArray(d.examens) && d.examens.every((x) => DATE.test(x?.jour) && partie(x.ecoute) && partie(x.lecture)))); // absents avant l'étape 4
   if (!bon) throw new Error("Cette sauvegarde est abîmée : rien n'a été changé.");
   return {
-    ...vide(), lecons: d.lecons, mots: d.mots, confusions: d.confusions, tons: d.tons, jours: d.jours,
+    ...vide(), lecons: d.lecons, mots: d.mots, confusions: d.confusions, tons: d.tons, jours: d.jours, examens: d.examens ?? [],
     reglages: { ecriture: d.reglages?.ecriture === 'simp' ? 'simp' : 'trad', objectif: [5, 10, 15].includes(d.reglages?.objectif) ? d.reglages.objectif : 10 },
   };
 }

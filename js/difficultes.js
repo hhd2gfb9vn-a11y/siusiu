@@ -83,6 +83,14 @@ export function creerDifficultes(contenu, etat, ligne, vus, { sons, hasard }) {
   return questions;
 }
 
+const A_DIRE = 8;
+/** Mots appris à dire à voix haute : quelques mots difficiles d'abord, puis d'autres au hasard. */
+export function motsADire(contenu, etat, ligne, sons, hasard) {
+  const possibles = [...contenu.unites.values()].filter((u) => estMot(u) && u.ligne === ligne && etat.mots[u.id] && sons.has(u.id)).map((u) => u.id);
+  const durs = motsDifficiles(etat, contenu, ligne).map((d) => d.mot).filter((id) => possibles.includes(id)).slice(0, A_DIRE / 2);
+  return [...durs, ...ex.melanger(possibles.filter((id) => !durs.includes(id)), hasard)].slice(0, A_DIRE);
+}
+
 /** Syllabes dont on peut demander le ton : mots appris, plus la liste d'entraînement en mandarin. */
 export function syllabesPossibles(contenu, etat, ligne, sons) {
   const sortie = [];

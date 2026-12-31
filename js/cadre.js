@@ -12,6 +12,8 @@ const ENTREES = [
   ['mots', 'Mes mots', '<path d="M4 3h9l3 3v11H4z"/><path d="M7 8h6M7 11h6M7 14h4"/>'],
   ['carnet', 'Carnet', '<path d="M5 3h11v14H5zM8 3v14"/><path d="M11 7h3M11 10h3"/><path d="M3 6h3M3 10h3M3 14h3"/>'],
   ['tons', 'Tons', '<path d="M3 6h5M3 14l5-4M11 10l3 4 3-8"/>'],
+  ['parler', 'Parler', '<path d="M10 3a2.500 2.500 0 0 1 2.500 2.500v4a2.500 2.500 0 0 1-5 0v-4A2.500 2.500 0 0 1 10 3z"/><path d="M5 9.500a5 5 0 0 0 10 0M10 14.500V17M7 17h6"/>'],
+  ['examen', 'Examen', '<path d="M5 3h10v14H5z"/><path d="M8 7.500l1.200 1.200L12 6M8 13l1.200 1.200L12 11.500"/>'],
   ['reglages', 'Réglages', '<path d="M3 6h8M15 6h2M3 14h2M9 14h8"/><circle cx="13" cy="6" r="2"/><circle cx="7" cy="14" r="2"/>'],
 ];
 

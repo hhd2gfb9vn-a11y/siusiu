@@ -102,7 +102,16 @@ export async function dire(id, vitesse = 1) {
   if (!connus.has(id)) return false;
   let source;
   try { source = await adresse(id); } catch (e) { console.warn(e.message); return false; }
-  if (moi !== demande) return true;
+  return moi !== demande || jouer(source, vitesse);
+}
+
+/** Rejoue ce que la personne vient d'enregistrer. */
+export function rejouer(url) {
+  arreter();
+  return jouer(url, 1);
+}
+
+async function jouer(source, vitesse) {
   lecteur.src = source;
   lecteur.preservesPitch = true; // ralentir sans changer les tons
   lecteur.defaultPlaybackRate = vitesse;
@@ -112,6 +121,14 @@ export async function dire(id, vitesse = 1) {
   }
   return true;
 }
+
+/** Les points d'un son et leur nombre par seconde, pour dessiner sa courbe. */
+export async function decoder(octets) {
+  contexte ??= new AudioContext();
+  const son = await contexte.decodeAudioData(octets);
+  return [son.getChannelData(0), son.sampleRate];
+}
+export const points = async (id) => decoder(await (await fetch(await adresse(id))).arrayBuffer());
 
 /** À appeler pendant un clic : Safari n'autorise le son qu'à ce moment. */
 export function reveiller() {

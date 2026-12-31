@@ -8,10 +8,13 @@ import { afficherLecon } from './vue-lecon.js';
 import { afficherMots, afficherTons } from './vue-mots.js';
 import { afficherCarnet } from './vue-carnet.js';
 import { dansLeCarnet } from './carnet.js';
+import { afficherAccueilParler, afficherParler } from './vue-parler.js';
+import { afficherAccueilExamen, afficherExamen, afficherBilan } from './vue-examen.js';
 import { afficherReglages } from './vue-reglages.js';
 import * as L from './lecon.js';
 import * as D from './difficultes.js';
 import * as T from './depart.js';
+import * as E from './examen.js';
 import * as sauvegarde from './sauvegarde.js';
 import * as sons from './sons.js';
 import * as habitude from './habitude.js';
@@ -53,7 +56,7 @@ function geste() {
 
 // ---- Écrans simples
 
-const majMenu = creerMenu(document.getElementById('menu'), { accueil: () => plan(), mots: () => mots(), carnet: () => carnet(), tons: () => tons(), reglages: () => reglages() });
+const majMenu = creerMenu(document.getElementById('menu'), { accueil: () => plan(), mots: () => mots(), carnet: () => carnet(), tons: () => tons(), parler: () => parler(), examen: () => examen(), reglages: () => reglages() });
 grand.addEventListener('change', () => affiche?.());
 
 function ecran(titre, contenuEcran, redessiner = null, entree = '') {
@@ -79,7 +82,7 @@ function leconGardee() {
 function plan() {
   const avis = stockageRefuse && h('p', { class: 'avis' }, 'Ce navigateur refuse de garder ta progression. Exporte-la dans les réglages avant de fermer.');
   ecran('', afficherPlan({
-    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, carnet, tons, tester, redessiner: plan, large: grand.matches, aff: affichage(), exercer: difficultes,
+    contenu, etat, avis: [avis, avisSons()], garde: leconGardee(), ouvrirArret, lancer, reviser, continuer, reglages: () => reglages(), mots, carnet, tons, parler, examen, tester, redessiner: plan, large: grand.matches, aff: affichage(), exercer: difficultes,
   }), plan, 'accueil');
 }
 
@@ -114,6 +117,69 @@ function carnet(ligne) {
 function tons(ligne = 'hsk') {
   if (typeof ligne !== 'string') ligne = 'hsk';
   ecran('Tons', afficherTons({ contenu, etat, ligne, changer: tons, entete: entete('Tons'), sonsPresents: sons.disponibles(), exercer: () => exercerTons(ligne) }), () => tons(ligne), 'tons');
+}
+
+/** Un écran plein, sans menu, comme une leçon. */
+function pleinEcran(titre) {
+  sons.reveiller();
+  dernierGeste = Date.now();
+  affiche = null;
+  document.body.classList.add('en-lecon');
+  document.title = `${titre} · Siu Siu`;
+  scrollTo(0, 0);
+}
+
+function parler(ligne = 'hsk') {
+  if (typeof ligne !== 'string') ligne = 'hsk';
+  const nombre = D.motsADire(contenu, etat, ligne, sons.disponibles(), hasard).length;
+  ecran('Parler', afficherAccueilParler({ ligne, changer: parler, entete: entete('Parler'), nombre, sonsPresents: sons.disponibles().size > 0, commencer: () => direDesMots(ligne) }), () => parler(ligne), 'parler');
+}
+
+function direDesMots(ligne) {
+  pleinEcran('Parler');
+  const choisis = D.motsADire(contenu, etat, ligne, sons.disponibles(), hasard);
+  afficherParler({
+    racine, mots: choisis, ligne, aff: affichage(), surGeste: geste,
+    quitter() { geste(); garder(); parler(ligne); },
+    terminer(dits) {
+      geste();
+      const ticket = dits.length > 0 && habitude.poinconner(etat, jour());
+      garder();
+      arrivee({ etiquette: 'Parler', nom: 'Terminé', session: { rates: new Set() }, ticket, mots: choisis, retour: ['Parler encore', () => parler(ligne)],
+        bilan: dits.length ? `${dits.length} mot${dits.length > 1 ? 's' : ''} dit${dits.length > 1 ? 's' : ''} à voix haute.` : 'Aucun mot enregistré cette fois.' });
+    },
+  });
+}
+
+function examen() {
+  const tous = motsDeLigne(contenu, 'hsk');
+  ecran('Examen blanc', afficherAccueilExamen({
+    etat, entete: entete('Examen blanc'), total: tous.length, sus: tous.filter((m) => etat.mots[m]).length, sonsPresents: sons.disponibles().size > 0, commencer: passerExamen,
+  }), examen, 'examen');
+}
+
+function passerExamen() {
+  pleinEcran('Examen blanc');
+  const questions = E.creerExamen(contenu, contenu.examen, hasard);
+  sons.charger(E.sonsDe(questions));
+  // Comme au vrai examen : toujours en simplifié, quel que soit le réglage.
+  const aff = creerAffichage(contenu, { reglages: { ecriture: 'simp' } });
+  afficherExamen({
+    racine, contenu, aff, questions, surGeste: geste,
+    quitter() { geste(); garder(); examen(); },
+    terminer(reponses) {
+      geste();
+      const bilan = E.noter(questions, reponses);
+      const revus = bilan.mots.filter((m) => etat.mots[m]);
+      revus.forEach((m) => sauvegarde.noterMot(etat, m, false));
+      E.ranger(etat, bilan, jour());
+      const ticket = habitude.poinconner(etat, jour());
+      garder();
+      ecran('Examen blanc', afficherBilan({ contenu, aff, bilan, revus: revus.length, ticket: ticketDuJour(ticket), ecouter, plan, refaire: examen }));
+      sons.cloche(2);
+      racine.querySelector('.chapeau').focus({ preventScroll: true });
+    },
+  });
 }
 
 function reglages(message = '') {
@@ -287,17 +353,20 @@ function bilanDuTest(ligne, session) {
   racine.querySelector('.chapeau').focus({ preventScroll: true });
 }
 
-function arrivee({ etiquette, nom, arret, session, ticket, mots: liste, nouvelles = [], suite: avecSuite, tons: deTons, retour }) {
+const ticketDuJour = (ticket) => {
+  const serie = habitude.serie(etat, jour());
+  return ticket && h('p', { class: 'ticket' }, h('strong', {}, 'Ticket du jour'), h('span', {}, `${serie > 1 ? `${serie} d'affilée` : 'Le premier de ta série'}, ${habitude.minutes(etat, jour())} min sur ${etat.reglages.objectif}`));
+};
+
+function arrivee({ etiquette, nom, arret, session, ticket, mots: liste, nouvelles = [], suite: avecSuite, tons: deTons, retour, bilan: dit }) {
   const suite = avecSuite && prochaine(contenu, etat);
   const n = liste.filter((id) => session.rates.has(id)).length;
-  const bilan = deTons
+  const bilan = dit ?? (deTons
     ? (n ? `${n} ton${n > 1 ? 's' : ''} manqué${n > 1 ? 's' : ''} sur ${liste.length} mots.` : 'Sans une erreur.')
-    : n ? `${n} mot${n > 1 ? 's' : ''} à revoir : ${n > 1 ? 'ils reviennent' : 'il revient'} demain.` : `Sans une erreur.${arret ? ' Première révision demain.' : ''}`;
-  const serie = habitude.serie(etat, jour());
-  const faites = habitude.minutes(etat, jour());
+    : n ? `${n} mot${n > 1 ? 's' : ''} à revoir : ${n > 1 ? 'ils reviennent' : 'il revient'} demain.` : `Sans une erreur.${arret ? ' Première révision demain.' : ''}`);
   ecran('Arrivée', h('div', { class: 'ecran detail arrivee' },
     h('header', { class: 'girouette' }, h('p', { class: 'defile' }, h('span', { class: 'etiquette' }, etiquette), h('span', { class: 'destination' }, nom))),
-    ticket && h('p', { class: 'ticket' }, h('strong', {}, 'Ticket du jour'), h('span', {}, `${serie > 1 ? `${serie} d'affilée` : 'Le premier de ta série'}, ${faites} min sur ${etat.reglages.objectif}`)),
+    ticketDuJour(ticket),
     h('h1', { class: 'chapeau', tabindex: -1 }, bilan),
     nouvelles.length > 0 && h('button', { class: 'contour trouvaille', onclick: () => carnet(contenu.unites.get(nouvelles[0]).ligne) }, `Dans ton carnet : ${nouvelles.map((id) => contenu.unites.get(id).fr).join(', ')}`),
     h('ul', { class: 'mots' }, liste.map((id) => motLigne(id, { rate: session.rates.has(id) }))),
@@ -353,8 +422,8 @@ try {
   surMac = ['localhost', '127.0.0.1'].includes(location.hostname) && await fetch('/present').then((r) => r.ok, () => false);
   const plans = await lireJson('index');
   const ids = [...plans.lignes.flatMap((l) => l.arrets), ...plans.correspondances];
-  const [arrets, syllabes, copie] = await Promise.all([Promise.all(ids.map(lireJson)), lireJson('tons'), copieDuMac(), sons.preparer(surMac)]);
-  contenu = assembler(plans, arrets, syllabes);
+  const [arrets, syllabes, banque, copie] = await Promise.all([Promise.all(ids.map(lireJson)), lireJson('tons'), lireJson('examen'), copieDuMac(), sons.preparer(surMac)]);
+  contenu = { ...assembler(plans, arrets, syllabes), examen: banque };
   if (sauvegarde.estVide(etat) && copie && !sauvegarde.estVide(copie)) { copiePossible = false; proposerCopie(copie); } else plan();
 
   // Un autre onglet a changé la progression : on reprend la sienne.
